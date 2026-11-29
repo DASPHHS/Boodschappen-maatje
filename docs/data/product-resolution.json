@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T14:36:13.467Z",
+  "generated_at": "2026-11-29T15:29:42.711Z",
   "checked_date": "2026-11-29",
   "summary": {
     "profiles": 20,
@@ -227,8 +227,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-franse-kwark-mager-1000-g-394270CUP",
         "product_name": "Jumbo Franse Kwark Mager 1000 g",
         "price": 1.59,
-        "price_status": "winkelprijswaarneming · 2026-11-28",
-        "checked_date": "2026-11-28"
+        "price_status": "winkelprijswaarneming · 2026-11-29",
+        "checked_date": "2026-11-29"
       },
       "dreft": {
         "state": "price_observed",
@@ -290,8 +290,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-stukjes-pompoen-450-g-457789ZK",
         "product_name": "Jumbo Stukjes Pompoen 450 g",
         "price": 1.89,
-        "price_status": "winkelprijswaarneming · 2026-11-28",
-        "checked_date": "2026-11-28"
+        "price_status": "winkelprijswaarneming · 2026-11-29",
+        "checked_date": "2026-11-29"
       },
       "sperziebonen": {
         "state": "price_observed",
@@ -299,8 +299,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-sperziebonen-gebroken-750-g-785878STK",
         "product_name": "Jumbo Sperziebonen Gebroken 750 g",
         "price": 1.44,
-        "price_status": "winkelprijswaarneming · 2026-11-28",
-        "checked_date": "2026-11-28"
+        "price_status": "winkelprijswaarneming · 2026-11-29",
+        "checked_date": "2026-11-29"
       },
       "bospeen": {
         "state": "needs_source",
@@ -326,8 +326,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-houdbare-volle-melk-1-l-49608STK",
         "product_name": "Jumbo Houdbare Volle Melk 1 L",
         "price": 0.98,
-        "price_status": "winkelprijswaarneming · 2026-11-28",
-        "checked_date": "2026-11-28"
+        "price_status": "winkelprijswaarneming · 2026-11-29",
+        "checked_date": "2026-11-29"
       },
       "skuumkoppe": {
         "state": "price_observed",
