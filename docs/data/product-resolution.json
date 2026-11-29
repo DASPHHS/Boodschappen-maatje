@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T23:39:05.761Z",
+  "generated_at": "2026-11-29T14:11:51.929Z",
   "checked_date": "2026-11-29",
   "summary": {
     "profiles": 20,
@@ -263,8 +263,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-gemengd-gehakt-2-x-500g-649263TRA",
         "product_name": "Jumbo Gemengd Gehakt 2 x 500g",
         "price": 4.99,
-        "price_status": "winkelprijswaarneming · 2026-11-28",
-        "checked_date": "2026-11-28"
+        "price_status": "winkelprijswaarneming · 2026-11-29",
+        "checked_date": "2026-11-29"
       },
       "kipfilet": {
         "state": "price_observed",
@@ -272,8 +272,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-kipfilet-800-g-753633KGR",
         "product_name": "Jumbo Kipfilet 800 g",
         "price": 9.19,
-        "price_status": "winkelprijswaarneming · 2026-11-28",
-        "checked_date": "2026-11-28"
+        "price_status": "winkelprijswaarneming · 2026-11-29",
+        "checked_date": "2026-11-29"
       },
       "vis": {
         "state": "price_observed",
@@ -281,8 +281,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-koolvis-filet-400-g-713748DS",
         "product_name": "Jumbo Koolvis Filet 400 g",
         "price": 2.65,
-        "price_status": "winkelprijswaarneming · 2026-11-28",
-        "checked_date": "2026-11-28"
+        "price_status": "winkelprijswaarneming · 2026-11-29",
+        "checked_date": "2026-11-29"
       },
       "pompoen": {
         "state": "price_observed",
@@ -371,8 +371,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-citroengras-100-g-458824STK",
         "product_name": "Jumbo Citroengras 100 g",
         "price": 3.55,
-        "price_status": "winkelprijswaarneming · 2026-11-28",
-        "checked_date": "2026-11-28"
+        "price_status": "winkelprijswaarneming · 2026-11-29",
+        "checked_date": "2026-11-29"
       }
     },
     "ah": {
