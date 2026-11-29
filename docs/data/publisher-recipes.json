@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_policy": "publisher_link_metadata_only",
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-11-29",
   "notice": "Geselecteerde recepten van originele uitgevers, waaronder Allerhande en HelloFresh. Alleen feitelijke metadata en directe links; volledige receptinstructies, afbeeldingen en ingredientenlijsten blijven bij de uitgever. Titel-/familiekoppelingen bevestigen niet de ingredientvarianten of supermarktprijzen.",
   "recipes": [
     {
@@ -8461,7 +8461,7 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
+      "last_checked": "2026-11-29",
       "ingredient_families": [
         "aardappelen",
         "eieren",
@@ -8470,7 +8470,7 @@
       ],
       "ingredient_evidence": "publisher_recipe_schema",
       "cuisine": "Nedeländsk",
-      "ingredient_checked_at": "2026-11-25T17:40:03.519346+00:00",
+      "ingredient_checked_at": "2026-11-29T15:53:37.334770+00:00",
       "ingredient_profiles": [
         {
           "family": "aardappelen",
@@ -11700,7 +11700,7 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-11-29",
       "ingredient_families": [
         "aardappelen",
         "boerenkool",
@@ -11711,7 +11711,7 @@
       ],
       "ingredient_evidence": "publisher_recipe_schema",
       "cuisine": "Italiaans",
-      "ingredient_checked_at": "2026-11-26T17:20:35.354624+00:00",
+      "ingredient_checked_at": "2026-11-29T15:53:55.865178+00:00",
       "ingredient_profiles": [
         {
           "family": "aardappelen",
@@ -13535,8 +13535,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:13.009519+00:00",
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:52:50.257429+00:00",
       "ingredient_profiles": [
         {
           "family": "ui",
@@ -13593,8 +13593,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:13.009548+00:00",
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:52:50.257470+00:00",
       "ingredient_profiles": [
         {
           "family": "ui",
@@ -13667,8 +13667,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:15.980065+00:00",
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:52:51.047341+00:00",
       "ingredient_profiles": [
         {
           "family": "ui",
@@ -13743,8 +13743,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:15.980093+00:00",
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:52:51.047384+00:00",
       "ingredient_profiles": [
         {
           "family": "ui",
@@ -13823,8 +13823,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:17.130036+00:00",
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:52:52.297674+00:00",
       "ingredient_profiles": [
         {
           "family": "paprika",
@@ -13887,8 +13887,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:17.130062+00:00",
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:52:54.160645+00:00",
       "ingredient_profiles": [
         {
           "family": "kip",
@@ -13949,8 +13949,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:17.883662+00:00",
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:52:54.904241+00:00",
       "ingredient_profiles": [
         {
           "family": "prei",
@@ -14007,8 +14007,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:18.248474+00:00",
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:52:54.934989+00:00",
       "ingredient_profiles": [
         {
           "family": "ui",
@@ -14710,8 +14710,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:19.036218+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:52:55.676813+00:00"
     },
     {
       "id": "hf-page-c71f7a100e9557",
@@ -14764,8 +14764,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:19.774949+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:52:58.210649+00:00"
     },
     {
       "id": "hf-page-90d2874c83911c",
@@ -14839,8 +14839,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:23.746033+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:01.942892+00:00"
     },
     {
       "id": "hf-page-970e9f55ead5d3",
@@ -14911,8 +14911,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:23.746063+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:02.675156+00:00"
     },
     {
       "id": "hf-page-ea3a12f01ca240",
@@ -14965,8 +14965,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:24.564233+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:03.449961+00:00"
     },
     {
       "id": "hf-page-d15836ae6ecc78",
@@ -15029,8 +15029,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:27.445952+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:04.048655+00:00"
     },
     {
       "id": "hf-page-4dba433820d591",
@@ -15101,8 +15101,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:28.373144+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:04.822474+00:00"
     },
     {
       "id": "hf-page-bcc33739d64118",
@@ -15145,8 +15145,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:28.373172+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:04.822508+00:00"
     },
     {
       "id": "hf-page-c8b555a43e6adb",
@@ -15209,8 +15209,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:30.819677+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:09.584142+00:00"
     },
     {
       "id": "hf-page-73c5fad22e06b4",
@@ -15263,8 +15263,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:30.819717+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:09.584175+00:00"
     },
     {
       "id": "hf-page-c10b596ef4afdc",
@@ -15315,8 +15315,8 @@
       "vegetable_families": 0,
       "has_legumes": true,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:31.534910+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:10.249444+00:00"
     },
     {
       "id": "hf-page-c7cfb0b663b85d",
@@ -15378,8 +15378,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:32.256938+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:10.612749+00:00"
     },
     {
       "id": "hf-page-de02eb7c77d0ca",
@@ -15442,8 +15442,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:34.517902+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:11.362361+00:00"
     },
     {
       "id": "hf-page-712a5e34c66429",
@@ -15517,8 +15517,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:49.278969+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:25.043967+00:00"
     },
     {
       "id": "hf-page-5ea228d5e4ffdd",
@@ -15599,8 +15599,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:51.850639+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:28.794948+00:00"
     },
     {
       "id": "hf-page-c09b6ea5134734",
@@ -15673,8 +15673,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:51.850670+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:28.794988+00:00"
     },
     {
       "id": "hf-page-f2ed5926f87ec7",
@@ -15728,8 +15728,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:52.695168+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:29.580440+00:00"
     },
     {
       "id": "hf-page-736f837639dd23",
@@ -15792,8 +15792,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:40:02.086479+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:37.303646+00:00"
     },
     {
       "id": "ah-sitemap-r-r1185253",
@@ -16112,7 +16112,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_sitemap_title_only",
-      "last_checked": "2026-11-02"
+      "last_checked": "2026-11-02",
+      "ingredient_checked_at": "2026-11-29T15:53:57.188975+00:00"
     },
     {
       "id": "ah-sitemap-r-r1199085",
@@ -16130,7 +16131,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_sitemap_title_only",
-      "last_checked": "2026-11-02"
+      "last_checked": "2026-11-02",
+      "ingredient_checked_at": "2026-11-29T15:53:57.189004+00:00"
     },
     {
       "id": "ah-sitemap-r-r1200229",
@@ -17527,8 +17529,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-26",
-      "ingredient_checked_at": "2026-11-26T17:20:39.291145+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:56.524066+00:00"
     },
     {
       "id": "hf-page-901b9db26f0cf3",
@@ -17600,8 +17602,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-26",
-      "ingredient_checked_at": "2026-11-26T17:20:39.291173+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:56.617105+00:00"
     },
     {
       "id": "hf-page-8fc318a982f332",
@@ -18823,8 +18825,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:52.695194+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:29.580474+00:00"
     },
     {
       "id": "hf-page-91d0c40965670e",
@@ -18895,8 +18897,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:54.471112+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:30.328758+00:00"
     },
     {
       "id": "hf-page-ad1aebadbe2c96",
@@ -18977,8 +18979,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:54.471141+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:30.399319+00:00"
     },
     {
       "id": "hf-page-673b0d1931744f",
@@ -19051,8 +19053,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:56.828836+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:31.159834+00:00"
     },
     {
       "id": "hf-page-856e5190e6b0d0",
@@ -19125,8 +19127,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:56.866249+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:31.162590+00:00"
     },
     {
       "id": "ah-sitemap-r-r1197098",
@@ -19672,8 +19674,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:57.684201+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:32.898943+00:00"
     },
     {
       "id": "hf-page-feeb977b308945",
@@ -19736,8 +19738,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:59.084141+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:34.571425+00:00"
     },
     {
       "id": "hf-page-f3958390bafa3a",
@@ -19790,8 +19792,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:59.863797+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:35.337398+00:00"
     },
     {
       "id": "hf-page-61258a1e86e222",
@@ -19852,8 +19854,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:40:01.307912+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:36.545024+00:00"
     },
     {
       "id": "ah-sitemap-r-r1194979",
@@ -20387,8 +20389,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:20.588728+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:52:58.976669+00:00"
     },
     {
       "id": "hf-page-ee71f9c3e17af9",
@@ -20471,8 +20473,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:22.018921+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:52:58.976698+00:00"
     },
     {
       "id": "hf-page-b2962055107444",
@@ -20513,8 +20515,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:22.816123+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:52:59.771941+00:00"
     },
     {
       "id": "hf-page-320ca834423fc8",
@@ -20567,8 +20569,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:22.854387+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:52:59.771971+00:00"
     },
     {
       "id": "ah-sitemap-r-r1197602",
@@ -28845,8 +28847,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:40:04.328185+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:39.208942+00:00"
     },
     {
       "id": "hf-page-e63ec71132ae1d",
@@ -28899,8 +28901,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:40:06.012301+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:39.674813+00:00"
     },
     {
       "id": "hf-page-89deb4381803e5",
@@ -28943,8 +28945,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:40:06.866199+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:40.416857+00:00"
     },
     {
       "id": "hf-page-881c889ac50b5a",
@@ -29017,8 +29019,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:40:10.230303+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:41.822487+00:00"
     },
     {
       "id": "hf-page-2c47b146e83d29",
@@ -29101,8 +29103,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-26",
-      "ingredient_checked_at": "2026-11-26T17:20:30.504463+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:50.568736+00:00"
     },
     {
       "id": "hf-page-97e6ebbb3cca5b",
@@ -29155,8 +29157,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-26",
-      "ingredient_checked_at": "2026-11-26T17:20:31.940868+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:52.061273+00:00"
     },
     {
       "id": "hf-page-b851adc850628e",
@@ -29199,8 +29201,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-26",
-      "ingredient_checked_at": "2026-11-26T17:20:34.590228+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:52.817376+00:00"
     },
     {
       "id": "ah-sitemap-r-r719874",
@@ -29608,8 +29610,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:34.517929+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:12.689333+00:00"
     },
     {
       "id": "hf-page-c7d2adfce57f3a",
@@ -29662,8 +29664,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:35.310993+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:13.442423+00:00"
     },
     {
       "id": "hf-page-2b7d29b2690929",
@@ -29714,8 +29716,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:37.590217+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:14.048642+00:00"
     },
     {
       "id": "hf-page-6174bc76efeae4",
@@ -29788,8 +29790,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:38.379225+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:14.778459+00:00"
     },
     {
       "id": "hf-page-d48e6bf90554c3",
@@ -29862,8 +29864,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:43.269186+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:16.906180+00:00"
     },
     {
       "id": "hf-page-003b77a24def6b",
@@ -29934,8 +29936,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:44.159670+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:17.654456+00:00"
     },
     {
       "id": "hf-page-6766bd3f0a804c",
@@ -29989,8 +29991,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:44.159701+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:17.682782+00:00"
     },
     {
       "id": "hf-page-0c1ca4256fa75f",
@@ -30053,8 +30055,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:46.264864+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:20.114041+00:00"
     },
     {
       "id": "hf-page-08003136491a44",
@@ -30114,8 +30116,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:46.264891+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:20.114093+00:00"
     },
     {
       "id": "hf-page-e0e77167283092",
@@ -30148,8 +30150,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:47.076933+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:20.843002+00:00"
     },
     {
       "id": "hf-page-4bedd9b7a5f0e7",
@@ -30192,8 +30194,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:47.076963+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:20.843041+00:00"
     },
     {
       "id": "hf-page-4381172a7add8c",
@@ -30266,8 +30268,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:47.866884+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:23.540363+00:00"
     },
     {
       "id": "hf-page-fdd221c2bcae99",
@@ -30330,8 +30332,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:48.301139+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:24.270434+00:00"
     },
     {
       "id": "hf-page-5c1ca4b4523811",
@@ -30353,8 +30355,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:49.104349+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:24.947499+00:00"
     },
     {
       "id": "hf-page-b1067fcab2ca51",
@@ -33995,8 +33997,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:06.930346+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:52:46.555666+00:00"
     },
     {
       "id": "hf-page-50904d19e0e0ab",
@@ -34059,8 +34061,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:07.651556+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:52:46.982006+00:00"
     },
     {
       "id": "hf-page-debce3f3c3842a",
@@ -34113,8 +34115,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:08.434217+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:52:48.761684+00:00"
     },
     {
       "id": "hf-page-3ff881215193cc",
@@ -34167,8 +34169,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-25",
-      "ingredient_checked_at": "2026-11-25T17:39:10.525641+00:00"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:52:49.479705+00:00"
     },
     {
       "id": "hf-page-e369f59af8acd0",
@@ -36716,7 +36718,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-26"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:42.601335+00:00"
     },
     {
       "id": "hf-page-cbadb7923edf92",
@@ -36797,7 +36800,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-26"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:42.601371+00:00"
     },
     {
       "id": "hf-page-7799b0dca9be1e",
@@ -36850,7 +36854,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-26"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:43.341562+00:00"
     },
     {
       "id": "hf-page-485fa572eaf453",
@@ -36903,7 +36908,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-26"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:43.368905+00:00"
     },
     {
       "id": "hf-page-2ce8e6b8215517",
@@ -36946,7 +36952,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-26"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:46.210897+00:00"
     },
     {
       "id": "hf-page-19a6898fb36f69",
@@ -37029,7 +37036,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-26"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:46.210939+00:00"
     },
     {
       "id": "hf-page-4824e6e9e4f289",
@@ -37052,7 +37060,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-26"
+      "last_checked": "2026-11-26",
+      "ingredient_checked_at": "2026-11-29T15:53:46.849177+00:00"
     },
     {
       "id": "hf-page-b9935a92889690",
@@ -37125,7 +37134,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-26"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:46.941562+00:00"
     },
     {
       "id": "hf-page-007b3af57222ca",
@@ -37197,7 +37207,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-26"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:47.709836+00:00"
     },
     {
       "id": "hf-page-0a52b681d970b8",
@@ -37238,7 +37249,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-26"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:47.709869+00:00"
     },
     {
       "id": "hf-page-841f6f604fa910",
@@ -37291,7 +37303,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-26"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:48.665499+00:00"
     },
     {
       "id": "hf-page-b42388de7eb4ae",
@@ -37334,7 +37347,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-26"
+      "last_checked": "2026-11-29",
+      "ingredient_checked_at": "2026-11-29T15:53:48.665526+00:00"
     }
   ]
 }
