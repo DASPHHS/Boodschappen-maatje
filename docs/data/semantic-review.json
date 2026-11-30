@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "policy_version": "2026-11-01.2",
-  "generated_at": "2026-11-30T00:06:43.319Z",
-  "source_date": "2026-11-27",
-  "source_commit": "b7e1d2345c03995f666cd078f83760b0ee12df44",
+  "generated_at": "2026-11-30T16:51:37.923Z",
+  "source_date": "2026-11-30",
+  "source_commit": "7dea1d7acbd8097450f7c9683c59a4d9578e2a7f",
   "counts": {
-    "match": 242,
-    "partial": 341,
+    "match": 248,
+    "partial": 348,
     "reject": 212
   },
   "profiles": {
@@ -40,17 +40,18 @@
       "groups": {}
     },
     "pindakaas": {
-      "match": 43,
-      "partial": 36,
+      "match": 44,
+      "partial": 37,
       "reject": 9,
       "reasons": {
-        "productkenmerken en verpakking passen": 43,
+        "productkenmerken en verpakking passen": 44,
         "niet herkende productbeschrijving: noot": 3,
         "niet herkende productbeschrijving: creamy": 4,
         "niet herkende productbeschrijving: crispy ch": 1,
         "niet herkende productbeschrijving: kruidnot": 1,
         "niet herkende productbeschrijving: voor vogel": 1,
         "niet herkende productbeschrijving: surinaamse": 1,
+        "niet herkende productbeschrijving: vogelhuis": 1,
         "andere productvorm: prepared": 3,
         "niet herkende productbeschrijving: fijngemalen": 1,
         "andere productvorm: powder": 1,
@@ -145,7 +146,7 @@
         "peanut_butter|plain||naturel · structuur niet vermeld · regulier|inhoud onbekend": {
           "label": "Pindakaas · naturel · structuur niet vermeld · regulier · inhoud niet bevestigd",
           "stores": {
-            "lidl": 3
+            "lidl": 4
           }
         },
         "peanut_butter|plain||naturel · met stukjes · regulier|inhoud onbekend": {
@@ -183,13 +184,13 @@
       }
     },
     "kwark": {
-      "match": 19,
+      "match": 20,
       "partial": 39,
       "reject": 1,
       "reasons": {
         "niet herkende productbeschrijving: almhof": 1,
         "niet herkende productbeschrijving: campina": 2,
-        "productkenmerken en verpakking passen": 19,
+        "productkenmerken en verpakking passen": 20,
         "niet herkende productbeschrijving: lactofree lactosevrij": 1,
         "niet herkende productbeschrijving: n vleugje aardbei": 1,
         "niet herkende productbeschrijving: n vleugje vanille": 1,
@@ -299,7 +300,7 @@
         "quark|plain|mager|naturel · lactose niet gespecificeerd|inhoud onbekend": {
           "label": "Kwark · mager · naturel · lactose niet gespecificeerd · inhoud niet bevestigd",
           "stores": {
-            "lidl": 2
+            "lidl": 3
           }
         },
         "quark|plain|mager|naturel · biologisch · lactose niet gespecificeerd|kg": {
@@ -439,12 +440,12 @@
       }
     },
     "tofu": {
-      "match": 14,
+      "match": 15,
       "partial": 14,
       "reject": 3,
       "reasons": {
         "niet herkende productbeschrijving: pl": 1,
-        "productkenmerken en verpakking passen": 14,
+        "productkenmerken en verpakking passen": 15,
         "niet herkende productbeschrijving: sw chi gem": 1,
         "niet herkende productbeschrijving: sweet chili": 2,
         "niet herkende productbeschrijving: kimbap fried": 1,
@@ -514,7 +515,7 @@
         "tofu|plain|naturel|naturel · biologisch|inhoud onbekend": {
           "label": "Tofu · naturel · naturel · biologisch · naturel; bewaarmethode niet vermeld · inhoud niet bevestigd",
           "stores": {
-            "lidl": 2
+            "lidl": 3
           }
         },
         "tempeh|plain||naturel|kg": {
@@ -554,11 +555,11 @@
       }
     },
     "gemengdgehakt": {
-      "match": 7,
+      "match": 8,
       "partial": 0,
       "reject": 2,
       "reasons": {
-        "productkenmerken en verpakking passen": 7,
+        "productkenmerken en verpakking passen": 8,
         "andere productvorm: seasoned": 2
       },
       "samples": [
@@ -576,6 +577,12 @@
         }
       ],
       "groups": {
+        "mince|plain|gemengd|naturel|inhoud onbekend": {
+          "label": "Gehakt · gemengd · naturel; bewaarmethode niet vermeld · inhoud niet bevestigd",
+          "stores": {
+            "lidl": 2
+          }
+        },
         "mince|plain|gemengd|naturel|kg": {
           "label": "Gehakt · gemengd · naturel; bewaarmethode niet vermeld · per kg",
           "stores": {
@@ -583,21 +590,15 @@
             "jumbo": 1,
             "ah": 3
           }
-        },
-        "mince|plain|gemengd|naturel|inhoud onbekend": {
-          "label": "Gehakt · gemengd · naturel; bewaarmethode niet vermeld · inhoud niet bevestigd",
-          "stores": {
-            "lidl": 1
-          }
         }
       }
     },
     "kipfilet": {
-      "match": 48,
+      "match": 49,
       "partial": 67,
       "reject": 75,
       "reasons": {
-        "productkenmerken en verpakking passen": 48,
+        "productkenmerken en verpakking passen": 49,
         "productnaam of uitsluitingen passen niet": 5,
         "andere productvorm: cooked": 53,
         "niet herkende productbeschrijving: a la minute": 4,
@@ -716,7 +717,7 @@
         "chicken_breast|plain||naturel|inhoud onbekend": {
           "label": "Kipfilet · naturel; bewaarmethode niet vermeld · inhoud niet bevestigd",
           "stores": {
-            "lidl": 14,
+            "lidl": 15,
             "ah": 3
           }
         },
@@ -737,21 +738,19 @@
       }
     },
     "vis": {
-      "match": 47,
-      "partial": 21,
+      "match": 48,
+      "partial": 20,
       "reject": 28,
       "reasons": {
-        "productkenmerken en verpakking passen": 47,
+        "productkenmerken en verpakking passen": 48,
         "niet herkende productbeschrijving: blue planet": 1,
-        "niet herkende productbeschrijving: deense": 1,
-        "niet herkende productbeschrijving: deense ger": 1,
+        "niet herkende productbeschrijving: deense": 2,
         "niet herkende productbeschrijving: gemarin": 1,
         "niet herkende productbeschrijving: haasjes": 1,
         "andere productvorm: breaded": 1,
         "productnaam of uitsluitingen passen niet": 4,
         "niet herkende productbeschrijving: stripes": 1,
         "niet herkende productbeschrijving: mowi": 1,
-        "niet herkende productbeschrijving: ger": 1,
         "andere productvorm: preserved": 1,
         "niet herkende productbeschrijving: marinade": 1,
         "niet herkende productbeschrijving: nori wasa": 1,
@@ -784,9 +783,9 @@
         },
         {
           "store": "lidl",
-          "name": "Deense ger. forel",
+          "name": "Deense forel",
           "status": "partial",
-          "reason": "niet herkende productbeschrijving: deense ger"
+          "reason": "niet herkende productbeschrijving: deense"
         },
         {
           "store": "lidl",
@@ -824,6 +823,12 @@
           "label": "Koolvis · naturel; bewaarmethode niet vermeld · per kg",
           "stores": {
             "lidl": 2
+          }
+        },
+        "pollock|plain||naturel|inhoud onbekend": {
+          "label": "Koolvis · naturel; bewaarmethode niet vermeld · inhoud niet bevestigd",
+          "stores": {
+            "lidl": 1
           }
         },
         "salmon|plain||naturel · biologisch|inhoud onbekend": {
@@ -883,21 +888,25 @@
     },
     "pompoen": {
       "match": 10,
-      "partial": 33,
+      "partial": 40,
       "reject": 43,
       "reasons": {
         "productkenmerken en verpakking passen": 10,
+        "niet herkende productbeschrijving: patisson": 2,
+        "niet herkende productbeschrijving: acorn": 2,
+        "niet herkende productbeschrijving: bleu": 1,
+        "niet herkende productbeschrijving: grijs": 2,
+        "niet herkende productbeschrijving: muskaat": 1,
+        "niet herkende productbeschrijving: sweet": 1,
         "andere productvorm: prepared": 10,
         "niet herkende productbeschrijving: focaccia": 1,
         "andere productvorm: preserved": 1,
         "niet herkende productbeschrijving: led": 1,
         "niet herkende productbeschrijving: lidlmini": 1,
-        "niet herkende productbeschrijving: acorn": 1,
         "niet herkende productbeschrijving: blue ballet": 1,
-        "niet herkende productbeschrijving: grijs": 1,
         "niet herkende productbeschrijving: halloween": 1,
         "niet herkende productbeschrijving: muskaat mini": 1,
-        "niet herkende productbeschrijving: patisson": 1,
+        "niet herkende productbeschrijving: pie": 1,
         "niet herkende productbeschrijving: spaghetti": 2,
         "niet herkende productbeschrijving: sw lightning": 1,
         "andere productvorm: mixed": 3,
@@ -926,7 +935,43 @@
       "samples": [
         {
           "store": "lidl",
-          "name": "Borrelbrood pompoen",
+          "name": "Bio Patisson pompoen",
+          "status": "partial",
+          "reason": "niet herkende productbeschrijving: patisson"
+        },
+        {
+          "store": "lidl",
+          "name": "Bio pompoen Acorn",
+          "status": "partial",
+          "reason": "niet herkende productbeschrijving: acorn"
+        },
+        {
+          "store": "lidl",
+          "name": "Bio pompoen bleu",
+          "status": "partial",
+          "reason": "niet herkende productbeschrijving: bleu"
+        },
+        {
+          "store": "lidl",
+          "name": "Bio pompoen grijs",
+          "status": "partial",
+          "reason": "niet herkende productbeschrijving: grijs"
+        },
+        {
+          "store": "lidl",
+          "name": "Bio pompoen Muskaat",
+          "status": "partial",
+          "reason": "niet herkende productbeschrijving: muskaat"
+        },
+        {
+          "store": "lidl",
+          "name": "Bio pompoen sweet",
+          "status": "partial",
+          "reason": "niet herkende productbeschrijving: sweet"
+        },
+        {
+          "store": "lidl",
+          "name": "Borrelpizza pompoen",
           "status": "reject",
           "reason": "andere productvorm: prepared"
         },
@@ -935,42 +980,6 @@
           "name": "Focaccia met pompoen",
           "status": "partial",
           "reason": "niet herkende productbeschrijving: focaccia"
-        },
-        {
-          "store": "lidl",
-          "name": "Hak pompoen orzo",
-          "status": "reject",
-          "reason": "andere productvorm: preserved"
-        },
-        {
-          "store": "lidl",
-          "name": "LED-pompoen-0515558",
-          "status": "partial",
-          "reason": "niet herkende productbeschrijving: led"
-        },
-        {
-          "store": "lidl",
-          "name": "LidlMini Pompoen",
-          "status": "partial",
-          "reason": "niet herkende productbeschrijving: lidlmini"
-        },
-        {
-          "store": "lidl",
-          "name": "Pompoen acorn",
-          "status": "partial",
-          "reason": "niet herkende productbeschrijving: acorn"
-        },
-        {
-          "store": "lidl",
-          "name": "Pompoen blue ballet",
-          "status": "partial",
-          "reason": "niet herkende productbeschrijving: blue ballet"
-        },
-        {
-          "store": "lidl",
-          "name": "Pompoen grijs",
-          "status": "partial",
-          "reason": "niet herkende productbeschrijving: grijs"
         }
       ],
       "groups": {
