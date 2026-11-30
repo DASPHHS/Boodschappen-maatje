@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T17:28:08.639Z",
+  "generated_at": "2026-11-30T19:02:00.784Z",
   "checked_date": "2026-11-30",
   "summary": {
     "profiles": 20,
@@ -215,9 +215,9 @@
       "pindakaas": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/calve-pindakaas-stukjes-pinda-650-g-216434STK",
-        "product_name": "Calvé Pindakaas Stukjes Pinda 650 g",
-        "price": 4.79,
+        "source": "https://www.jumbo.com/producten/jumbo-pindakaas-naturel-600-g-618591POT",
+        "product_name": "Jumbo Pindakaas Naturel 600 g",
+        "price": 1.34,
         "price_status": "winkelprijswaarneming · 2026-11-30",
         "checked_date": "2026-11-30"
       },
@@ -245,7 +245,7 @@
         "source": "https://www.jumbo.com/producten/jumbo-ongebrande-walnoten-voordeelverpakking-500-g-561766TAS",
         "product_name": "Jumbo Ongebrande Walnoten Voordeelverpakking 500 g",
         "price": 6.19,
-        "price_status": "externe prijswaarneming · 2026-11-30",
+        "price_status": "winkelprijswaarneming · 2026-11-30",
         "checked_date": "2026-11-30"
       },
       "tofu": {
@@ -254,7 +254,7 @@
         "source": "https://www.jumbo.com/producten/vivera-zachte-tofu-550-g-763479TRA",
         "product_name": "Vivera Zachte Tofu 550 g",
         "price": 1.99,
-        "price_status": "externe prijswaarneming · 2026-11-30",
+        "price_status": "winkelprijswaarneming · 2026-11-30",
         "checked_date": "2026-11-30"
       },
       "gemengdgehakt": {
@@ -335,7 +335,7 @@
         "source": "https://www.jumbo.com/producten/texels-skuumkoppe-bier-fles-6-x-300-ml-546681DS",
         "product_name": "Texels Skuumkoppe Bier Fles 6 x 300 ml",
         "price": 9.39,
-        "price_status": "externe prijswaarneming · 2026-11-30",
+        "price_status": "winkelprijswaarneming · 2026-11-30",
         "checked_date": "2026-11-30"
       },
       "skuumkoppe_00": {
