@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "policy_version": "2026-11-01.2",
-  "generated_at": "2026-12-01T09:09:51.436Z",
+  "generated_at": "2026-12-01T23:47:18.329Z",
   "source_date": "2026-11-30",
   "source_commit": "7dea1d7acbd8097450f7c9683c59a4d9578e2a7f",
   "counts": {
     "match": 248,
-    "partial": 348,
-    "reject": 212
+    "partial": 349,
+    "reject": 211
   },
   "profiles": {
     "sungold": {
@@ -1282,17 +1282,17 @@
     },
     "volle_melk": {
       "match": 7,
-      "partial": 10,
-      "reject": 6,
+      "partial": 11,
+      "reject": 5,
       "reasons": {
         "productkenmerken en verpakking passen": 7,
         "exacte inhoud ontbreekt": 3,
-        "verpakkingsgrootte verschilt": 4,
+        "verpakkingsgrootte verschilt": 3,
         "niet herkende productbeschrijving: 12x1": 1,
+        "niet herkende productbeschrijving: campina": 4,
         "niet herkende productbeschrijving: voordeelpak": 1,
         "productnaam of uitsluitingen passen niet": 2,
         "niet herkende productbeschrijving: pack": 1,
-        "niet herkende productbeschrijving: campina": 3,
         "niet herkende productbeschrijving: campina pack": 1
       },
       "samples": [
@@ -1329,8 +1329,8 @@
         {
           "store": "jumbo",
           "name": "Campina Langlekker volle melk voordeel 4 x 1 L",
-          "status": "reject",
-          "reason": "verpakkingsgrootte verschilt"
+          "status": "partial",
+          "reason": "niet herkende productbeschrijving: campina"
         },
         {
           "store": "jumbo",
@@ -3676,6 +3676,17 @@
       "url": "https://www.jumbo.com/producten/campina-langlekker-volle-melk-12x1-l-293405DSL",
       "reason": "niet herkende productbeschrijving: 12x1",
       "fingerprint": "090595c3e2dacdd4a325610a"
+    },
+    {
+      "profile": "volle_melk",
+      "priority": 1,
+      "store": "jumbo",
+      "product_id": "campina-langlekker-volle-melk-voordeel-4-x-1-l-293487STK",
+      "name": "Campina Langlekker volle melk voordeel 4 x 1 L",
+      "pack": "4 x 1 liter",
+      "url": "https://www.jumbo.com/producten/campina-langlekker-volle-melk-voordeel-4-x-1-l-293487STK",
+      "reason": "niet herkende productbeschrijving: campina",
+      "fingerprint": "f62b6194d4daca793e3845b2"
     },
     {
       "profile": "volle_melk",
