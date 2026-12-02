@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T02:10:47.552Z",
+  "generated_at": "2026-12-02T08:18:55.972Z",
   "checked_date": "2026-12-02",
   "summary": {
     "profiles": 20,
@@ -235,9 +235,9 @@
         "reason": null,
         "source": "https://www.jumbo.com/producten/dreft-platinum-all-in-one-vaatwastabletten-original-39-capsules-620977ZK",
         "product_name": "Dreft Platinum All In One Vaatwastabletten, Original, 39 Capsules",
-        "price": 20.29,
-        "price_status": "externe prijswaarneming · 2026-11-30",
-        "checked_date": "2026-11-30"
+        "price": 10.14,
+        "price_status": "externe actiemelding · t/m 2026-12-13",
+        "checked_date": "2026-12-02"
       },
       "walnoten": {
         "state": "price_observed",
@@ -334,18 +334,18 @@
         "reason": null,
         "source": "https://www.jumbo.com/producten/texels-skuumkoppe-bier-fles-6-x-300-ml-546681DS",
         "product_name": "Texels Skuumkoppe Bier Fles 6 x 300 ml",
-        "price": 9.39,
-        "price_status": "externe prijswaarneming · 2026-11-30",
-        "checked_date": "2026-11-30"
+        "price": 7.04,
+        "price_status": "externe actiemelding · t/m 2026-12-08",
+        "checked_date": "2026-12-02"
       },
       "skuumkoppe_00": {
         "state": "price_observed",
         "reason": null,
         "source": "https://www.jumbo.com/producten/texels-skuumkoppe-00-bier-fles-6-x-300ml-603195TRA",
         "product_name": "Texels Skuumkoppe 0.0 Bier Fles 6 x 300ml",
-        "price": 9.39,
-        "price_status": "externe prijswaarneming · 2026-11-30",
-        "checked_date": "2026-11-30"
+        "price": 7.04,
+        "price_status": "externe actiemelding · t/m 2026-12-08",
+        "checked_date": "2026-12-02"
       },
       "soto_boemboe": {
         "state": "needs_variant_evidence",
