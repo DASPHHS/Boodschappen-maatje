@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T23:47:20.323Z",
+  "generated_at": "2026-12-02T02:10:47.552Z",
   "checked_date": "2026-12-02",
   "summary": {
     "profiles": 20,
@@ -263,8 +263,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-gemengd-gehakt-2-x-500g-649263TRA",
         "product_name": "Jumbo Gemengd Gehakt 2 x 500g",
         "price": 7.99,
-        "price_status": "winkelprijswaarneming · 2026-12-01",
-        "checked_date": "2026-12-01"
+        "price_status": "winkelprijswaarneming · 2026-12-02",
+        "checked_date": "2026-12-02"
       },
       "kipfilet": {
         "state": "price_observed",
@@ -287,20 +287,20 @@
       "pompoen": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-blokjes-pompoen-400-g-591347STK",
-        "product_name": "Jumbo Blokjes Pompoen 400 g",
-        "price": 3.69,
-        "price_status": "winkelprijswaarneming · 2026-12-01",
-        "checked_date": "2026-12-01"
+        "source": "https://www.jumbo.com/producten/jumbo-stukjes-pompoen-450-g-457789ZK",
+        "product_name": "Jumbo Stukjes Pompoen 450 g",
+        "price": 1.89,
+        "price_status": "winkelprijswaarneming · 2026-12-02",
+        "checked_date": "2026-12-02"
       },
       "sperziebonen": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-sperziebonen-gebroken-450-g-780728ZK",
-        "product_name": "Jumbo Sperziebonen Gebroken 450 g",
-        "price": 1.19,
-        "price_status": "winkelprijswaarneming · 2026-12-01",
-        "checked_date": "2026-12-01"
+        "source": "https://www.jumbo.com/producten/jumbo-sperziebonen-gebroken-750-g-785878STK",
+        "product_name": "Jumbo Sperziebonen Gebroken 750 g",
+        "price": 1.44,
+        "price_status": "winkelprijswaarneming · 2026-12-02",
+        "checked_date": "2026-12-02"
       },
       "bospeen": {
         "state": "needs_source",
@@ -371,8 +371,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-citroengras-100-g-458824STK",
         "product_name": "Jumbo Citroengras 100 g",
         "price": 3.55,
-        "price_status": "winkelprijswaarneming · 2026-12-01",
-        "checked_date": "2026-12-01"
+        "price_status": "winkelprijswaarneming · 2026-12-02",
+        "checked_date": "2026-12-02"
       }
     },
     "ah": {
