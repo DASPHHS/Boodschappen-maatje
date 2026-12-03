@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T04:55:37.144Z",
+  "generated_at": "2026-12-03T07:04:30.485Z",
   "checked_date": "2026-12-03",
   "summary": {
     "profiles": 20,
@@ -215,20 +215,20 @@
       "pindakaas": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-pindakaas-naturel-600-g-618591POT",
-        "product_name": "Jumbo Pindakaas Naturel 600 g",
-        "price": 1.34,
-        "price_status": "externe prijswaarneming · 2026-12-02",
-        "checked_date": "2026-12-02"
+        "source": "https://www.jumbo.com/producten/jumbo-s-100-pindakaas-naturel-1-kg-668565EM",
+        "product_name": "Jumbo's 100% Pindakaas Naturel 1 kg",
+        "price": 5.59,
+        "price_status": "winkelprijswaarneming · 2026-12-03",
+        "checked_date": "2026-12-03"
       },
       "kwark": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-franse-kwark-mager-1000-g-394270CUP",
-        "product_name": "Jumbo Franse Kwark Mager 1000 g",
-        "price": 1.59,
-        "price_status": "externe prijswaarneming · 2026-12-02",
-        "checked_date": "2026-12-02"
+        "source": "https://www.jumbo.com/producten/jumbo-franse-kwark-mager-500-g-394225CUP",
+        "product_name": "Jumbo Franse Kwark Mager 500 g",
+        "price": 1.19,
+        "price_status": "winkelprijswaarneming · 2026-12-03",
+        "checked_date": "2026-12-03"
       },
       "dreft": {
         "state": "stale_or_unavailable",
@@ -317,8 +317,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-popcorn-mais-500-g-711085ZK",
         "product_name": "Jumbo Popcorn Maïs 500 g",
         "price": 2.29,
-        "price_status": "externe prijswaarneming · 2026-12-02",
-        "checked_date": "2026-12-02"
+        "price_status": "winkelprijswaarneming · 2026-12-03",
+        "checked_date": "2026-12-03"
       },
       "volle_melk": {
         "state": "price_observed",
