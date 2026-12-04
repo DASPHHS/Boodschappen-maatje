@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_policy": "publisher_link_metadata_only",
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-04",
   "notice": "Geselecteerde recepten van originele uitgevers, waaronder Allerhande en HelloFresh. Alleen feitelijke metadata en directe links; volledige receptinstructies, afbeeldingen en ingredientenlijsten blijven bij de uitgever. Titel-/familiekoppelingen bevestigen niet de ingredientvarianten of supermarktprijzen.",
   "recipes": [
     {
@@ -8461,7 +8461,7 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "ingredient_families": [
         "aardappelen",
         "eieren",
@@ -8470,7 +8470,7 @@
       ],
       "ingredient_evidence": "publisher_recipe_schema",
       "cuisine": "Nedeländsk",
-      "ingredient_checked_at": "2026-11-29T15:53:37.334770+00:00",
+      "ingredient_checked_at": "2026-12-04T08:11:49.167478+00:00",
       "ingredient_profiles": [
         {
           "family": "aardappelen",
@@ -11700,7 +11700,7 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "ingredient_families": [
         "aardappelen",
         "boerenkool",
@@ -11711,7 +11711,7 @@
       ],
       "ingredient_evidence": "publisher_recipe_schema",
       "cuisine": "Italiaans",
-      "ingredient_checked_at": "2026-11-29T15:53:55.865178+00:00",
+      "ingredient_checked_at": "2026-12-04T08:12:12.828692+00:00",
       "ingredient_profiles": [
         {
           "family": "aardappelen",
@@ -13667,8 +13667,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:52:51.047341+00:00",
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:10:46.927576+00:00",
       "ingredient_profiles": [
         {
           "family": "ui",
@@ -13743,8 +13743,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:52:51.047384+00:00",
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:10:46.927618+00:00",
       "ingredient_profiles": [
         {
           "family": "ui",
@@ -13823,8 +13823,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:52:52.297674+00:00",
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:10:50.113000+00:00",
       "ingredient_profiles": [
         {
           "family": "paprika",
@@ -13887,8 +13887,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:52:54.160645+00:00",
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:10:50.113033+00:00",
       "ingredient_profiles": [
         {
           "family": "kip",
@@ -13949,8 +13949,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:52:54.904241+00:00",
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:10:51.020392+00:00",
       "ingredient_profiles": [
         {
           "family": "prei",
@@ -14007,8 +14007,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:52:54.934989+00:00",
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:10:51.478273+00:00",
       "ingredient_profiles": [
         {
           "family": "ui",
@@ -14710,8 +14710,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:52:55.676813+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:10:53.807798+00:00"
     },
     {
       "id": "hf-page-c71f7a100e9557",
@@ -14764,8 +14764,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:52:58.210649+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:10:54.931483+00:00"
     },
     {
       "id": "hf-page-90d2874c83911c",
@@ -14839,8 +14839,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:01.942892+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:01.734814+00:00"
     },
     {
       "id": "hf-page-970e9f55ead5d3",
@@ -14911,8 +14911,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:02.675156+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:01.793050+00:00"
     },
     {
       "id": "hf-page-ea3a12f01ca240",
@@ -14965,8 +14965,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:03.449961+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:03.545560+00:00"
     },
     {
       "id": "hf-page-d15836ae6ecc78",
@@ -15029,8 +15029,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:04.048655+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:03.874941+00:00"
     },
     {
       "id": "hf-page-4dba433820d591",
@@ -15101,8 +15101,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:04.822474+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:06.139192+00:00"
     },
     {
       "id": "hf-page-bcc33739d64118",
@@ -15145,8 +15145,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:04.822508+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:06.139224+00:00"
     },
     {
       "id": "hf-page-c8b555a43e6adb",
@@ -15209,8 +15209,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:09.584142+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:08.744135+00:00"
     },
     {
       "id": "hf-page-73c5fad22e06b4",
@@ -15263,8 +15263,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:09.584175+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:08.744171+00:00"
     },
     {
       "id": "hf-page-c10b596ef4afdc",
@@ -15315,8 +15315,8 @@
       "vegetable_families": 0,
       "has_legumes": true,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:10.249444+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:09.597904+00:00"
     },
     {
       "id": "hf-page-c7cfb0b663b85d",
@@ -15378,8 +15378,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:10.612749+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:11.988537+00:00"
     },
     {
       "id": "hf-page-de02eb7c77d0ca",
@@ -15442,8 +15442,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:11.362361+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:14.046051+00:00"
     },
     {
       "id": "hf-page-712a5e34c66429",
@@ -15517,8 +15517,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:25.043967+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:34.555558+00:00"
     },
     {
       "id": "hf-page-5ea228d5e4ffdd",
@@ -15599,8 +15599,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:28.794948+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:37.239109+00:00"
     },
     {
       "id": "hf-page-c09b6ea5134734",
@@ -15673,8 +15673,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:28.794988+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:37.239145+00:00"
     },
     {
       "id": "hf-page-f2ed5926f87ec7",
@@ -15728,8 +15728,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:29.580440+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:38.107637+00:00"
     },
     {
       "id": "hf-page-736f837639dd23",
@@ -15792,8 +15792,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:37.303646+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:47.440463+00:00"
     },
     {
       "id": "ah-sitemap-r-r1185253",
@@ -16265,7 +16265,8 @@
       "vegetable_families": 0,
       "has_legumes": true,
       "review_status": "publisher_sitemap_title_only",
-      "last_checked": "2026-11-02"
+      "last_checked": "2026-11-02",
+      "ingredient_checked_at": "2026-12-04T08:12:22.207032+00:00"
     },
     {
       "id": "ah-sitemap-r-r336492",
@@ -16284,7 +16285,8 @@
       "vegetable_families": 1,
       "has_legumes": true,
       "review_status": "publisher_sitemap_title_only",
-      "last_checked": "2026-11-02"
+      "last_checked": "2026-11-02",
+      "ingredient_checked_at": "2026-12-04T08:12:22.236487+00:00"
     },
     {
       "id": "ah-sitemap-r-r1189226",
@@ -17535,8 +17537,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:56.524066+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:12:14.875300+00:00"
     },
     {
       "id": "hf-page-901b9db26f0cf3",
@@ -17608,8 +17610,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:56.617105+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:12:14.875333+00:00"
     },
     {
       "id": "hf-page-8fc318a982f332",
@@ -18831,8 +18833,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:29.580474+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:39.001500+00:00"
     },
     {
       "id": "hf-page-91d0c40965670e",
@@ -18903,8 +18905,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:30.328758+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:40.809972+00:00"
     },
     {
       "id": "hf-page-ad1aebadbe2c96",
@@ -18985,8 +18987,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:30.399319+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:40.810008+00:00"
     },
     {
       "id": "hf-page-673b0d1931744f",
@@ -19059,8 +19061,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:31.159834+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:41.657299+00:00"
     },
     {
       "id": "hf-page-856e5190e6b0d0",
@@ -19133,8 +19135,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:31.162590+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:42.691360+00:00"
     },
     {
       "id": "ah-sitemap-r-r1197098",
@@ -19680,8 +19682,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:32.898943+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:44.622353+00:00"
     },
     {
       "id": "hf-page-feeb977b308945",
@@ -19744,8 +19746,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:34.571425+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:44.622384+00:00"
     },
     {
       "id": "hf-page-f3958390bafa3a",
@@ -19798,8 +19800,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:35.337398+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:46.517032+00:00"
     },
     {
       "id": "hf-page-61258a1e86e222",
@@ -19860,8 +19862,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:36.545024+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:46.517062+00:00"
     },
     {
       "id": "ah-sitemap-r-r1194979",
@@ -20395,8 +20397,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:52:58.976669+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:10:56.870411+00:00"
     },
     {
       "id": "hf-page-ee71f9c3e17af9",
@@ -20479,8 +20481,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:52:58.976698+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:10:57.247840+00:00"
     },
     {
       "id": "hf-page-b2962055107444",
@@ -20521,8 +20523,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:52:59.771941+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:10:59.372683+00:00"
     },
     {
       "id": "hf-page-320ca834423fc8",
@@ -20575,8 +20577,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:52:59.771971+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:10:59.854623+00:00"
     },
     {
       "id": "ah-sitemap-r-r1197602",
@@ -28853,8 +28855,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:39.208942+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:51.057575+00:00"
     },
     {
       "id": "hf-page-e63ec71132ae1d",
@@ -28907,8 +28909,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:39.674813+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:51.990756+00:00"
     },
     {
       "id": "hf-page-89deb4381803e5",
@@ -28951,8 +28953,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:40.416857+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:54.311477+00:00"
     },
     {
       "id": "hf-page-881c889ac50b5a",
@@ -29025,8 +29027,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:41.822487+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:54.311513+00:00"
     },
     {
       "id": "hf-page-2c47b146e83d29",
@@ -29109,8 +29111,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:50.568736+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:12:10.297218+00:00"
     },
     {
       "id": "hf-page-97e6ebbb3cca5b",
@@ -29163,8 +29165,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:52.061273+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:12:10.297255+00:00"
     },
     {
       "id": "hf-page-b851adc850628e",
@@ -29207,8 +29209,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:52.817376+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:12:12.828659+00:00"
     },
     {
       "id": "ah-sitemap-r-r719874",
@@ -29616,8 +29618,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:12.689333+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:15.029589+00:00"
     },
     {
       "id": "hf-page-c7d2adfce57f3a",
@@ -29670,8 +29672,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:13.442423+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:16.844610+00:00"
     },
     {
       "id": "hf-page-2b7d29b2690929",
@@ -29722,8 +29724,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:14.048642+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:17.328134+00:00"
     },
     {
       "id": "hf-page-6174bc76efeae4",
@@ -29796,8 +29798,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:14.778459+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:18.222029+00:00"
     },
     {
       "id": "hf-page-d48e6bf90554c3",
@@ -29870,8 +29872,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:16.906180+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:19.128213+00:00"
     },
     {
       "id": "hf-page-003b77a24def6b",
@@ -29942,8 +29944,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:17.654456+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:22.832026+00:00"
     },
     {
       "id": "hf-page-6766bd3f0a804c",
@@ -29997,8 +29999,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:17.682782+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:22.832062+00:00"
     },
     {
       "id": "hf-page-0c1ca4256fa75f",
@@ -30061,8 +30063,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:20.114041+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:25.129802+00:00"
     },
     {
       "id": "hf-page-08003136491a44",
@@ -30122,8 +30124,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:20.114093+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:26.209301+00:00"
     },
     {
       "id": "hf-page-e0e77167283092",
@@ -30156,8 +30158,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:20.843002+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:28.618252+00:00"
     },
     {
       "id": "hf-page-4bedd9b7a5f0e7",
@@ -30200,8 +30202,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:20.843041+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:28.618284+00:00"
     },
     {
       "id": "hf-page-4381172a7add8c",
@@ -30274,8 +30276,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:23.540363+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:31.037601+00:00"
     },
     {
       "id": "hf-page-fdd221c2bcae99",
@@ -30338,8 +30340,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:24.270434+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:31.793626+00:00"
     },
     {
       "id": "hf-page-5c1ca4b4523811",
@@ -30361,8 +30363,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:24.947499+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:33.583173+00:00"
     },
     {
       "id": "hf-page-b1067fcab2ca51",
@@ -36724,8 +36726,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:42.601335+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:56.774662+00:00"
     },
     {
       "id": "hf-page-cbadb7923edf92",
@@ -36806,8 +36808,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:42.601371+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:56.774696+00:00"
     },
     {
       "id": "hf-page-7799b0dca9be1e",
@@ -36860,8 +36862,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:43.341562+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:58.748510+00:00"
     },
     {
       "id": "hf-page-485fa572eaf453",
@@ -36914,8 +36916,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:43.368905+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:11:58.748550+00:00"
     },
     {
       "id": "hf-page-2ce8e6b8215517",
@@ -36958,8 +36960,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:46.210897+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:12:00.176520+00:00"
     },
     {
       "id": "hf-page-19a6898fb36f69",
@@ -37042,8 +37044,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:46.210939+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:12:01.253174+00:00"
     },
     {
       "id": "hf-page-4824e6e9e4f289",
@@ -37067,7 +37069,7 @@
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
       "last_checked": "2026-11-26",
-      "ingredient_checked_at": "2026-11-29T15:53:46.849177+00:00"
+      "ingredient_checked_at": "2026-12-04T08:12:02.088212+00:00"
     },
     {
       "id": "hf-page-b9935a92889690",
@@ -37140,8 +37142,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:46.941562+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:12:03.424745+00:00"
     },
     {
       "id": "hf-page-007b3af57222ca",
@@ -37213,8 +37215,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:47.709836+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:12:04.274358+00:00"
     },
     {
       "id": "hf-page-0a52b681d970b8",
@@ -37255,8 +37257,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:47.709869+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:12:05.224892+00:00"
     },
     {
       "id": "hf-page-841f6f604fa910",
@@ -37309,8 +37311,8 @@
       "vegetable_families": 2,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:48.665499+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:12:06.079470+00:00"
     },
     {
       "id": "hf-page-b42388de7eb4ae",
@@ -37353,8 +37355,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-29",
-      "ingredient_checked_at": "2026-11-29T15:53:48.665526+00:00"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:12:07.752509+00:00"
     },
     {
       "id": "hf-page-79d7f06ae302d8",
@@ -37437,7 +37439,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:12:17.185959+00:00"
     },
     {
       "id": "hf-page-b2a9f1dc6b8696",
@@ -37510,7 +37513,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:12:17.185996+00:00"
     },
     {
       "id": "hf-page-32305e4c8f8c60",
@@ -37553,7 +37557,8 @@
       "vegetable_families": 0,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:12:19.327998+00:00"
     },
     {
       "id": "hf-page-4d02b5b9e862ce",
@@ -37617,7 +37622,8 @@
       "vegetable_families": 3,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:12:19.328030+00:00"
     },
     {
       "id": "hf-page-b4823c1e27ba19",
@@ -37658,7 +37664,8 @@
       "vegetable_families": 1,
       "has_legumes": true,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:12:21.564281+00:00"
     },
     {
       "id": "hf-page-9c264159e3eda4",
@@ -37722,7 +37729,8 @@
       "vegetable_families": 1,
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-04",
+      "ingredient_checked_at": "2026-12-04T08:12:21.564313+00:00"
     },
     {
       "id": "hf-page-01157f275a8f37",
@@ -43848,6 +43856,2493 @@
       "has_legumes": false,
       "review_status": "publisher_page_title_verified",
       "last_checked": "2026-12-03"
+    },
+    {
+      "id": "hf-page-a2a5f2977e7f31",
+      "source": "HelloFresh",
+      "title": "Zoetzure volkoren wraps met gemarineerde tempeh",
+      "url": "https://www.hellofresh.nl/recipes/zoetzure-volkoren-wraps-met-gemarineerde-tempeh-63ad8759b909eba75e031b1b",
+      "families": [
+        "komkommer",
+        "tofu",
+        "wortel"
+      ],
+      "ingredient_families": [
+        "komkommer",
+        "wortel"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "komkommer",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 0.667,
+          "unit": "stuk"
+        },
+        {
+          "family": "wortel",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 100,
+          "unit": "g"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 20,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Aziatisch",
+      "vegetable_families": 1,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-30d1ede7bea931",
+      "source": "HelloFresh",
+      "title": "Zelfgemaakte kip cordon bleu",
+      "url": "https://www.hellofresh.nl/recipes/zelfgemaakte-kip-cordon-bleu-5dc3f0bc8001aa361d44c5e2",
+      "families": [
+        "aardappelen",
+        "kip"
+      ],
+      "ingredient_families": [
+        "aardappelen",
+        "kip"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "aardappelen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "family": "kip",
+          "group": "kip",
+          "variant": "breast",
+          "form": "plain",
+          "quantity": 2,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 40,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Fusion",
+      "vegetable_families": 0,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-61593b6e27b390",
+      "source": "HelloFresh",
+      "title": "Vegetarische hamburger met truffelmayonaise",
+      "url": "https://www.hellofresh.nl/recipes/vegetarische-hamburger-met-truffelmayonaise-606dd17dde449077b61158dc",
+      "families": [
+        "aardappelen",
+        "champignons",
+        "ui",
+        "vega_burger"
+      ],
+      "ingredient_families": [
+        "aardappelen",
+        "champignons",
+        "ui",
+        "vega_burger"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "aardappelen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "champignons",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "family": "vega_burger",
+          "group": "vega",
+          "variant": "burger",
+          "form": "substitute",
+          "quantity": 2,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 40,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Fusion",
+      "vegetable_families": 1,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-d6703fb1485cd4",
+      "source": "HelloFresh",
+      "title": "Luxe caesarsalade met kip en spek",
+      "url": "https://www.hellofresh.nl/recipes/luxe-caesarsalade-met-kip-en-spek-5e1eda681c2446644f342226",
+      "families": [
+        "citroen",
+        "eieren",
+        "kip",
+        "other_vis",
+        "sperziebonen"
+      ],
+      "ingredient_families": [
+        "citroen",
+        "eieren",
+        "kip",
+        "other_vis",
+        "sperziebonen"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "kip",
+          "group": "kip",
+          "variant": "breast",
+          "form": "plain",
+          "quantity": 2,
+          "unit": "stuk"
+        },
+        {
+          "family": "sperziebonen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "family": "eieren",
+          "group": "vega",
+          "variant": null,
+          "form": "plain",
+          "quantity": 4,
+          "unit": "stuk"
+        },
+        {
+          "family": "other_vis",
+          "group": "vis",
+          "variant": "unsupported",
+          "form": "unsupported",
+          "quantity": 45,
+          "unit": "g"
+        },
+        {
+          "family": "citroen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "other_vis",
+          "group": "vis",
+          "variant": "unsupported",
+          "form": "unsupported"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 30,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "salade",
+      "cuisine": "Frans",
+      "vegetable_families": 1,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-d5382ab7ae4526",
+      "source": "HelloFresh",
+      "title": "Broodje hamburger met labne en witte kaas",
+      "url": "https://www.hellofresh.nl/recipes/broodje-hamburger-met-labne-en-witte-kaas-6377557be37c5071bb0e3524",
+      "families": [
+        "aardappelen",
+        "aubergine",
+        "feta",
+        "other_vlees",
+        "paprika",
+        "ui"
+      ],
+      "ingredient_families": [
+        "aardappelen",
+        "aubergine",
+        "feta",
+        "other_vlees",
+        "paprika",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "other_vlees",
+          "group": "vlees",
+          "variant": "unsupported",
+          "form": "unsupported",
+          "quantity": 2,
+          "unit": "stuk"
+        },
+        {
+          "family": "feta",
+          "group": "vega",
+          "variant": null,
+          "form": "plain",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "paprika",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "aardappelen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 450,
+          "unit": "g"
+        },
+        {
+          "family": "aubergine",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 30,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Middle East",
+      "vegetable_families": 2,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-c4b5e397ddfb89",
+      "source": "HelloFresh",
+      "title": "Groentepaella met knapperige halloumi",
+      "url": "https://www.hellofresh.nl/recipes/groentepaella-met-knapperige-halloumi-5fabf5d58e0e1a701d16eab2",
+      "families": [
+        "citroen",
+        "halloumi",
+        "paprika",
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_families": [
+        "citroen",
+        "halloumi",
+        "paprika",
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "paprika",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "tomaten",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "halloumi",
+          "group": "vega",
+          "variant": null,
+          "form": "plain",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "family": "citroen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 0.5,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 30,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Spaans",
+      "vegetable_families": 2,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-4c882c33e78e57",
+      "source": "HelloFresh",
+      "title": "Veggie visburger met ravigotedressing",
+      "url": "https://www.hellofresh.nl/recipes/w26-super-quick-15-min-veggie-potato-use-nid-vegan-visburger-6708f2d59e048437c2cc3d43",
+      "families": [
+        "appel",
+        "komkommer",
+        "wortel"
+      ],
+      "ingredient_families": [
+        "appel",
+        "komkommer",
+        "wortel"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "wortel",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "family": "appel",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "komkommer",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 15,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Nedeländsk",
+      "vegetable_families": 1,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-301eb728fa6b7f",
+      "source": "HelloFresh",
+      "title": "Coq au vin met zilveruitjes en champignons",
+      "url": "https://www.hellofresh.nl/recipes/coq-au-vin-met-zilveruitjes-en-champignons-5ffef2b4bd1d391de8137306",
+      "families": [
+        "aardappelen",
+        "champignons",
+        "ui",
+        "wortel"
+      ],
+      "ingredient_families": [
+        "aardappelen",
+        "champignons",
+        "ui",
+        "wortel"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "wortel",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "champignons",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 125,
+          "unit": "g"
+        },
+        {
+          "family": "aardappelen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 500,
+          "unit": "g"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 45,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Frans",
+      "vegetable_families": 2,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-8cb2f6c46423ba",
+      "source": "HelloFresh",
+      "title": "Hawaïaanse stijl hamburger met sticky groenten",
+      "url": "https://www.hellofresh.nl/recipes/hawaiaanse-stijl-hamburger-met-sticky-champignons-65dc447b700746d2fe521f40",
+      "families": [
+        "champignons",
+        "eieren",
+        "other_vlees",
+        "paprika",
+        "rijst",
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_families": [
+        "champignons",
+        "eieren",
+        "other_vlees",
+        "paprika",
+        "rijst",
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "champignons",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "rijst",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "family": "eieren",
+          "group": "vega",
+          "variant": null,
+          "form": "plain",
+          "quantity": 2,
+          "unit": "stuk"
+        },
+        {
+          "family": "other_vlees",
+          "group": "vlees",
+          "variant": "unsupported",
+          "form": "unsupported",
+          "quantity": 2,
+          "unit": "stuk"
+        },
+        {
+          "family": "tomaten",
+          "group": null,
+          "variant": null,
+          "form": "puree"
+        },
+        {
+          "family": "paprika",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 35,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Amerikaans",
+      "vegetable_families": 3,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-eba59546660a7e",
+      "source": "HelloFresh",
+      "title": "Crispy \"bang bang\" bloemkool met knoflookrijst",
+      "url": "https://www.hellofresh.nl/recipes/crispy-bang-bang-bloemkool-met-knoflookrijst-623b2119f8c6884e691fc1bf",
+      "families": [
+        "bloemkool",
+        "kip",
+        "komkommer",
+        "rijst",
+        "spinazie",
+        "ui",
+        "wortel"
+      ],
+      "ingredient_families": [
+        "bloemkool",
+        "komkommer",
+        "rijst",
+        "spinazie",
+        "ui",
+        "wortel"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "bloemkool",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "family": "rijst",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "family": "spinazie",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "family": "wortel",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 0.5,
+          "unit": "stuk"
+        },
+        {
+          "family": "komkommer",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 35,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "rijst",
+      "cuisine": "Thais",
+      "vegetable_families": 3,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-482c049c8aaf41",
+      "source": "HelloFresh",
+      "title": "Vegan nuggets met peterseliekrieltjes",
+      "url": "https://www.hellofresh.nl/recipes/vegan-nuggets-met-peterseliekrieltjes-64b122b2fc268e84eb1cbace",
+      "families": [
+        "aardappelen",
+        "citroen",
+        "komkommer",
+        "ui"
+      ],
+      "ingredient_families": [
+        "aardappelen",
+        "citroen",
+        "komkommer",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "aardappelen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "family": "komkommer",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 0.667,
+          "unit": "stuk"
+        },
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 0.5,
+          "unit": "stuk"
+        },
+        {
+          "family": "citroen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 0.667,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 30,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Nedeländsk",
+      "vegetable_families": 0,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-9291fac30b14bd",
+      "source": "HelloFresh",
+      "title": "Risotto met garnalen en courgette",
+      "url": "https://www.hellofresh.nl/recipes/risotto-met-garnalen-en-courgette-5f213f36284b68541c2ac0f2",
+      "families": [
+        "citroen",
+        "courgette",
+        "garnalen",
+        "ui"
+      ],
+      "ingredient_families": [
+        "citroen",
+        "courgette",
+        "garnalen",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 0.5,
+          "unit": "stuk"
+        },
+        {
+          "family": "courgette",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 0.667,
+          "unit": "stuk"
+        },
+        {
+          "family": "citroen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "garnalen",
+          "group": "vis",
+          "variant": null,
+          "form": "plain",
+          "quantity": 240,
+          "unit": "g"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 30,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Fusion",
+      "vegetable_families": 1,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-0f73dbed6b1290",
+      "source": "HelloFresh",
+      "title": "Hawaïaanse stijl hamburger met champignonsaus",
+      "url": "https://www.hellofresh.nl/recipes/hawaiaanse-stijl-hamburger-met-champignonsaus-610aa9072e1fbe28c7346cb3",
+      "families": [
+        "champignons",
+        "eieren",
+        "other_vlees",
+        "rijst",
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_families": [
+        "champignons",
+        "eieren",
+        "other_vlees",
+        "rijst",
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "champignons",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "family": "rijst",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 130,
+          "unit": "g"
+        },
+        {
+          "family": "tomaten",
+          "group": null,
+          "variant": null,
+          "form": "puree"
+        },
+        {
+          "family": "eieren",
+          "group": "vega",
+          "variant": null,
+          "form": "plain",
+          "quantity": 4,
+          "unit": "stuk"
+        },
+        {
+          "family": "other_vlees",
+          "group": "vlees",
+          "variant": "unsupported",
+          "form": "unsupported",
+          "quantity": 2,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 35,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Amerikaans",
+      "vegetable_families": 2,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-c26e883f3cd238",
+      "source": "HelloFresh",
+      "title": "Veggie kipburger met courgette-caprese",
+      "url": "https://www.hellofresh.nl/recipes/veggie-kipburger-met-courgette-caprese-6a16d7397200e2f203e8d6c3",
+      "families": [
+        "aardappelen",
+        "courgette",
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_families": [
+        "aardappelen",
+        "courgette",
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "tomaten",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 3,
+          "unit": "stuk"
+        },
+        {
+          "family": "courgette",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "aardappelen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "family": "aardappelen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 100,
+          "unit": "ml"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 25,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Italiaans",
+      "vegetable_families": 2,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-e76221bfc4329b",
+      "source": "HelloFresh",
+      "title": "Aziatische roerbakgroenten met cashewnoten",
+      "url": "https://www.hellofresh.nl/recipes/aziatische-roerbakgroenten-met-cashewnoten-5c865253e3f33951e54d3d53",
+      "families": [
+        "eieren",
+        "limoen",
+        "rijst",
+        "sperziebonen"
+      ],
+      "ingredient_families": [
+        "eieren",
+        "limoen",
+        "rijst",
+        "sperziebonen"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "rijst",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 170,
+          "unit": "g"
+        },
+        {
+          "family": "sperziebonen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "family": "limoen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "eieren",
+          "group": "vega",
+          "variant": null,
+          "form": "plain",
+          "quantity": 2,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 40,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "roerbak",
+      "cuisine": "Aziatisch",
+      "vegetable_families": 1,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-4d52903c4a86f7",
+      "source": "HelloFresh",
+      "title": "Mini-kipburgers met gegrilde groenten",
+      "url": "https://www.hellofresh.nl/recipes/mini-kipburgers-met-gegrilde-groenten-614b465c712a3d3aee23c643",
+      "families": [
+        "courgette",
+        "other_kip",
+        "paprika",
+        "ui"
+      ],
+      "ingredient_families": [
+        "courgette",
+        "other_kip",
+        "paprika",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "paprika",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 2,
+          "unit": "stuk"
+        },
+        {
+          "family": "courgette",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "other_kip",
+          "group": "kip",
+          "variant": "unsupported",
+          "form": "unsupported",
+          "quantity": 2,
+          "unit": "stuk"
+        },
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 30,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Mediterranean",
+      "vegetable_families": 2,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-3fcd575dbd157c",
+      "source": "HelloFresh",
+      "title": "Hamburger deluxe met ontbijtspek en spiegelei",
+      "url": "https://www.hellofresh.nl/recipes/hamburger-deluxe-met-ontbijtspek-en-spiegelei-686e7bea69ddbf20131a74b3",
+      "families": [
+        "aardappelen",
+        "eieren",
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_families": [
+        "aardappelen",
+        "eieren",
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "aardappelen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "family": "tomaten",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 125,
+          "unit": "g"
+        },
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "eieren",
+          "group": "vega",
+          "variant": null,
+          "form": "plain",
+          "quantity": 2,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 40,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "American",
+      "vegetable_families": 1,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-5780aec86446a9",
+      "source": "HelloFresh",
+      "title": "Baba ganoushbowl met couscous en witte kaas",
+      "url": "https://www.hellofresh.nl/recipes/baba-ganoushbowl-met-couscous-en-witte-kaas-63d773c3dd4a18d65316aee7",
+      "families": [
+        "aubergine",
+        "courgette",
+        "feta",
+        "paprika",
+        "ui"
+      ],
+      "ingredient_families": [
+        "courgette",
+        "feta",
+        "paprika",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "courgette",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "paprika",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "feta",
+          "group": "vega",
+          "variant": null,
+          "form": "plain",
+          "quantity": 100,
+          "unit": "g"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 20,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "bowl",
+      "cuisine": "Middle East",
+      "vegetable_families": 2,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-f486eb54159577",
+      "source": "HelloFresh",
+      "title": "Kipburger met naanbrood met tzatziki",
+      "url": "https://www.hellofresh.nl/recipes/kipburger-met-naanbrood-met-tzatziki-6274e2e75155c36d9b0f807c",
+      "families": [
+        "feta",
+        "komkommer",
+        "paprika",
+        "ui",
+        "yoghurt"
+      ],
+      "ingredient_families": [
+        "feta",
+        "komkommer",
+        "paprika",
+        "ui",
+        "yoghurt"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "paprika",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "feta",
+          "group": "vega",
+          "variant": null,
+          "form": "plain",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "family": "komkommer",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 0.5,
+          "unit": "stuk"
+        },
+        {
+          "family": "yoghurt",
+          "group": "vega",
+          "variant": "full",
+          "form": "plain",
+          "flavour": "plain",
+          "quantity": 100,
+          "unit": "g"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 40,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Middle East",
+      "vegetable_families": 1,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-1b78238752a678",
+      "source": "HelloFresh",
+      "title": "Mini-hamburgers met chili-mayonaise",
+      "url": "https://www.hellofresh.nl/recipes/mini-hamburgers-met-chili-mayonaise-63c7d6716ab9cacaa3738a72",
+      "families": [
+        "aardappelen",
+        "paprika",
+        "ui",
+        "wortel"
+      ],
+      "ingredient_families": [
+        "aardappelen",
+        "paprika",
+        "ui",
+        "wortel"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "aardappelen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "family": "wortel",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "paprika",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 40,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Thais",
+      "vegetable_families": 2,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-5e7c49657a9899",
+      "source": "HelloFresh",
+      "title": "Roerbak met witte grillkaas en rijst",
+      "url": "https://www.hellofresh.nl/recipes/roerbak-met-witte-grillkaas-en-rijst-65f991966680f7ad9b7a0363",
+      "families": [
+        "champignons",
+        "citroen",
+        "paprika",
+        "ui",
+        "yoghurt"
+      ],
+      "ingredient_families": [
+        "champignons",
+        "citroen",
+        "paprika",
+        "ui",
+        "yoghurt"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "champignons",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 125,
+          "unit": "g"
+        },
+        {
+          "family": "citroen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "paprika",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "yoghurt",
+          "group": "vega",
+          "variant": "full",
+          "form": "plain",
+          "flavour": "plain",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "family": "paprika",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 25,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "rijst",
+      "cuisine": "Mediterranean",
+      "vegetable_families": 2,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-cde9288e61b00a",
+      "source": "HelloFresh",
+      "title": "Pasta niçoise met sperziebonen en tonijn",
+      "url": "https://www.hellofresh.nl/recipes/pasta-nicoise-met-sperziebonen-en-tonijn-5f05d2363a9dea1356590030",
+      "families": [
+        "citroen",
+        "eieren",
+        "other_vis",
+        "pasta",
+        "sperziebonen",
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_families": [
+        "citroen",
+        "eieren",
+        "other_vis",
+        "pasta",
+        "sperziebonen",
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "sperziebonen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "family": "pasta",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "family": "eieren",
+          "group": "vega",
+          "variant": null,
+          "form": "plain",
+          "quantity": 4,
+          "unit": "stuk"
+        },
+        {
+          "family": "tomaten",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "citroen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 0.5,
+          "unit": "stuk"
+        },
+        {
+          "family": "other_vis",
+          "group": "vis",
+          "variant": "unsupported",
+          "form": "unsupported"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 25,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "pasta",
+      "cuisine": "Frans",
+      "vegetable_families": 2,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-44a6e250a89658",
+      "source": "HelloFresh",
+      "title": "Pasta met zelfgemaakte spinaziepesto",
+      "url": "https://www.hellofresh.nl/recipes/pasta-met-zelfgemaakte-spinaziepesto-5f5a35346b5e90547b575d80",
+      "families": [
+        "citroen",
+        "pasta",
+        "spinazie",
+        "tomaten"
+      ],
+      "ingredient_families": [
+        "citroen",
+        "pasta",
+        "spinazie",
+        "tomaten"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "pasta",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "family": "tomaten",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 375,
+          "unit": "g"
+        },
+        {
+          "family": "citroen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 0.5,
+          "unit": "stuk"
+        },
+        {
+          "family": "spinazie",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 150,
+          "unit": "g"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 25,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "pasta",
+      "cuisine": "Italiaans",
+      "vegetable_families": 2,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-a64c1d811c7daf",
+      "source": "HelloFresh",
+      "title": "Belgische klassieker: romige pasta met kerriegarnalen",
+      "url": "https://www.hellofresh.nl/recipes/belgische-klassieker-romige-pasta-met-kerriegarnalen-6a2c10f2b2e241c4bdafbb72",
+      "families": [
+        "citroen",
+        "courgette",
+        "garnalen",
+        "pasta"
+      ],
+      "ingredient_families": [
+        "citroen",
+        "courgette",
+        "garnalen",
+        "pasta"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "pasta",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "family": "garnalen",
+          "group": "vis",
+          "variant": null,
+          "form": "plain",
+          "quantity": 160,
+          "unit": "g"
+        },
+        {
+          "family": "courgette",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "citroen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 15,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "pasta",
+      "cuisine": "Belgisk",
+      "vegetable_families": 1,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-c9c3ca6b9d4926",
+      "source": "HelloFresh",
+      "title": "Broodje hamburger met zomerse meloensalade",
+      "url": "https://www.hellofresh.nl/recipes/broodje-hamburger-met-zomerse-meloensalade-62d93c407a2c4554250f8723",
+      "families": [
+        "feta",
+        "komkommer",
+        "other_vlees"
+      ],
+      "ingredient_families": [
+        "feta",
+        "komkommer",
+        "other_vlees"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "feta",
+          "group": "vega",
+          "variant": null,
+          "form": "plain",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "family": "other_vlees",
+          "group": "vlees",
+          "variant": "unsupported",
+          "form": "unsupported",
+          "quantity": 2,
+          "unit": "stuk"
+        },
+        {
+          "family": "komkommer",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 20,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "salade",
+      "cuisine": "Nedeländsk",
+      "vegetable_families": 0,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-d86d87b89ca5eb",
+      "source": "HelloFresh",
+      "title": "Pasta niçoise met tonijn en sperziebonen",
+      "url": "https://www.hellofresh.nl/recipes/pasta-nicoise-met-tonijn-en-sperziebonen-624eaedaaa42f9590166134b",
+      "families": [
+        "eieren",
+        "limoen",
+        "other_vis",
+        "pasta",
+        "sperziebonen",
+        "ui"
+      ],
+      "ingredient_families": [
+        "eieren",
+        "limoen",
+        "other_vis",
+        "pasta",
+        "sperziebonen",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "sperziebonen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "family": "eieren",
+          "group": "vega",
+          "variant": null,
+          "form": "plain",
+          "quantity": 2,
+          "unit": "stuk"
+        },
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "limoen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 0.5,
+          "unit": "stuk"
+        },
+        {
+          "family": "other_vis",
+          "group": "vis",
+          "variant": "unsupported",
+          "form": "unsupported"
+        },
+        {
+          "family": "pasta",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 180,
+          "unit": "g"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 25,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "pasta",
+      "cuisine": "Frans",
+      "vegetable_families": 1,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-b5deff7f086fe0",
+      "source": "HelloFresh",
+      "title": "Hamburger met spekreepjes en broccoli",
+      "url": "https://www.hellofresh.nl/recipes/hamburger-met-spekreepjes-en-broccoli-68249285e8cfeb704a472651",
+      "families": [
+        "aardappelen",
+        "broccoli",
+        "other_vlees",
+        "ui"
+      ],
+      "ingredient_families": [
+        "aardappelen",
+        "broccoli",
+        "other_vlees",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "aardappelen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "family": "broccoli",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 360,
+          "unit": "g"
+        },
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "other_vlees",
+          "group": "vlees",
+          "variant": "unsupported",
+          "form": "unsupported",
+          "quantity": 2,
+          "unit": "stuk"
+        },
+        {
+          "family": "other_vlees",
+          "group": "vlees",
+          "variant": "unsupported",
+          "form": "unsupported",
+          "quantity": 50,
+          "unit": "g"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 25,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Nedeländsk",
+      "vegetable_families": 1,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-ad67643211a42e",
+      "source": "HelloFresh",
+      "title": "Burrata-salade met krokant gebakken spek",
+      "url": "https://www.hellofresh.nl/recipes/burrata-salade-met-krokant-gebakken-spek-6220dee76f32aa0dc67d8883",
+      "families": [
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_families": [
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "tomaten",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 30,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "salade",
+      "cuisine": "Italiaans",
+      "vegetable_families": 1,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-703f6983bab831",
+      "source": "HelloFresh",
+      "title": "Vis-koolrabipakketje",
+      "url": "https://www.hellofresh.nl/recipes/vis-koolrabipakketje-56ebe3c84dab713f208b4567",
+      "families": [
+        "aardappelen",
+        "appel",
+        "ui",
+        "witvis"
+      ],
+      "ingredient_families": [
+        "aardappelen",
+        "appel",
+        "ui",
+        "witvis"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "aardappelen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 600,
+          "unit": "g"
+        },
+        {
+          "family": "witvis",
+          "group": "vis",
+          "variant": "hake",
+          "form": "plain",
+          "quantity": 2,
+          "unit": "stuk"
+        },
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 0.5,
+          "unit": "stuk"
+        },
+        {
+          "family": "appel",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 30,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Fusion",
+      "vegetable_families": 0,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-68a258ede3122f",
+      "source": "HelloFresh",
+      "title": "Nasi goreng met spiegelei",
+      "url": "https://www.hellofresh.nl/recipes/nasi-goreng-met-spiegelei-5a9d008c30006c48bc61d502",
+      "families": [
+        "eieren",
+        "limoen",
+        "rijst"
+      ],
+      "ingredient_families": [
+        "eieren",
+        "limoen",
+        "rijst"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "rijst",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 170,
+          "unit": "g"
+        },
+        {
+          "family": "limoen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "eieren",
+          "group": "vega",
+          "variant": null,
+          "form": "plain",
+          "quantity": 4,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 20,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Aziatisch",
+      "vegetable_families": 0,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-1f8a120fc2695d",
+      "source": "HelloFresh",
+      "title": "Familie pasta-avond: garnalen met penne in tomatensaus",
+      "url": "https://www.hellofresh.nl/recipes/pastabowl-met-garnalen-en-tomatensaus-6894802acc90c7911daf30b4",
+      "families": [
+        "courgette",
+        "garnalen",
+        "paprika",
+        "pasta"
+      ],
+      "ingredient_families": [
+        "courgette",
+        "garnalen",
+        "paprika",
+        "pasta"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "pasta",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "family": "garnalen",
+          "group": "vis",
+          "variant": null,
+          "form": "plain",
+          "quantity": 160,
+          "unit": "g"
+        },
+        {
+          "family": "courgette",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "paprika",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 25,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "pasta",
+      "cuisine": "Italiaans",
+      "vegetable_families": 2,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-51dc99d3dc56b1",
+      "source": "HelloFresh",
+      "title": "Hamburger deluxe met aardappelen",
+      "url": "https://www.hellofresh.nl/recipes/hamburger-deluxe-met-aardappelen-5ee0915e5959692d4447de26",
+      "families": [
+        "aardappelen",
+        "eieren",
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_families": [
+        "aardappelen",
+        "eieren",
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "aardappelen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "family": "tomaten",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 125,
+          "unit": "g"
+        },
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "eieren",
+          "group": "vega",
+          "variant": null,
+          "form": "plain",
+          "quantity": 2,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 40,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Amerikaans",
+      "vegetable_families": 1,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-d4e830b36ab3b7",
+      "source": "HelloFresh",
+      "title": "Broodje krokante vis met komkommersalade",
+      "url": "https://www.hellofresh.nl/recipes/visburger-met-zelfgemaakte-knoflooksaus-661e60f5019ddbd535c02f5e",
+      "families": [
+        "aardappelen",
+        "komkommer"
+      ],
+      "ingredient_families": [
+        "aardappelen",
+        "komkommer"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "komkommer",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 0.667,
+          "unit": "stuk"
+        },
+        {
+          "family": "aardappelen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 400,
+          "unit": "g"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 25,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "salade",
+      "cuisine": "Fusion",
+      "vegetable_families": 0,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-f640479bc7c99a",
+      "source": "HelloFresh",
+      "title": "Hamburger met spekreepjes",
+      "url": "https://www.hellofresh.nl/recipes/mini-hamburgers-met-cheesy-kerriesaus-66fcf71b9e82bf398e8fbe50",
+      "families": [
+        "aardappelen",
+        "bloemkool",
+        "broccoli",
+        "other_vlees",
+        "ui"
+      ],
+      "ingredient_families": [
+        "aardappelen",
+        "broccoli",
+        "other_vlees",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "other_vlees",
+          "group": "vlees",
+          "variant": "unsupported",
+          "form": "unsupported",
+          "quantity": 2,
+          "unit": "stuk"
+        },
+        {
+          "family": "aardappelen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "family": "broccoli",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 360,
+          "unit": "g"
+        },
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "other_vlees",
+          "group": "vlees",
+          "variant": "unsupported",
+          "form": "unsupported",
+          "quantity": 50,
+          "unit": "g"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 25,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Nedeländsk",
+      "vegetable_families": 1,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-5c527d3d6584d4",
+      "source": "HelloFresh",
+      "title": "Miljuschka's pittige nduja-pasta met knapperige salie",
+      "url": "https://www.hellofresh.nl/recipes/miljuschkas-pittige-nduja-pasta-met-knapperige-salie-6a2c10ed91ca82626ceec614",
+      "families": [
+        "pompoen",
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_families": [
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "tomaten",
+          "group": null,
+          "variant": null,
+          "form": "puree"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 25,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "pasta",
+      "cuisine": "Italiaans",
+      "vegetable_families": 1,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-6873a76537ccd3",
+      "source": "HelloFresh",
+      "title": "Patatje oorlog met hamburger",
+      "url": "https://www.hellofresh.nl/recipes/patatje-oorlog-met-hamburger-5fabf445db21d44eb02beacb",
+      "families": [
+        "aardappelen",
+        "komkommer",
+        "other_vlees",
+        "pindakaas",
+        "sperziebonen",
+        "ui"
+      ],
+      "ingredient_families": [
+        "aardappelen",
+        "komkommer",
+        "other_vlees",
+        "pindakaas",
+        "sperziebonen",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "aardappelen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "family": "sperziebonen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "family": "pindakaas",
+          "group": null,
+          "variant": null,
+          "form": "plain"
+        },
+        {
+          "family": "other_vlees",
+          "group": "vlees",
+          "variant": "unsupported",
+          "form": "unsupported",
+          "quantity": 2,
+          "unit": "stuk"
+        },
+        {
+          "family": "komkommer",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 40,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "Nordic",
+      "vegetable_families": 1,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-5890916a239273",
+      "source": "HelloFresh",
+      "title": "Jokie’s favoriete pasta",
+      "url": "https://www.hellofresh.nl/recipes/jokies-favoriete-pasta-6a50f2f06e4158183d5e0098",
+      "families": [
+        "paprika",
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_families": [
+        "paprika",
+        "tomaten",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "tomaten",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 2,
+          "unit": "stuk"
+        },
+        {
+          "family": "paprika",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 25,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "pasta",
+      "cuisine": "Italiaans",
+      "vegetable_families": 2,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "hf-page-53f68a7ede4943",
+      "source": "HelloFresh",
+      "title": "Zelfgemaakte hamburger met friet",
+      "url": "https://www.hellofresh.nl/recipes/zelfgemaakte-hamburger-met-friet-677bd488af193b4657bae94a",
+      "families": [
+        "aardappelen",
+        "appel",
+        "komkommer",
+        "ui"
+      ],
+      "ingredient_families": [
+        "aardappelen",
+        "appel",
+        "komkommer",
+        "ui"
+      ],
+      "ingredient_profiles": [
+        {
+          "family": "aardappelen",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "family": "appel",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "komkommer",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        },
+        {
+          "family": "ui",
+          "group": null,
+          "variant": null,
+          "form": "plain",
+          "quantity": 1,
+          "unit": "stuk"
+        }
+      ],
+      "ingredient_profile_version": 2,
+      "ingredient_evidence": "publisher_recipe_schema",
+      "minutes": 40,
+      "servings": 2,
+      "course": "hoofdgerecht",
+      "method": "anders",
+      "cuisine": "American",
+      "vegetable_families": 0,
+      "has_legumes": false,
+      "review_status": "publisher_page_title_verified",
+      "last_checked": "2026-12-04"
     }
   ]
 }
