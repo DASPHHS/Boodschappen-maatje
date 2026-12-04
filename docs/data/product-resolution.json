@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T05:54:53.514Z",
+  "generated_at": "2026-12-04T06:47:59.978Z",
   "checked_date": "2026-12-04",
   "summary": {
     "profiles": 20,
@@ -224,11 +224,11 @@
       "kwark": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-franse-kwark-mager-500-g-394225CUP",
-        "product_name": "Jumbo Franse Kwark Mager 500 g",
-        "price": 1.19,
-        "price_status": "winkelprijswaarneming · 2026-12-03",
-        "checked_date": "2026-12-03"
+        "source": "https://www.jumbo.com/producten/jumbo-franse-kwark-mager-1000-g-394270CUP",
+        "product_name": "Jumbo Franse Kwark Mager 1000 g",
+        "price": 1.59,
+        "price_status": "winkelprijswaarneming · 2026-12-04",
+        "checked_date": "2026-12-04"
       },
       "dreft": {
         "state": "stale_or_unavailable",
@@ -325,9 +325,9 @@
         "reason": null,
         "source": "https://www.jumbo.com/producten/jumbo-houdbare-volle-melk-1-l-49608STK",
         "product_name": "Jumbo Houdbare Volle Melk 1 L",
-        "price": 0.98,
-        "price_status": "externe prijswaarneming · 2026-12-03",
-        "checked_date": "2026-12-03"
+        "price": 0.99,
+        "price_status": "winkelprijswaarneming · 2026-12-04",
+        "checked_date": "2026-12-04"
       },
       "skuumkoppe": {
         "state": "stale_or_unavailable",
