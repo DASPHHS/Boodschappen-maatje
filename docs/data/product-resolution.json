@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T14:46:20.140Z",
+  "generated_at": "2026-12-05T15:32:36.556Z",
   "checked_date": "2026-12-05",
   "summary": {
     "profiles": 20,
@@ -218,8 +218,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-pindakaas-naturel-600-g-618591POT",
         "product_name": "Jumbo Pindakaas Naturel 600 g",
         "price": 1.35,
-        "price_status": "winkelprijswaarneming · 2026-12-04",
-        "checked_date": "2026-12-04"
+        "price_status": "winkelprijswaarneming · 2026-12-05",
+        "checked_date": "2026-12-05"
       },
       "kwark": {
         "state": "price_observed",
@@ -245,8 +245,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-ongebrande-walnoten-voordeelverpakking-500-g-561766TAS",
         "product_name": "Jumbo Ongebrande Walnoten Voordeelverpakking 500 g",
         "price": 6.19,
-        "price_status": "winkelprijswaarneming · 2026-12-04",
-        "checked_date": "2026-12-04"
+        "price_status": "winkelprijswaarneming · 2026-12-05",
+        "checked_date": "2026-12-05"
       },
       "tofu": {
         "state": "price_observed",
@@ -254,8 +254,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-tempeh-naturel-395g-680367BAK",
         "product_name": "Jumbo Tempeh Naturel 395g",
         "price": 1.99,
-        "price_status": "winkelprijswaarneming · 2026-12-04",
-        "checked_date": "2026-12-04"
+        "price_status": "winkelprijswaarneming · 2026-12-05",
+        "checked_date": "2026-12-05"
       },
       "gemengdgehakt": {
         "state": "price_observed",
@@ -335,8 +335,8 @@
         "source": "https://www.jumbo.com/producten/texels-skuumkoppe-bier-fles-6-x-300-ml-546681DS",
         "product_name": "Texels Skuumkoppe Bier Fles 6 x 300 ml",
         "price": 7.04,
-        "price_status": "winkelprijswaarneming · 2026-12-04",
-        "checked_date": "2026-12-04"
+        "price_status": "winkelprijswaarneming · 2026-12-05",
+        "checked_date": "2026-12-05"
       },
       "skuumkoppe_00": {
         "state": "price_observed",
