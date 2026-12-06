@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T22:34:01.133Z",
-  "checked_date": "2026-12-05",
+  "generated_at": "2026-12-06T00:00:17.336Z",
+  "checked_date": "2026-12-06",
   "summary": {
     "profiles": 20,
     "checked": 60,
@@ -317,8 +317,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-popcorn-mais-500-g-711085ZK",
         "product_name": "Jumbo Popcorn Maïs 500 g",
         "price": 2.29,
-        "price_status": "winkelprijswaarneming · 2026-12-04",
-        "checked_date": "2026-12-04"
+        "price_status": "winkelprijswaarneming · 2026-12-05",
+        "checked_date": "2026-12-05"
       },
       "volle_melk": {
         "state": "price_observed",
