@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "policy_version": "2026-11-01.2",
-  "generated_at": "2026-12-06T00:00:15.894Z",
-  "source_date": "2026-12-05",
-  "source_commit": "46d3bdddb2d852695706403a8eeb02af6c5a56ff",
+  "generated_at": "2026-12-06T14:22:17.855Z",
+  "source_date": "2026-12-06",
+  "source_commit": "8d2f0964b7fba8c3b3c9feda6ae422b9e4c35a32",
   "counts": {
     "match": 243,
     "partial": 338,
