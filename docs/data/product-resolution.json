@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T00:11:37.366Z",
+  "generated_at": "2026-12-07T16:56:26.083Z",
   "checked_date": "2026-12-07",
   "summary": {
     "profiles": 20,
@@ -215,11 +215,11 @@
       "pindakaas": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/calve-pindakaas-stukjes-pinda-650-g-216434STK",
-        "product_name": "Calvé Pindakaas Stukjes Pinda 650 g",
-        "price": 4.79,
-        "price_status": "winkelprijswaarneming · 2026-12-06",
-        "checked_date": "2026-12-06"
+        "source": "https://www.jumbo.com/producten/jumbo-pindakaas-naturel-600-g-618591POT",
+        "product_name": "Jumbo Pindakaas Naturel 600 g",
+        "price": 1.35,
+        "price_status": "winkelprijswaarneming · 2026-12-07",
+        "checked_date": "2026-12-07"
       },
       "kwark": {
         "state": "price_observed",
@@ -245,8 +245,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-ongebrande-walnoten-voordeelverpakking-500-g-561766TAS",
         "product_name": "Jumbo Ongebrande Walnoten Voordeelverpakking 500 g",
         "price": 6.19,
-        "price_status": "externe prijswaarneming · 2026-12-06",
-        "checked_date": "2026-12-06"
+        "price_status": "winkelprijswaarneming · 2026-12-07",
+        "checked_date": "2026-12-07"
       },
       "tofu": {
         "state": "price_observed",
@@ -278,11 +278,11 @@
       "vis": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-koolvis-filet-400-g-713748DS",
-        "product_name": "Jumbo Koolvis Filet 400 g",
-        "price": 2.65,
-        "price_status": "winkelprijswaarneming · 2026-12-06",
-        "checked_date": "2026-12-06"
+        "source": "https://www.jumbo.com/producten/jumbo-wilde-zalmfilet-2-x-125-g-76159PAK",
+        "product_name": "Jumbo Wilde Zalmfilet 2 x 125 g",
+        "price": 3.19,
+        "price_status": "winkelprijswaarneming · 2026-12-07",
+        "checked_date": "2026-12-07"
       },
       "pompoen": {
         "state": "price_observed",

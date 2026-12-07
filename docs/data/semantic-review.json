@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "policy_version": "2026-11-01.2",
-  "generated_at": "2026-12-07T00:11:35.906Z",
+  "generated_at": "2026-12-07T16:56:23.855Z",
   "source_date": "2026-12-06",
   "source_commit": "8d2f0964b7fba8c3b3c9feda6ae422b9e4c35a32",
   "counts": {
@@ -818,7 +818,8 @@
         "pollock|plain||naturel|kg": {
           "label": "Koolvis · naturel; bewaarmethode niet vermeld · per kg",
           "stores": {
-            "lidl": 2
+            "lidl": 2,
+            "jumbo": 1
           }
         },
         "pollock|plain||naturel|inhoud onbekend": {
@@ -864,12 +865,6 @@
         },
         "salmon|plain||naturel · biologisch|kg": {
           "label": "Zalm · naturel · biologisch · naturel; bewaarmethode niet vermeld · per kg",
-          "stores": {
-            "jumbo": 1
-          }
-        },
-        "pollock|frozen||naturel|kg": {
-          "label": "Koolvis · diepvries · per kg",
           "stores": {
             "jumbo": 1
           }
