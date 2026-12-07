@@ -1,316 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T17:41:19.135Z",
-  "week_start": "2026-11-30",
-  "week_end": "2026-12-06",
+  "generated_at": "2026-12-07T17:47:48.663Z",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
   "editorial_status": "eigen_bewerkingen_niet_proefgekookt",
   "notice": "Vier eigen weekideeën per supermarkt voor vier porties; gebaseerd op vooraf geselecteerde bibliotheekrecepten. Niet proefgekookt, geen overgenomen uitgeverstekst, geen actuele prijs of volledig kassabedrag bevestigd.",
   "stores": {
     "lidl": {
-      "checked_at": "2026-11-30T17:41:19.136Z",
+      "checked_at": "2026-12-07T17:47:48.664Z",
       "status": "own_ideas_unverified",
       "offers": [],
       "recipes": [
         {
-          "id": "week-2026-11-30-lidl-kip",
-          "title": "Kip-preipan met mosterd en champignons",
-          "category": "kip",
-          "cuisine": "Frans",
-          "servings": 4,
-          "minutes": 35,
-          "ingredients": [
-            {
-              "name": "kipfilet",
-              "quantity": 800,
-              "unit": "g",
-              "department": "Eiwitbronnen"
-            },
-            {
-              "name": "prei",
-              "quantity": 600,
-              "unit": "g",
-              "department": "Groente & fruit"
-            },
-            {
-              "name": "champignons",
-              "quantity": 600,
-              "unit": "g",
-              "department": "Groente & fruit"
-            },
-            {
-              "name": "magere kwark",
-              "quantity": 400,
-              "unit": "g",
-              "department": "Kruiden & voorraad"
-            },
-            {
-              "name": "mosterd",
-              "quantity": 30,
-              "unit": "g",
-              "department": "Kruiden & voorraad"
-            },
-            {
-              "name": "zonnebloemolie",
-              "quantity": 20,
-              "unit": "ml",
-              "department": "Kruiden & voorraad"
-            }
-          ],
-          "instructions": [
-            "Was prei en snijd hem in ringen; snijd de kip en champignons.",
-            "Bak de kip in olie volledig gaar. Bak de champignons mee, voeg prei en 100 ml water toe en stoof afgedekt 10 minuten.",
-            "Neem van het vuur. Meng mosterd door de kwark en roer door de pan; verwarm voorzichtig zonder te koken."
-          ],
-          "vegetables_g_per_portion": 300,
-          "origin": "eigen_recept",
-          "source_type": "zelf_samengesteld",
-          "source_status": "eigen_recept_geen_externe_overname",
-          "source_name": "Eigen receptidee",
-          "source_note": "Eigen bewerking, niet proefgekookt. Inspiratiebron is geen 1-op-1 gereproduceerd recept. Productprijzen en productvarianten staan los van deze bereidingsinstructies.",
-          "quality_status": "uitgewerkt_niet_culinair_getest",
-          "quality_issues": [
-            "niet_proefgekookt"
-          ],
-          "macro_status": "niet_berekend",
-          "price_status": "onbekend",
-          "store": "lidl",
-          "source_library_id": "wereld-kip-prei",
-          "recipe_week_start": "2026-11-30",
-          "recipe_week_end": "2026-12-06",
-          "offer_anchors": [],
-          "offer_links": [],
-          "candidate_offer_links": [],
-          "cost": null,
-          "macros": null
-        },
-        {
-          "id": "week-2026-11-30-lidl-vlees",
-          "title": "Mexicaanse rundergehaktpan met spitskool en paprika",
-          "category": "vlees",
-          "cuisine": "Mexicaans",
-          "servings": 4,
-          "minutes": 30,
-          "ingredients": [
-            {
-              "name": "mager rundergehakt",
-              "quantity": 800,
-              "unit": "g",
-              "department": "Eiwitbronnen"
-            },
-            {
-              "name": "spitskool",
-              "quantity": 600,
-              "unit": "g",
-              "department": "Groente & fruit"
-            },
-            {
-              "name": "paprika",
-              "quantity": 600,
-              "unit": "g",
-              "department": "Groente & fruit"
-            },
-            {
-              "name": "tomatenpuree",
-              "quantity": 70,
-              "unit": "g",
-              "department": "Kruiden & voorraad"
-            },
-            {
-              "name": "komijn",
-              "quantity": 10,
-              "unit": "g",
-              "department": "Kruiden & voorraad"
-            }
-          ],
-          "instructions": [
-            "Snijd de kool en paprika fijn.",
-            "Rul het gehakt volledig gaar met komijn en tomatenpuree.",
-            "Roerbak de groenten beetgaar en meng met het gehakt. Serveer zonder wraps."
-          ],
-          "vegetables_g_per_portion": 300,
-          "source_name": "Eigen bewerking met inspiratie uit Allerhande — gezonde en eiwitrijke maaltijdinspiratie",
-          "inspiration_source": {
-            "name": "Allerhande — gezonde en eiwitrijke maaltijdinspiratie",
-            "url": "https://www.ah.nl/allerhande/recepten/gezonde-recepten"
-          },
-          "source_note": "Eigen bewerking, niet proefgekookt. Inspiratiebron is geen 1-op-1 gereproduceerd recept. Productprijzen en productvarianten staan los van deze bereidingsinstructies.",
-          "price_status": "onbekend",
-          "macro_status": "niet_berekend",
-          "origin": "gezonde_basis_inspiratie",
-          "source_type": "zelf_samengesteld_geinspireerd",
-          "source_status": "algemene_inspiratie_bron_geen_1_op_1_recept",
-          "quality_status": "uitgewerkt_niet_culinair_getest",
-          "quality_issues": [
-            "niet_proefgekookt"
-          ],
-          "store": "lidl",
-          "source_library_id": "basis-43",
-          "recipe_week_start": "2026-11-30",
-          "recipe_week_end": "2026-12-06",
-          "offer_anchors": [],
-          "offer_links": [],
-          "candidate_offer_links": [],
-          "cost": null,
-          "macros": null
-        },
-        {
-          "id": "week-2026-11-30-lidl-vis",
-          "title": "Griekse kabeljauwstoof met tomaat en courgette",
-          "category": "vis",
-          "cuisine": "Grieks",
-          "servings": 4,
-          "minutes": 35,
-          "ingredients": [
-            {
-              "name": "kabeljauwfilet",
-              "quantity": 800,
-              "unit": "g",
-              "department": "Eiwitbronnen"
-            },
-            {
-              "name": "courgette",
-              "quantity": 600,
-              "unit": "g",
-              "department": "Groente & fruit"
-            },
-            {
-              "name": "tomaten",
-              "quantity": 600,
-              "unit": "g",
-              "department": "Groente & fruit"
-            },
-            {
-              "name": "oregano",
-              "quantity": 8,
-              "unit": "g",
-              "department": "Kruiden & voorraad"
-            },
-            {
-              "name": "citroensap",
-              "quantity": 20,
-              "unit": "ml",
-              "department": "Kruiden & voorraad"
-            }
-          ],
-          "instructions": [
-            "Snijd courgette en tomaten en stoof met oregano tot ze zacht zijn.",
-            "Leg de kabeljauw boven op de groenten en laat zacht garen tot de vis gemakkelijk uit elkaar valt.",
-            "Breng op smaak met citroensap en verdeel over vier porties."
-          ],
-          "vegetables_g_per_portion": 300,
-          "source_name": "Eigen bewerking met inspiratie uit Voedingscentrum — gezonde recepten en richtlijnen",
-          "inspiration_source": {
-            "name": "Voedingscentrum — gezonde recepten en richtlijnen",
-            "url": "https://www.voedingscentrum.nl/nl/gezonde-recepten.aspx"
-          },
-          "source_note": "Eigen bewerking, niet proefgekookt. Inspiratiebron is geen 1-op-1 gereproduceerd recept. Productprijzen en productvarianten staan los van deze bereidingsinstructies.",
-          "price_status": "onbekend",
-          "macro_status": "niet_berekend",
-          "origin": "gezonde_basis_inspiratie",
-          "source_type": "zelf_samengesteld_geinspireerd",
-          "source_status": "algemene_inspiratie_bron_geen_1_op_1_recept",
-          "quality_status": "uitgewerkt_niet_culinair_getest",
-          "quality_issues": [
-            "niet_proefgekookt"
-          ],
-          "store": "lidl",
-          "source_library_id": "basis-46",
-          "recipe_week_start": "2026-11-30",
-          "recipe_week_end": "2026-12-06",
-          "offer_anchors": [],
-          "offer_links": [],
-          "candidate_offer_links": [],
-          "cost": null,
-          "macros": null
-        },
-        {
-          "id": "week-2026-11-30-lidl-vega",
-          "title": "Kikkererwtenstoof met paprika en courgette",
-          "category": "vega",
-          "cuisine": "Marokkaans",
-          "servings": 4,
-          "minutes": 35,
-          "ingredients": [
-            {
-              "name": "kikkererwten uitgelekt",
-              "quantity": 600,
-              "unit": "g",
-              "department": "Vega & peulvruchten"
-            },
-            {
-              "name": "cottage cheese",
-              "quantity": 400,
-              "unit": "g",
-              "department": "Vega & peulvruchten"
-            },
-            {
-              "name": "paprika",
-              "quantity": 600,
-              "unit": "g",
-              "department": "Groente & fruit"
-            },
-            {
-              "name": "courgette",
-              "quantity": 600,
-              "unit": "g",
-              "department": "Groente & fruit"
-            },
-            {
-              "name": "tomatenblokjes",
-              "quantity": 400,
-              "unit": "g",
-              "department": "Kruiden & voorraad"
-            },
-            {
-              "name": "komijn",
-              "quantity": 10,
-              "unit": "g",
-              "department": "Kruiden & voorraad"
-            },
-            {
-              "name": "zonnebloemolie",
-              "quantity": 20,
-              "unit": "ml",
-              "department": "Kruiden & voorraad"
-            }
-          ],
-          "instructions": [
-            "Spoel en weeg de uitgelekte kikkererwten. Snijd paprika en courgette klein.",
-            "Bak de groenten 5 minuten in olie met komijn. Voeg tomaten en kikkererwten toe en stoof 15 minuten.",
-            "Verdeel over vier kommen en schep cottage cheese ernaast."
-          ],
-          "vegetables_g_per_portion": 300,
-          "origin": "eigen_recept",
-          "source_type": "zelf_samengesteld",
-          "source_status": "eigen_recept_geen_externe_overname",
-          "source_name": "Eigen receptidee",
-          "source_note": "Eigen bewerking, niet proefgekookt. Inspiratiebron is geen 1-op-1 gereproduceerd recept. Productprijzen en productvarianten staan los van deze bereidingsinstructies.",
-          "quality_status": "uitgewerkt_niet_culinair_getest",
-          "quality_issues": [
-            "niet_proefgekookt"
-          ],
-          "macro_status": "niet_berekend",
-          "price_status": "onbekend",
-          "store": "lidl",
-          "source_library_id": "wereld-kikkererwt-paprika",
-          "recipe_week_start": "2026-11-30",
-          "recipe_week_end": "2026-12-06",
-          "offer_anchors": [],
-          "offer_links": [],
-          "candidate_offer_links": [],
-          "cost": null,
-          "macros": null
-        }
-      ],
-      "notes": "Automatisch samengesteld uit reeds bestaande eigen ideeën. Controleer het oorspronkelijke recept en de winkelprijzen zelf."
-    },
-    "jumbo": {
-      "checked_at": "2026-11-30T17:41:19.136Z",
-      "status": "own_ideas_unverified",
-      "offers": [],
-      "recipes": [
-        {
-          "id": "week-2026-11-30-jumbo-kip",
+          "id": "week-2026-12-07-lidl-kip",
           "title": "Turkse sumakkip met aubergine en courgette",
           "category": "kip",
           "cuisine": "Turks",
@@ -375,10 +77,10 @@
           "quality_issues": [
             "niet_proefgekookt"
           ],
-          "store": "jumbo",
+          "store": "lidl",
           "source_library_id": "basis-41",
-          "recipe_week_start": "2026-11-30",
-          "recipe_week_end": "2026-12-06",
+          "recipe_week_start": "2026-12-07",
+          "recipe_week_end": "2026-12-13",
           "offer_anchors": [],
           "offer_links": [],
           "candidate_offer_links": [],
@@ -386,7 +88,7 @@
           "macros": null
         },
         {
-          "id": "week-2026-11-30-jumbo-vlees",
+          "id": "week-2026-12-07-lidl-vlees",
           "title": "Spaanse varkenshaas met bloemkool en venkel",
           "category": "vlees",
           "cuisine": "Spaans",
@@ -445,10 +147,10 @@
           "quality_issues": [
             "niet_proefgekookt"
           ],
-          "store": "jumbo",
+          "store": "lidl",
           "source_library_id": "basis-44",
-          "recipe_week_start": "2026-11-30",
-          "recipe_week_end": "2026-12-06",
+          "recipe_week_start": "2026-12-07",
+          "recipe_week_end": "2026-12-13",
           "offer_anchors": [],
           "offer_links": [],
           "candidate_offer_links": [],
@@ -456,7 +158,7 @@
           "macros": null
         },
         {
-          "id": "week-2026-11-30-jumbo-vis",
+          "id": "week-2026-12-07-lidl-vis",
           "title": "Kabeljauw in kokos met bloemkool en paksoi",
           "category": "vis",
           "cuisine": "Thais",
@@ -517,10 +219,10 @@
           ],
           "macro_status": "niet_berekend",
           "price_status": "onbekend",
-          "store": "jumbo",
+          "store": "lidl",
           "source_library_id": "wereld-kabeljauw-kerrie",
-          "recipe_week_start": "2026-11-30",
-          "recipe_week_end": "2026-12-06",
+          "recipe_week_start": "2026-12-07",
+          "recipe_week_end": "2026-12-13",
           "offer_anchors": [],
           "offer_links": [],
           "candidate_offer_links": [],
@@ -528,7 +230,7 @@
           "macros": null
         },
         {
-          "id": "week-2026-11-30-jumbo-vega",
+          "id": "week-2026-12-07-lidl-vega",
           "title": "Linzenbolognese met aubergine en wortel",
           "category": "vega",
           "cuisine": "Italiaans",
@@ -595,10 +297,10 @@
           ],
           "macro_status": "niet_berekend",
           "price_status": "onbekend",
-          "store": "jumbo",
+          "store": "lidl",
           "source_library_id": "wereld-linzen-bolognese",
-          "recipe_week_start": "2026-11-30",
-          "recipe_week_end": "2026-12-06",
+          "recipe_week_start": "2026-12-07",
+          "recipe_week_end": "2026-12-13",
           "offer_anchors": [],
           "offer_links": [],
           "candidate_offer_links": [],
@@ -608,13 +310,13 @@
       ],
       "notes": "Automatisch samengesteld uit reeds bestaande eigen ideeën. Controleer het oorspronkelijke recept en de winkelprijzen zelf."
     },
-    "ah": {
-      "checked_at": "2026-11-30T17:41:19.136Z",
+    "jumbo": {
+      "checked_at": "2026-12-07T17:47:48.664Z",
       "status": "own_ideas_unverified",
       "offers": [],
       "recipes": [
         {
-          "id": "week-2026-11-30-ah-kip",
+          "id": "week-2026-12-07-jumbo-kip",
           "title": "Vietnamese citroengraskip met paksoi en groene boontjes",
           "category": "kip",
           "cuisine": "Vietnamees",
@@ -679,10 +381,10 @@
           "quality_issues": [
             "niet_proefgekookt"
           ],
-          "store": "ah",
+          "store": "jumbo",
           "source_library_id": "basis-42",
-          "recipe_week_start": "2026-11-30",
-          "recipe_week_end": "2026-12-06",
+          "recipe_week_start": "2026-12-07",
+          "recipe_week_end": "2026-12-13",
           "offer_anchors": [],
           "offer_links": [],
           "candidate_offer_links": [],
@@ -690,7 +392,7 @@
           "macros": null
         },
         {
-          "id": "week-2026-11-30-ah-vlees",
+          "id": "week-2026-12-07-jumbo-vlees",
           "title": "Gemberbiefstuk met broccoli en witte kool",
           "category": "vlees",
           "cuisine": "Japans",
@@ -751,10 +453,10 @@
           ],
           "macro_status": "niet_berekend",
           "price_status": "onbekend",
-          "store": "ah",
+          "store": "jumbo",
           "source_library_id": "wereld-biefstuk-gember",
-          "recipe_week_start": "2026-11-30",
-          "recipe_week_end": "2026-12-06",
+          "recipe_week_start": "2026-12-07",
+          "recipe_week_end": "2026-12-13",
           "offer_anchors": [],
           "offer_links": [],
           "candidate_offer_links": [],
@@ -762,7 +464,7 @@
           "macros": null
         },
         {
-          "id": "week-2026-11-30-ah-vis",
+          "id": "week-2026-12-07-jumbo-vis",
           "title": "Tomatenvis met venkel en courgette",
           "category": "vis",
           "cuisine": "Italiaans",
@@ -823,10 +525,10 @@
           ],
           "macro_status": "niet_berekend",
           "price_status": "onbekend",
-          "store": "ah",
+          "store": "jumbo",
           "source_library_id": "wereld-kabeljauw-venkel",
-          "recipe_week_start": "2026-11-30",
-          "recipe_week_end": "2026-12-06",
+          "recipe_week_start": "2026-12-07",
+          "recipe_week_end": "2026-12-13",
           "offer_anchors": [],
           "offer_links": [],
           "candidate_offer_links": [],
@@ -834,7 +536,7 @@
           "macros": null
         },
         {
-          "id": "week-2026-11-30-ah-vega",
+          "id": "week-2026-12-07-jumbo-vega",
           "title": "Rode-linzendahl met bloemkool en spinazie",
           "category": "vega",
           "cuisine": "Indiaas",
@@ -895,10 +597,312 @@
           ],
           "macro_status": "niet_berekend",
           "price_status": "onbekend",
-          "store": "ah",
+          "store": "jumbo",
           "source_library_id": "wereld-linzen-dahl",
-          "recipe_week_start": "2026-11-30",
-          "recipe_week_end": "2026-12-06",
+          "recipe_week_start": "2026-12-07",
+          "recipe_week_end": "2026-12-13",
+          "offer_anchors": [],
+          "offer_links": [],
+          "candidate_offer_links": [],
+          "cost": null,
+          "macros": null
+        }
+      ],
+      "notes": "Automatisch samengesteld uit reeds bestaande eigen ideeën. Controleer het oorspronkelijke recept en de winkelprijzen zelf."
+    },
+    "ah": {
+      "checked_at": "2026-12-07T17:47:48.664Z",
+      "status": "own_ideas_unverified",
+      "offers": [],
+      "recipes": [
+        {
+          "id": "week-2026-12-07-ah-kip",
+          "title": "Kerriekip met bloemkool en spinazie",
+          "category": "kip",
+          "cuisine": "Indiaas",
+          "servings": 4,
+          "minutes": 35,
+          "ingredients": [
+            {
+              "name": "kipfilet",
+              "quantity": 800,
+              "unit": "g",
+              "department": "Eiwitbronnen"
+            },
+            {
+              "name": "bloemkool",
+              "quantity": 800,
+              "unit": "g",
+              "department": "Groente & fruit"
+            },
+            {
+              "name": "spinazie",
+              "quantity": 400,
+              "unit": "g",
+              "department": "Groente & fruit"
+            },
+            {
+              "name": "kokosmelk",
+              "quantity": 400,
+              "unit": "ml",
+              "department": "Kruiden & voorraad"
+            },
+            {
+              "name": "kerriepoeder",
+              "quantity": 12,
+              "unit": "g",
+              "department": "Kruiden & voorraad"
+            },
+            {
+              "name": "zonnebloemolie",
+              "quantity": 20,
+              "unit": "ml",
+              "department": "Kruiden & voorraad"
+            }
+          ],
+          "instructions": [
+            "Verdeel bloemkool in kleine roosjes en snijd de kip in blokjes.",
+            "Bak de kip in olie volledig gaar. Roer kerriepoeder erdoor en voeg kokosmelk, bloemkool en 100 ml water toe.",
+            "Stoof afgedekt 12 tot 15 minuten tot de bloemkool gaar is. Laat spinazie in de saus slinken."
+          ],
+          "vegetables_g_per_portion": 300,
+          "origin": "eigen_recept",
+          "source_type": "zelf_samengesteld",
+          "source_status": "eigen_recept_geen_externe_overname",
+          "source_name": "Eigen receptidee",
+          "source_note": "Eigen bewerking, niet proefgekookt. Inspiratiebron is geen 1-op-1 gereproduceerd recept. Productprijzen en productvarianten staan los van deze bereidingsinstructies.",
+          "quality_status": "uitgewerkt_niet_culinair_getest",
+          "quality_issues": [
+            "niet_proefgekookt"
+          ],
+          "macro_status": "niet_berekend",
+          "price_status": "onbekend",
+          "store": "ah",
+          "source_library_id": "wereld-kip-kerrie",
+          "recipe_week_start": "2026-12-07",
+          "recipe_week_end": "2026-12-13",
+          "offer_anchors": [],
+          "offer_links": [],
+          "candidate_offer_links": [],
+          "cost": null,
+          "macros": null
+        },
+        {
+          "id": "week-2026-12-07-ah-vlees",
+          "title": "Auberginebootjes met gehakt en tomaat",
+          "category": "vlees",
+          "cuisine": "Grieks",
+          "servings": 4,
+          "minutes": 50,
+          "ingredients": [
+            {
+              "name": "mager rundergehakt",
+              "quantity": 800,
+              "unit": "g",
+              "department": "Eiwitbronnen"
+            },
+            {
+              "name": "aubergine",
+              "quantity": 800,
+              "unit": "g",
+              "department": "Groente & fruit"
+            },
+            {
+              "name": "tomaten",
+              "quantity": 400,
+              "unit": "g",
+              "department": "Groente & fruit"
+            },
+            {
+              "name": "oregano",
+              "quantity": 6,
+              "unit": "g",
+              "department": "Kruiden & voorraad"
+            },
+            {
+              "name": "knoflook",
+              "quantity": 10,
+              "unit": "g",
+              "department": "Kruiden & voorraad"
+            },
+            {
+              "name": "zonnebloemolie",
+              "quantity": 20,
+              "unit": "ml",
+              "department": "Kruiden & voorraad"
+            }
+          ],
+          "instructions": [
+            "Verwarm de oven tot 200 °C. Halveer aubergines, kerf het vruchtvlees in en bestrijk met de helft van de olie. Rooster 25 minuten.",
+            "Rul gehakt volledig gaar met de rest van de olie en fijngehakte knoflook. Voeg tomaten en oregano toe en stoof 10 minuten.",
+            "Schep wat zacht auberginevruchtvlees door het gehakt, vul de helften en bak nog 10 minuten in de oven."
+          ],
+          "vegetables_g_per_portion": 300,
+          "origin": "eigen_recept",
+          "source_type": "zelf_samengesteld",
+          "source_status": "eigen_recept_geen_externe_overname",
+          "source_name": "Eigen receptidee",
+          "source_note": "Eigen bewerking, niet proefgekookt. Inspiratiebron is geen 1-op-1 gereproduceerd recept. Productprijzen en productvarianten staan los van deze bereidingsinstructies.",
+          "quality_status": "uitgewerkt_niet_culinair_getest",
+          "quality_issues": [
+            "niet_proefgekookt"
+          ],
+          "macro_status": "niet_berekend",
+          "price_status": "onbekend",
+          "store": "ah",
+          "source_library_id": "wereld-gehakt-aubergine",
+          "recipe_week_start": "2026-12-07",
+          "recipe_week_end": "2026-12-13",
+          "offer_anchors": [],
+          "offer_links": [],
+          "candidate_offer_links": [],
+          "cost": null,
+          "macros": null
+        },
+        {
+          "id": "week-2026-12-07-ah-vis",
+          "title": "Mosterdzalm met broccoli en prei",
+          "category": "vis",
+          "cuisine": "Noords",
+          "servings": 4,
+          "minutes": 35,
+          "ingredients": [
+            {
+              "name": "zalmfilet",
+              "quantity": 800,
+              "unit": "g",
+              "department": "Eiwitbronnen"
+            },
+            {
+              "name": "broccoli",
+              "quantity": 700,
+              "unit": "g",
+              "department": "Groente & fruit"
+            },
+            {
+              "name": "prei",
+              "quantity": 500,
+              "unit": "g",
+              "department": "Groente & fruit"
+            },
+            {
+              "name": "mosterd",
+              "quantity": 30,
+              "unit": "g",
+              "department": "Kruiden & voorraad"
+            },
+            {
+              "name": "magere yoghurt",
+              "quantity": 300,
+              "unit": "g",
+              "department": "Kruiden & voorraad"
+            },
+            {
+              "name": "zonnebloemolie",
+              "quantity": 20,
+              "unit": "ml",
+              "department": "Kruiden & voorraad"
+            }
+          ],
+          "instructions": [
+            "Verwarm de oven tot 190 °C. Snijd broccoli en prei en stoom 6 minuten voor.",
+            "Leg groenten met olie en 50 ml water in een ovenschaal. Leg de zalm erop en bestrijk met mosterd.",
+            "Bak 15 tot 20 minuten, afhankelijk van de dikte, tot de vis gaar is. Serveer met yoghurt."
+          ],
+          "vegetables_g_per_portion": 300,
+          "origin": "eigen_recept",
+          "source_type": "zelf_samengesteld",
+          "source_status": "eigen_recept_geen_externe_overname",
+          "source_name": "Eigen receptidee",
+          "source_note": "Eigen bewerking, niet proefgekookt. Inspiratiebron is geen 1-op-1 gereproduceerd recept. Productprijzen en productvarianten staan los van deze bereidingsinstructies.",
+          "quality_status": "uitgewerkt_niet_culinair_getest",
+          "quality_issues": [
+            "niet_proefgekookt"
+          ],
+          "macro_status": "niet_berekend",
+          "price_status": "onbekend",
+          "store": "ah",
+          "source_library_id": "wereld-zalm-mosterd",
+          "recipe_week_start": "2026-12-07",
+          "recipe_week_end": "2026-12-13",
+          "offer_anchors": [],
+          "offer_links": [],
+          "candidate_offer_links": [],
+          "cost": null,
+          "macros": null
+        },
+        {
+          "id": "week-2026-12-07-ah-vega",
+          "title": "Gembertempeh met broccoli en champignons",
+          "category": "vega",
+          "cuisine": "Koreaans",
+          "servings": 4,
+          "minutes": 35,
+          "ingredients": [
+            {
+              "name": "tempeh",
+              "quantity": 800,
+              "unit": "g",
+              "department": "Vega & peulvruchten"
+            },
+            {
+              "name": "broccoli",
+              "quantity": 700,
+              "unit": "g",
+              "department": "Groente & fruit"
+            },
+            {
+              "name": "champignons",
+              "quantity": 500,
+              "unit": "g",
+              "department": "Groente & fruit"
+            },
+            {
+              "name": "gember",
+              "quantity": 25,
+              "unit": "g",
+              "department": "Kruiden & voorraad"
+            },
+            {
+              "name": "sojasaus",
+              "quantity": 35,
+              "unit": "ml",
+              "department": "Kruiden & voorraad"
+            },
+            {
+              "name": "sesamzaad",
+              "quantity": 20,
+              "unit": "g",
+              "department": "Kruiden & voorraad"
+            },
+            {
+              "name": "zonnebloemolie",
+              "quantity": 20,
+              "unit": "ml",
+              "department": "Kruiden & voorraad"
+            }
+          ],
+          "instructions": [
+            "Snijd tempeh in dunne blokjes en bak in de helft van de olie goudbruin.",
+            "Roerbak broccoli en champignons in de overige olie. Voeg 100 ml water toe en gaar afgedekt 8 minuten.",
+            "Voeg geraspte gember, soja en tempeh toe. Verwarm 3 minuten en strooi sesam erover."
+          ],
+          "vegetables_g_per_portion": 300,
+          "origin": "eigen_recept",
+          "source_type": "zelf_samengesteld",
+          "source_status": "eigen_recept_geen_externe_overname",
+          "source_name": "Eigen receptidee",
+          "source_note": "Eigen bewerking, niet proefgekookt. Inspiratiebron is geen 1-op-1 gereproduceerd recept. Productprijzen en productvarianten staan los van deze bereidingsinstructies.",
+          "quality_status": "uitgewerkt_niet_culinair_getest",
+          "quality_issues": [
+            "niet_proefgekookt"
+          ],
+          "macro_status": "niet_berekend",
+          "price_status": "onbekend",
+          "store": "ah",
+          "source_library_id": "wereld-tempeh-gember",
+          "recipe_week_start": "2026-12-07",
+          "recipe_week_end": "2026-12-13",
           "offer_anchors": [],
           "offer_links": [],
           "candidate_offer_links": [],
