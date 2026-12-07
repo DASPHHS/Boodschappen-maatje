@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T17:36:55.997Z",
+  "generated_at": "2026-12-07T19:07:55.046Z",
   "checked_date": "2026-12-07",
   "summary": {
     "profiles": 20,
@@ -253,9 +253,9 @@
         "reason": null,
         "source": "https://www.jumbo.com/producten/jumbo-tempeh-naturel-395g-680367BAK",
         "product_name": "Jumbo Tempeh Naturel 395g",
-        "price": 2.29,
-        "price_status": "externe prijswaarneming · 2026-12-06",
-        "checked_date": "2026-12-06"
+        "price": 1.99,
+        "price_status": "winkelprijswaarneming · 2026-12-07",
+        "checked_date": "2026-12-07"
       },
       "gemengdgehakt": {
         "state": "price_observed",
@@ -317,8 +317,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-popcorn-mais-500-g-711085ZK",
         "product_name": "Jumbo Popcorn Maïs 500 g",
         "price": 2.29,
-        "price_status": "externe prijswaarneming · 2026-12-06",
-        "checked_date": "2026-12-06"
+        "price_status": "winkelprijswaarneming · 2026-12-07",
+        "checked_date": "2026-12-07"
       },
       "volle_melk": {
         "state": "price_observed",
@@ -334,9 +334,9 @@
         "reason": null,
         "source": "https://www.jumbo.com/producten/texels-skuumkoppe-bier-fles-6-x-300-ml-546681DS",
         "product_name": "Texels Skuumkoppe Bier Fles 6 x 300 ml",
-        "price": 9.39,
-        "price_status": "externe prijswaarneming · 2026-12-06",
-        "checked_date": "2026-12-06"
+        "price": 7.04,
+        "price_status": "winkelprijswaarneming · 2026-12-07",
+        "checked_date": "2026-12-07"
       },
       "skuumkoppe_00": {
         "state": "price_observed",
