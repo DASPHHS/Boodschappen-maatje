@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T18:28:57.446963+01:00",
+  "generated_at": "2026-12-08T07:32:00.807669+01:00",
   "source": "Lidl supplemental third-party product page checks",
   "status": "ok",
   "errors": {},
   "stores": {
     "lidl": {
-      "checked_at": "2026-12-07T18:28:48.082279+01:00",
+      "checked_at": "2026-12-08T07:31:52.153741+01:00",
       "status": "ok",
       "offers": [
         {
@@ -201,7 +201,7 @@
         }
       ],
       "official_check": {
-        "checked_at": "2026-12-07T18:28:50.859906+01:00",
+        "checked_at": "2026-12-08T07:31:55.338468+01:00",
         "status": "partial",
         "pages": {},
         "errors": {
@@ -216,12 +216,14 @@
       },
       "official_prices": [],
       "folderz_check": {
-        "checked_at": "2026-12-07T18:28:57.446963+01:00",
-        "status": "ok",
-        "details_checked": 12,
-        "accepted": 10,
-        "retained": 0,
-        "errors": {},
+        "checked_at": "2026-12-08T07:32:00.807669+01:00",
+        "status": "partial",
+        "details_checked": 0,
+        "accepted": 0,
+        "retained": 10,
+        "errors": {
+          "https://www.folderz.nl/winkels/lidl/aanbiedingen": "No detail links; returned page: "
+        },
         "coverage": "bounded_first_listing_page"
       }
     },
