@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "policy_version": "2026-11-01.2",
-  "generated_at": "2026-12-10T08:39:58.673Z",
-  "source_date": "2026-12-09",
-  "source_commit": "9b4d673d81c1a42b434e25d65db3dc9623cc67dc",
+  "generated_at": "2026-12-10T20:49:42.716Z",
+  "source_date": "2026-12-10",
+  "source_commit": "773758faea99f2c16ce2f144cc221d8770fb1ef2",
   "counts": {
-    "match": 240,
-    "partial": 343,
-    "reject": 203
+    "match": 245,
+    "partial": 332,
+    "reject": 202
   },
   "profiles": {
     "sungold": {
@@ -40,11 +40,11 @@
       "groups": {}
     },
     "pindakaas": {
-      "match": 42,
-      "partial": 35,
-      "reject": 8,
+      "match": 49,
+      "partial": 37,
+      "reject": 7,
       "reasons": {
-        "productkenmerken en verpakking passen": 42,
+        "productkenmerken en verpakking passen": 49,
         "niet herkende productbeschrijving: noot": 3,
         "niet herkende productbeschrijving: creamy": 4,
         "niet herkende productbeschrijving: crispy ch": 1,
@@ -53,13 +53,14 @@
         "niet herkende productbeschrijving: surinaamse": 1,
         "niet herkende productbeschrijving: vogelhuis": 1,
         "niet herkende productbeschrijving: fijngemalen": 1,
-        "andere productvorm: powder": 1,
+        "niet herkende productbeschrijving: bewust": 1,
         "niet herkende productbeschrijving: gr": 1,
         "niet herkende productbeschrijving: regular": 2,
         "niet herkende productbeschrijving: regular 12x": 1,
         "andere doelgroep: baby": 2,
         "niet herkende productbeschrijving: reep banaan": 1,
         "andere productvorm: prepared": 2,
+        "niet herkende productbeschrijving: super chunk noot": 1,
         "niet herkende productbeschrijving: smeuige": 3,
         "niet herkende productbeschrijving: smeuige honing": 1,
         "niet herkende productbeschrijving: smeuige noot": 1,
@@ -137,7 +138,7 @@
           "label": "Pindakaas · naturel · structuur niet vermeld · regulier · per kg",
           "stores": {
             "lidl": 7,
-            "jumbo": 2,
+            "jumbo": 4,
             "ah": 1
           }
         },
@@ -156,8 +157,14 @@
         "peanut_butter|plain||naturel · met stukjes · regulier|kg": {
           "label": "Pindakaas · naturel · met stukjes · regulier · per kg",
           "stores": {
-            "jumbo": 5,
+            "jumbo": 8,
             "ah": 4
+          }
+        },
+        "peanut_butter|plain||naturel · biologisch · met stukjes · 100% pindas|kg": {
+          "label": "Pindakaas · naturel · biologisch · met stukjes · 100% pindas · per kg",
+          "stores": {
+            "jumbo": 1
           }
         },
         "peanut_butter|plain||naturel · biologisch · structuur niet vermeld · 100% pindas|kg": {
@@ -169,7 +176,7 @@
         "peanut_butter|plain||naturel · met stukjes · 100% pindas|kg": {
           "label": "Pindakaas · naturel · met stukjes · 100% pindas · per kg",
           "stores": {
-            "jumbo": 2,
+            "jumbo": 3,
             "ah": 2
           }
         },
@@ -182,35 +189,29 @@
       }
     },
     "kwark": {
-      "match": 19,
-      "partial": 42,
+      "match": 20,
+      "partial": 34,
       "reject": 1,
       "reasons": {
         "niet herkende productbeschrijving: almhof": 1,
         "niet herkende productbeschrijving: campina": 2,
-        "productkenmerken en verpakking passen": 19,
+        "productkenmerken en verpakking passen": 20,
         "niet herkende productbeschrijving: lactofree lactosevrij": 1,
-        "niet herkende productbeschrijving: n vleugje aardbei": 1,
         "niet herkende productbeschrijving: n vleugje banaan": 1,
-        "niet herkende productbeschrijving: n vleugje vanille voordeelpak": 1,
         "niet herkende productbeschrijving: voordeelpak": 1,
+        "niet herkende productbeschrijving: crepe vanille": 1,
         "niet herkende productbeschrijving: framboos": 1,
-        "niet herkende productbeschrijving: bar aardbei smaak": 1,
+        "niet herkende productbeschrijving: perzik passievrucht": 1,
         "niet herkende productbeschrijving: bar vanille smaak": 1,
         "niet herkende productbeschrijving: lekker vrij van lactose": 1,
-        "niet herkende productbeschrijving: yoghurt aardbei framboos": 1,
-        "niet herkende productbeschrijving: yoghurt appel kaneel": 1,
-        "niet herkende productbeschrijving: yoghurt mango passievrucht": 1,
-        "niet herkende productbeschrijving: yoghurt vanille": 3,
-        "niet herkende productbeschrijving: yoghurt aardbei": 2,
-        "niet herkende productbeschrijving: yoghurt sinaasappel abrikoos": 1,
+        "niet herkende productbeschrijving: yoghurt vanille": 2,
         "niet herkende productbeschrijving: yoghurt stracciatella smaak": 1,
-        "niet herkende productbeschrijving: yoghurt bosbes beker": 1,
         "niet herkende productbeschrijving: winter orange limited edition": 1,
         "niet herkende productbeschrijving: nutrition perzik passievrucht": 1,
         "niet herkende productbeschrijving: biogarde": 1,
         "niet herkende productbeschrijving: lactosevrije": 1,
         "niet herkende productbeschrijving: yoghurt stracciatella": 1,
+        "niet herkende productbeschrijving: yoghurt aardbei": 1,
         "andere productvorm: prepared": 1,
         "niet herkende productbeschrijving: arla lactofree": 1,
         "niet herkende productbeschrijving: campina aardbei": 1,
@@ -248,21 +249,9 @@
         },
         {
           "store": "jumbo",
-          "name": "Campina Magere Milde Kwark met 'n Vleugje Aardbei 500 g",
-          "status": "partial",
-          "reason": "niet herkende productbeschrijving: n vleugje aardbei"
-        },
-        {
-          "store": "jumbo",
           "name": "Campina Magere Milde Kwark met 'n Vleugje Banaan 500 g",
           "status": "partial",
           "reason": "niet herkende productbeschrijving: n vleugje banaan"
-        },
-        {
-          "store": "jumbo",
-          "name": "Campina Magere Milde Kwark met 'n Vleugje Vanille Voordeelpak 1 kg",
-          "status": "partial",
-          "reason": "niet herkende productbeschrijving: n vleugje vanille voordeelpak"
         },
         {
           "store": "jumbo",
@@ -272,9 +261,21 @@
         },
         {
           "store": "jumbo",
+          "name": "High Protein Crepe met Vanille Kwark 200 g",
+          "status": "partial",
+          "reason": "niet herkende productbeschrijving: crepe vanille"
+        },
+        {
+          "store": "jumbo",
           "name": "Jumbo High Protein Kwark Framboos 200 g",
           "status": "partial",
           "reason": "niet herkende productbeschrijving: framboos"
+        },
+        {
+          "store": "jumbo",
+          "name": "Jumbo High Protein Kwark Perzik Passievrucht 200 g",
+          "status": "partial",
+          "reason": "niet herkende productbeschrijving: perzik passievrucht"
         }
       ],
       "groups": {
@@ -304,27 +305,28 @@
             "lidl": 3
           }
         },
+        "quark|plain|mager|naturel · biologisch · lactose niet gespecificeerd|kg": {
+          "label": "Kwark · mager · naturel · biologisch · lactose niet gespecificeerd · per kg",
+          "stores": {
+            "jumbo": 1,
+            "ah": 1
+          }
+        },
         "quark|plain|mager|naturel · lactose niet gespecificeerd|L": {
           "label": "Kwark · mager · naturel · lactose niet gespecificeerd · per L",
           "stores": {
             "jumbo": 1
           }
-        },
-        "quark|plain|mager|naturel · biologisch · lactose niet gespecificeerd|kg": {
-          "label": "Kwark · mager · naturel · biologisch · lactose niet gespecificeerd · per kg",
-          "stores": {
-            "ah": 1
-          }
         }
       }
     },
     "dreft": {
-      "match": 7,
-      "partial": 16,
+      "match": 6,
+      "partial": 13,
       "reject": 2,
       "reasons": {
-        "productkenmerken en verpakking passen": 7,
-        "productsoort niet voldoende bevestigd": 10,
+        "productkenmerken en verpakking passen": 6,
+        "productsoort niet voldoende bevestigd": 7,
         "andere doelgroep: human": 2,
         "niet herkende productbeschrijving: anti dofheidstechnologie": 1,
         "niet herkende productbeschrijving: bries": 1,
@@ -334,12 +336,6 @@
         "niet herkende productbeschrijving: regular": 1
       },
       "samples": [
-        {
-          "store": "jumbo",
-          "name": "Dreft Platinum Citroen Vaatwascapsules 21 X",
-          "status": "partial",
-          "reason": "productsoort niet voldoende bevestigd"
-        },
         {
           "store": "jumbo",
           "name": "Dreft Platinum Citroen Vaatwascapsules 39 X",
@@ -372,22 +368,28 @@
         },
         {
           "store": "jumbo",
-          "name": "Dreft Platinum Plus Citroen Vaatwascapsules 19 Stuks",
+          "name": "Dreft Platinum Plus Citroen Vaatwascapsules 40 Stuks",
           "status": "partial",
           "reason": "productsoort niet voldoende bevestigd"
         },
         {
           "store": "jumbo",
-          "name": "Dreft Platinum Plus Citroen Vaatwascapsules 40 Stuks",
+          "name": "Dreft Platinum Plus, Citroen, Vaatwascapsules 30 X",
           "status": "partial",
           "reason": "productsoort niet voldoende bevestigd"
+        },
+        {
+          "store": "ah",
+          "name": "Dreft Platinum miracle maxi vaatwascapsules",
+          "status": "partial",
+          "reason": "niet herkende productbeschrijving: miracle maxi"
         }
       ],
       "groups": {
         "dishwasher|plain|Platinum|naturel|inhoud onbekend": {
           "label": "Vaatwastabletten · Platinum · inhoud niet bevestigd",
           "stores": {
-            "jumbo": 2
+            "jumbo": 1
           }
         },
         "dishwasher|plain|Platinum|naturel|stuk": {
@@ -438,12 +440,12 @@
       }
     },
     "tofu": {
-      "match": 14,
+      "match": 13,
       "partial": 14,
       "reject": 2,
       "reasons": {
         "niet herkende productbeschrijving: pl": 1,
-        "productkenmerken en verpakking passen": 14,
+        "productkenmerken en verpakking passen": 13,
         "niet herkende productbeschrijving: sw chi gem": 1,
         "niet herkende productbeschrijving: sweet chili": 2,
         "niet herkende productbeschrijving: kimbap fried": 1,
@@ -519,7 +521,6 @@
           "label": "Tempeh · naturel; bewaarmethode niet vermeld · per kg",
           "stores": {
             "lidl": 1,
-            "jumbo": 1,
             "ah": 2
           }
         },
@@ -533,7 +534,14 @@
           "label": "Tofu · naturel · naturel; bewaarmethode niet vermeld · per kg",
           "stores": {
             "lidl": 1,
-            "jumbo": 2
+            "jumbo": 1
+          }
+        },
+        "tofu|plain|zacht|naturel|kg": {
+          "label": "Tofu · zacht · naturel; bewaarmethode niet vermeld · per kg",
+          "stores": {
+            "jumbo": 1,
+            "ah": 1
           }
         },
         "tofu|plain|naturel|naturel · biologisch|kg": {
@@ -541,33 +549,21 @@
           "stores": {
             "ah": 2
           }
-        },
-        "tofu|plain|zacht|naturel|kg": {
-          "label": "Tofu · zacht · naturel; bewaarmethode niet vermeld · per kg",
-          "stores": {
-            "ah": 1
-          }
         }
       }
     },
     "gemengdgehakt": {
       "match": 9,
       "partial": 0,
-      "reject": 3,
+      "reject": 2,
       "reasons": {
         "productkenmerken en verpakking passen": 9,
-        "andere productvorm: seasoned": 3
+        "andere productvorm: seasoned": 2
       },
       "samples": [
         {
           "store": "jumbo",
           "name": "Jumbo Gemengd Gehakt Gekruid  2 x 500 g",
-          "status": "reject",
-          "reason": "andere productvorm: seasoned"
-        },
-        {
-          "store": "jumbo",
-          "name": "Jumbo Gemengd Gehakt Gekruid 500 g",
           "status": "reject",
           "reason": "andere productvorm: seasoned"
         },
@@ -596,16 +592,16 @@
       }
     },
     "kipfilet": {
-      "match": 50,
+      "match": 49,
       "partial": 66,
-      "reject": 71,
+      "reject": 70,
       "reasons": {
-        "productkenmerken en verpakking passen": 50,
-        "productnaam of uitsluitingen passen niet": 6,
-        "andere productvorm: cooked": 49,
+        "productkenmerken en verpakking passen": 49,
+        "productnaam of uitsluitingen passen niet": 5,
+        "andere productvorm: cooked": 48,
         "niet herkende productbeschrijving: a la minute": 4,
-        "andere productvorm: mixed": 8,
-        "andere productvorm: seasoned": 1,
+        "andere productvorm: mixed": 9,
+        "andere productvorm: seasoned": 2,
         "niet herkende productbeschrijving: budget": 1,
         "niet herkende productbeschrijving: duo": 1,
         "niet herkende productbeschrijving: gr verpak": 1,
@@ -617,7 +613,7 @@
         "niet herkende productbeschrijving: ovenroasted": 2,
         "niet herkende productbeschrijving: paddenstoe": 1,
         "niet herkende productbeschrijving: pittig": 2,
-        "plantaardige variant in vlees/visvergelijking": 3,
+        "plantaardige variant in vlees/visvergelijking": 2,
         "niet herkende productbeschrijving: provencaals": 1,
         "niet herkende productbeschrijving: provencaalse": 1,
         "niet herkende productbeschrijving: raclettevu": 1,
@@ -631,16 +627,17 @@
         "niet herkende productbeschrijving: satespiesje": 1,
         "andere productvorm: preserved": 1,
         "niet herkende productbeschrijving: roerbak sensatie pasta boursin": 1,
-        "niet herkende productbeschrijving: ca": 5,
-        "niet herkende productbeschrijving: gourmet mini": 1,
-        "niet herkende productbeschrijving: voorgegaard": 1,
+        "niet herkende productbeschrijving: ca": 3,
+        "niet herkende productbeschrijving: ketjap": 1,
+        "niet herkende productbeschrijving: scharrelkip": 2,
         "niet herkende productbeschrijving: trattoria pastagerecht romana": 1,
         "niet herkende productbeschrijving: trattoria pastagerecht toscana": 1,
         "niet herkende productbeschrijving: meals spicy nuggets": 1,
         "niet herkende productbeschrijving: meals chunks base nasi goreng": 1,
+        "niet herkende productbeschrijving: meals chunks oriental rijstmix": 1,
         "niet herkende productbeschrijving: meals chunks penne spinazie mediterranea": 1,
+        "niet herkende productbeschrijving: meals chunks risotto spinaci": 1,
         "niet herkende productbeschrijving: meals mexican style rijst mexicana spieropbouw": 1,
-        "niet herkende productbeschrijving: scharrelkip": 1,
         "niet herkende productbeschrijving: minder": 2,
         "andere doelgroep: baby": 1,
         "niet herkende productbeschrijving: bieslook": 1,
@@ -728,7 +725,7 @@
           "label": "Kipfilet · naturel; bewaarmethode niet vermeld · per kg",
           "stores": {
             "lidl": 11,
-            "jumbo": 3,
+            "jumbo": 2,
             "ah": 11
           }
         },
@@ -741,11 +738,11 @@
       }
     },
     "vis": {
-      "match": 46,
+      "match": 45,
       "partial": 20,
-      "reject": 26,
+      "reject": 27,
       "reasons": {
-        "productkenmerken en verpakking passen": 46,
+        "productkenmerken en verpakking passen": 45,
         "niet herkende productbeschrijving: blue planet": 1,
         "niet herkende productbeschrijving: deense": 2,
         "niet herkende productbeschrijving: gemarin": 1,
@@ -760,6 +757,7 @@
         "andere productvorm: smoked": 10,
         "andere doelgroep: pet": 8,
         "niet herkende productbeschrijving: warmgerookt": 1,
+        "andere productvorm: prepared": 2,
         "andere productvorm: mixed": 1,
         "plantaardige variant in vlees/visvergelijking": 1,
         "niet herkende productbeschrijving: op": 3,
@@ -767,7 +765,6 @@
         "niet herkende productbeschrijving: a la minute": 1,
         "niet herkende productbeschrijving: limoen dille": 1,
         "niet herkende productbeschrijving: gourmet nature creations pastinaak": 1,
-        "andere productvorm: prepared": 1,
         "niet herkende productbeschrijving: princes water": 1,
         "niet herkende productbeschrijving: princes zonnebloemolie": 1
       },
@@ -865,7 +862,7 @@
           "label": "Zalm · naturel; bewaarmethode niet vermeld · per kg",
           "stores": {
             "lidl": 10,
-            "jumbo": 4,
+            "jumbo": 3,
             "ah": 2
           }
         },
@@ -891,7 +888,7 @@
     },
     "pompoen": {
       "match": 9,
-      "partial": 38,
+      "partial": 37,
       "reject": 43,
       "reasons": {
         "productkenmerken en verpakking passen": 9,
@@ -901,7 +898,7 @@
         "niet herkende productbeschrijving: grijs": 2,
         "niet herkende productbeschrijving: muskaat": 1,
         "niet herkende productbeschrijving: sweet": 1,
-        "andere productvorm: prepared": 10,
+        "andere productvorm: prepared": 8,
         "niet herkende productbeschrijving: focaccia": 1,
         "andere productvorm: preserved": 1,
         "niet herkende productbeschrijving: led": 1,
@@ -914,7 +911,7 @@
         "niet herkende productbeschrijving: sw lightning": 1,
         "andere productvorm: mixed": 4,
         "niet herkende productbeschrijving: sierkussen": 1,
-        "andere doelgroep: baby": 20,
+        "andere doelgroep: baby": 22,
         "niet herkende productbeschrijving: boeren knapperig en": 1,
         "niet herkende productbeschrijving: herfstmix spruit ui": 1,
         "niet herkende productbeschrijving: mix zoete aardappel": 1,
@@ -922,7 +919,6 @@
         "productnaam of uitsluitingen passen niet": 8,
         "niet herkende productbeschrijving: traybake knolselderij mix": 1,
         "niet herkende productbeschrijving: pasta mezzelune kaas": 1,
-        "niet herkende productbeschrijving: crispy broodjes": 1,
         "niet herkende productbeschrijving: abdij broodmix": 1,
         "niet herkende productbeschrijving: maaltijdhapje groentestoof": 1,
         "niet herkende productbeschrijving: maaltijdhapje rijst kip": 1,
@@ -1018,10 +1014,10 @@
     "sperziebonen": {
       "match": 8,
       "partial": 18,
-      "reject": 20,
+      "reject": 22,
       "reasons": {
         "vers/diepvries of conserven niet uit productbron vastgesteld": 14,
-        "andere productvorm: preserved": 13,
+        "andere productvorm: preserved": 15,
         "niet herkende productbeschrijving: tk": 1,
         "andere doelgroep: baby": 1,
         "productsoort niet voldoende bevestigd": 1,
@@ -1148,7 +1144,7 @@
     },
     "popcorn": {
       "match": 6,
-      "partial": 52,
+      "partial": 53,
       "reject": 2,
       "reasons": {
         "niet herkende productbeschrijving: almdudler": 1,
@@ -1173,14 +1169,14 @@
         "niet herkende productbeschrijving: air popped salted caramel": 1,
         "niet herkende productbeschrijving: butter flavoured salt": 1,
         "niet herkende productbeschrijving: nacho cheese jalapeno": 1,
+        "niet herkende productbeschrijving: salted": 1,
         "niet herkende productbeschrijving: sweet salt": 1,
         "niet herkende productbeschrijving: sweet": 1,
         "niet herkende productbeschrijving: sweet chili": 1,
         "niet herkende productbeschrijving: dunne maiswafels zoute smaak": 1,
-        "niet herkende productbeschrijving: zout": 3,
+        "niet herkende productbeschrijving: zout": 4,
         "niet herkende productbeschrijving: chili lime": 1,
         "niet herkende productbeschrijving: confetti": 1,
-        "niet herkende productbeschrijving: karamel zeezout": 1,
         "niet herkende productbeschrijving: rotsjes crispy": 1,
         "niet herkende productbeschrijving: the barista edition flavour": 1,
         "niet herkende productbeschrijving: chocolonely melkchocolade crunch 180grm verpakt wikkel": 1,
@@ -1285,11 +1281,11 @@
     "volle_melk": {
       "match": 7,
       "partial": 10,
-      "reject": 6,
+      "reject": 5,
       "reasons": {
         "productkenmerken en verpakking passen": 7,
         "exacte inhoud ontbreekt": 3,
-        "verpakkingsgrootte verschilt": 4,
+        "verpakkingsgrootte verschilt": 3,
         "niet herkende productbeschrijving: 12x1": 1,
         "niet herkende productbeschrijving: voordeelpak": 1,
         "productnaam of uitsluitingen passen niet": 2,
@@ -1330,12 +1326,6 @@
         },
         {
           "store": "jumbo",
-          "name": "Campina Langlekker volle melk voordeel 4 x 1 L",
-          "status": "reject",
-          "reason": "verpakkingsgrootte verschilt"
-        },
-        {
-          "store": "jumbo",
           "name": "Campina Langlekker Volle Melk Voordeelpak 1,5 L",
           "status": "partial",
           "reason": "niet herkende productbeschrijving: voordeelpak"
@@ -1343,6 +1333,12 @@
         {
           "store": "jumbo",
           "name": "Jumbo Houdbare Volle Melk 500ML",
+          "status": "reject",
+          "reason": "verpakkingsgrootte verschilt"
+        },
+        {
+          "store": "jumbo",
+          "name": "Jumbo Houdbare Volle Melk 6 x 200 ml",
           "status": "reject",
           "reason": "verpakkingsgrootte verschilt"
         }
@@ -1519,16 +1515,15 @@
       "groups": {}
     },
     "kippenpoten": {
-      "match": 2,
-      "partial": 4,
+      "match": 3,
+      "partial": 3,
       "reject": 2,
       "reasons": {
         "niet herkende productbeschrijving: gegaarde": 1,
         "niet herkende productbeschrijving: gemar": 1,
         "productnaam of uitsluitingen passen niet": 2,
-        "niet herkende productbeschrijving: kip": 1,
         "niet herkende productbeschrijving: kip ca": 1,
-        "productkenmerken en verpakking passen": 2
+        "productkenmerken en verpakking passen": 3
       },
       "samples": [
         {
@@ -1557,12 +1552,6 @@
         },
         {
           "store": "jumbo",
-          "name": "Jumbo Kip Drumsticks 4 Stuks",
-          "status": "partial",
-          "reason": "niet herkende productbeschrijving: kip"
-        },
-        {
-          "store": "jumbo",
           "name": "Jumbo Kip Drumsticks ca. 1 Kg",
           "status": "partial",
           "reason": "niet herkende productbeschrijving: kip ca"
@@ -1572,6 +1561,7 @@
         "chicken_leg|plain||naturel|inhoud onbekend": {
           "label": "Kippenbouten · naturel; bewaarmethode niet vermeld · inhoud niet bevestigd",
           "stores": {
+            "jumbo": 1,
             "ah": 2
           }
         }
@@ -1579,7 +1569,7 @@
     },
     "sereh": {
       "match": 3,
-      "partial": 12,
+      "partial": 11,
       "reject": 11,
       "reasons": {
         "productkenmerken en verpakking passen": 3,
@@ -1589,7 +1579,6 @@
         "niet herkende productbeschrijving: smoothiemix green reviver boerenkool banaan mango": 1,
         "niet herkende productbeschrijving: brandnetel kaneel": 1,
         "andere productvorm: prepared": 2,
-        "niet herkende productbeschrijving: brandnetel zakjes": 1,
         "niet herkende productbeschrijving: gember zakjes": 1,
         "niet herkende productbeschrijving: bruiswater gember": 2,
         "niet herkende productbeschrijving: ecover allesreiniger gember": 1,
@@ -1875,17 +1864,6 @@
       "fingerprint": "33cd8fc719b2ec942fdd0203"
     },
     {
-      "profile": "kipfilet",
-      "priority": 0,
-      "store": "jumbo",
-      "product_id": "jumbo-gourmet-mini-kipfilet-120-g-697225TRA",
-      "name": "Jumbo Gourmet Mini Kipfilet 120 g",
-      "pack": "120 g",
-      "url": "https://www.jumbo.com/producten/jumbo-gourmet-mini-kipfilet-120-g-697225TRA",
-      "reason": "niet herkende productbeschrijving: gourmet mini",
-      "fingerprint": "49f8bf237399b6ad14be02c2"
-    },
-    {
       "profile": "pompoen",
       "priority": 0,
       "store": "jumbo",
@@ -1895,17 +1873,6 @@
       "url": "https://www.jumbo.com/producten/jumbo-herfstmix-spruit-pompoen-rode-ui-400-g-703749ZK",
       "reason": "niet herkende productbeschrijving: herfstmix spruit ui",
       "fingerprint": "229fc1198a8c452072a0f103"
-    },
-    {
-      "profile": "kippenpoten",
-      "priority": 0,
-      "store": "jumbo",
-      "product_id": "jumbo-kip-drumsticks-4-stuks-515082KGR",
-      "name": "Jumbo Kip Drumsticks 4 Stuks",
-      "pack": "",
-      "url": "https://www.jumbo.com/producten/jumbo-kip-drumsticks-4-stuks-515082KGR",
-      "reason": "niet herkende productbeschrijving: kip",
-      "fingerprint": "9c51590477ef20901be533d5"
     },
     {
       "profile": "kippenpoten",
@@ -1933,28 +1900,6 @@
       "profile": "kipfilet",
       "priority": 0,
       "store": "jumbo",
-      "product_id": "jumbo-kipfilet-800-g-753633KGR",
-      "name": "Jumbo Kipfilet 800 g",
-      "pack": "",
-      "url": "https://www.jumbo.com/producten/jumbo-kipfilet-800-g-753633KGR",
-      "reason": "productkenmerken en verpakking passen",
-      "fingerprint": "46cca4df4ae3568fe424b786"
-    },
-    {
-      "profile": "kipfilet",
-      "priority": 0,
-      "store": "jumbo",
-      "product_id": "jumbo-kipfilet-ca-215-g-596629KGR",
-      "name": "Jumbo Kipfilet ca. 215 g",
-      "pack": "",
-      "url": "https://www.jumbo.com/producten/jumbo-kipfilet-ca-215-g-596629KGR",
-      "reason": "niet herkende productbeschrijving: ca",
-      "fingerprint": "68a32bb5005cb491f0ba08cc"
-    },
-    {
-      "profile": "kipfilet",
-      "priority": 0,
-      "store": "jumbo",
       "product_id": "jumbo-kipfiletblokjes-600-g-515014BAK",
       "name": "Jumbo Kipfiletblokjes 600 g",
       "pack": "600 g",
@@ -1966,12 +1911,23 @@
       "profile": "kipfilet",
       "priority": 0,
       "store": "jumbo",
-      "product_id": "jumbo-kipfiletreepjes-voorgegaard-135-g-797949TRA",
-      "name": "Jumbo Kipfiletreepjes Voorgegaard 135 g",
+      "product_id": "jumbo-kipfiletreepjes-ketjap-135-g-795293TRA",
+      "name": "Jumbo Kipfiletreepjes Ketjap 135 g",
+      "pack": "135 g",
+      "url": "https://www.jumbo.com/producten/jumbo-kipfiletreepjes-ketjap-135-g-795293TRA",
+      "reason": "niet herkende productbeschrijving: ketjap",
+      "fingerprint": "0e96e8b3a8c1f68b2c67a186"
+    },
+    {
+      "profile": "kippenpoten",
+      "priority": 0,
+      "store": "jumbo",
+      "product_id": "jumbo-kippenbouten-4-stuks-581968KGR",
+      "name": "Jumbo Kippenbouten 4 Stuks",
       "pack": "",
-      "url": "https://www.jumbo.com/producten/jumbo-kipfiletreepjes-voorgegaard-135-g-797949TRA",
-      "reason": "niet herkende productbeschrijving: voorgegaard",
-      "fingerprint": "f835eb4003a9c4ddd3287ca3"
+      "url": "https://www.jumbo.com/producten/jumbo-kippenbouten-4-stuks-581968KGR",
+      "reason": "productkenmerken en verpakking passen",
+      "fingerprint": "345d8f9cc4a70a0deb47db9d"
     },
     {
       "profile": "pompoen",
@@ -2027,6 +1983,17 @@
       "url": "https://www.jumbo.com/producten/jumbo-s-verse-pasta-mezzelune-pompoen-kaas-250-g-208675BAK",
       "reason": "niet herkende productbeschrijving: pasta mezzelune kaas",
       "fingerprint": "a717a2f4c456496841d3df61"
+    },
+    {
+      "profile": "kipfilet",
+      "priority": 0,
+      "store": "jumbo",
+      "product_id": "jumbo-scharrelkip-kipfiletblokjes-200-g-515102TRA",
+      "name": "Jumbo Scharrelkip Kipfiletblokjes 200 g",
+      "pack": "200 g",
+      "url": "https://www.jumbo.com/producten/jumbo-scharrelkip-kipfiletblokjes-200-g-515102TRA",
+      "reason": "niet herkende productbeschrijving: scharrelkip",
+      "fingerprint": "62bf533219674922a3c504a7"
     },
     {
       "profile": "sereh",
@@ -2098,34 +2065,23 @@
       "profile": "vis",
       "priority": 0,
       "store": "jumbo",
+      "product_id": "jumbo-wilde-zalmfilet-2-x-125-g-76159PAK",
+      "name": "Jumbo Wilde Zalmfilet 2 x 125 g",
+      "pack": "2 x 125 g",
+      "url": "https://www.jumbo.com/producten/jumbo-wilde-zalmfilet-2-x-125-g-76159PAK",
+      "reason": "productkenmerken en verpakking passen",
+      "fingerprint": "6a0636d90ea3418effeafda3"
+    },
+    {
+      "profile": "vis",
+      "priority": 0,
+      "store": "jumbo",
       "product_id": "jumbo-zalmfilet-met-huid-2-x-125-g-723226DS",
       "name": "Jumbo Zalmfilet met Huid 2 x 125 g",
       "pack": "2 x 125 g",
       "url": "https://www.jumbo.com/producten/jumbo-zalmfilet-met-huid-2-x-125-g-723226DS",
       "reason": "productkenmerken en verpakking passen",
       "fingerprint": "321b53662060b25274d22c4f"
-    },
-    {
-      "profile": "vis",
-      "priority": 0,
-      "store": "jumbo",
-      "product_id": "jumbo-zalmfilet-met-huid-4-x-125-g-723101STK",
-      "name": "Jumbo Zalmfilet met Huid 4 x 125 g",
-      "pack": "4 x 125 g",
-      "url": "https://www.jumbo.com/producten/jumbo-zalmfilet-met-huid-4-x-125-g-723101STK",
-      "reason": "productkenmerken en verpakking passen",
-      "fingerprint": "f8a20fb1b8f9b889738a2fd8"
-    },
-    {
-      "profile": "vis",
-      "priority": 0,
-      "store": "jumbo",
-      "product_id": "jumbo-zalmfilet-met-huid-naturel-270-g-715172STK",
-      "name": "Jumbo Zalmfilet met Huid Naturel 270 g",
-      "pack": "",
-      "url": "https://www.jumbo.com/producten/jumbo-zalmfilet-met-huid-naturel-270-g-715172STK",
-      "reason": "productkenmerken en verpakking passen",
-      "fingerprint": "154c1e967874b36c66b3472d"
     },
     {
       "profile": "vis",
@@ -2164,12 +2120,12 @@
       "profile": "vis",
       "priority": 0,
       "store": "jumbo",
-      "product_id": "jumbo-zalmfilet-zonder-huid-naturel-230-g-715166STK",
-      "name": "Jumbo Zalmfilet Zonder Huid Naturel 230 g",
-      "pack": "230 g",
-      "url": "https://www.jumbo.com/producten/jumbo-zalmfilet-zonder-huid-naturel-230-g-715166STK",
+      "product_id": "jumbo-zalmfilet-zonder-huid-naturel-160-g-715173STK",
+      "name": "Jumbo Zalmfilet zonder Huid Naturel 160 g",
+      "pack": "160 g",
+      "url": "https://www.jumbo.com/producten/jumbo-zalmfilet-zonder-huid-naturel-160-g-715173STK",
       "reason": "productkenmerken en verpakking passen",
-      "fingerprint": "9cfaa38b7a9235735c0be362"
+      "fingerprint": "7cb1e7ddb35705f7ca412e5d"
     },
     {
       "profile": "kipfilet",
@@ -2192,17 +2148,6 @@
       "url": "https://www.jumbo.com/producten/knorr-trattoria-pastagerecht-kipfilet-toscana-231-g-693714DS",
       "reason": "niet herkende productbeschrijving: trattoria pastagerecht toscana",
       "fingerprint": "b90e3808b0cb5184eff7b477"
-    },
-    {
-      "profile": "kipfilet",
-      "priority": 0,
-      "store": "jumbo",
-      "product_id": "lezziz-kipfilet-halal-ca-400-g-623145TRA",
-      "name": "Lezziz Kipfilet Halal ca. 400 g",
-      "pack": "400 g",
-      "url": "https://www.jumbo.com/producten/lezziz-kipfilet-halal-ca-400-g-623145TRA",
-      "reason": "niet herkende productbeschrijving: ca",
-      "fingerprint": "d828f1e574d008c8a8a267a9"
     },
     {
       "profile": "kipfilet",
@@ -2252,12 +2197,34 @@
       "profile": "kipfilet",
       "priority": 0,
       "store": "jumbo",
+      "product_id": "muscle-meat-high-protein-meals-kipfilet-chunks-oriental-rijstmix-450-g-686524TRA",
+      "name": "Muscle Meat High Protein Meals Kipfilet Chunks Oriental Rijstmix 450 g",
+      "pack": "450 Gram",
+      "url": "https://www.jumbo.com/producten/muscle-meat-high-protein-meals-kipfilet-chunks-oriental-rijstmix-450-g-686524TRA",
+      "reason": "niet herkende productbeschrijving: meals chunks oriental rijstmix",
+      "fingerprint": "3fd54f72a7d91b963c21712f"
+    },
+    {
+      "profile": "kipfilet",
+      "priority": 0,
+      "store": "jumbo",
       "product_id": "muscle-meat-high-protein-meals-kipfilet-chunks-penne-spinazie-mediterranea-500-g-686522TRA",
       "name": "Muscle Meat High Protein Meals Kipfilet Chunks Penne - Spinazie Mediterranea 500 g",
       "pack": "500 Gram",
       "url": "https://www.jumbo.com/producten/muscle-meat-high-protein-meals-kipfilet-chunks-penne-spinazie-mediterranea-500-g-686522TRA",
       "reason": "niet herkende productbeschrijving: meals chunks penne spinazie mediterranea",
       "fingerprint": "8307f77b71e1c1c14bed3a88"
+    },
+    {
+      "profile": "kipfilet",
+      "priority": 0,
+      "store": "jumbo",
+      "product_id": "muscle-meat-high-protein-meals-kipfilet-chunks-risotto-spinaci-450-g-587176SC",
+      "name": "Muscle Meat High Protein Meals Kipfilet Chunks Risotto Spinaci 450 g",
+      "pack": "450 Gram",
+      "url": "https://www.jumbo.com/producten/muscle-meat-high-protein-meals-kipfilet-chunks-risotto-spinaci-450-g-587176SC",
+      "reason": "niet herkende productbeschrijving: meals chunks risotto spinaci",
+      "fingerprint": "7d35c43b2ea8f9dc96d8230f"
     },
     {
       "profile": "kipfilet",
@@ -2280,17 +2247,6 @@
       "url": "https://www.jumbo.com/producten/queens-alaska-koolvis-filets-375-g-419422ZK",
       "reason": "productkenmerken en verpakking passen",
       "fingerprint": "d7c19e31f892209053227e38"
-    },
-    {
-      "profile": "pompoen",
-      "priority": 0,
-      "store": "jumbo",
-      "product_id": "slooow-bio-organic-crispy-pompoen-broodjes-320-g-406137ZK",
-      "name": "SlooOW Bio Organic Crispy Pompoen Broodjes 320 g",
-      "pack": "320 g",
-      "url": "https://www.jumbo.com/producten/slooow-bio-organic-crispy-pompoen-broodjes-320-g-406137ZK",
-      "reason": "niet herkende productbeschrijving: crispy broodjes",
-      "fingerprint": "44420ef787eeb52628cf61fe"
     },
     {
       "profile": "sereh",
@@ -3451,17 +3407,6 @@
       "profile": "sereh",
       "priority": 0,
       "store": "jumbo",
-      "product_id": "zonnatura-bio-100-brandnetel-citroengras-20-zakjes-32-g-158160DS",
-      "name": "Zonnatura Bio 100% Brandnetel Citroengras 20 Zakjes 32 g",
-      "pack": "32 g",
-      "url": "https://www.jumbo.com/producten/zonnatura-bio-100-brandnetel-citroengras-20-zakjes-32-g-158160DS",
-      "reason": "niet herkende productbeschrijving: brandnetel zakjes",
-      "fingerprint": "80a3d3321f6c3cf42dcc9c64"
-    },
-    {
-      "profile": "sereh",
-      "priority": 0,
-      "store": "jumbo",
       "product_id": "zonnatura-bio-100-gember-citroengras-20-zakjes-30-g-194715DS",
       "name": "Zonnatura Bio 100% Gember Citroengras 20 Zakjes 30 g",
       "pack": "30 g",
@@ -3506,6 +3451,17 @@
       "profile": "pindakaas",
       "priority": 1,
       "store": "jumbo",
+      "product_id": "calve-pindakaas-bewust-350-g-785421POT",
+      "name": "Calvé Pindakaas Bewust 350 g",
+      "pack": "",
+      "url": "https://www.jumbo.com/producten/calve-pindakaas-bewust-350-g-785421POT",
+      "reason": "niet herkende productbeschrijving: bewust",
+      "fingerprint": "a0ac3aa452ddd453a293f028"
+    },
+    {
+      "profile": "pindakaas",
+      "priority": 1,
+      "store": "jumbo",
       "product_id": "calve-pindakaas-creamy-350-g-216637STK",
       "name": "Calvé Pindakaas Creamy 350 g",
       "pack": "350 g",
@@ -3528,12 +3484,12 @@
       "profile": "pindakaas",
       "priority": 1,
       "store": "jumbo",
-      "product_id": "calve-pindakaas-regular-1-kg-216639STK",
-      "name": "Calvé Pindakaas Regular 1 kg",
-      "pack": "",
-      "url": "https://www.jumbo.com/producten/calve-pindakaas-regular-1-kg-216639STK",
+      "product_id": "calve-pindakaas-regular-350-g-216438STK",
+      "name": "Calvé Pindakaas Regular 350 g",
+      "pack": "350 g",
+      "url": "https://www.jumbo.com/producten/calve-pindakaas-regular-350-g-216438STK",
       "reason": "niet herkende productbeschrijving: regular",
-      "fingerprint": "c9f0cee354f29f216f3de344"
+      "fingerprint": "af6c6723fa30bbf440eb7e43"
     },
     {
       "profile": "pindakaas",
@@ -3561,12 +3517,34 @@
       "profile": "pindakaas",
       "priority": 1,
       "store": "jumbo",
+      "product_id": "calve-pindakaas-stukjes-pinda-1000-g-216436STK",
+      "name": "Calve Pindakaas Stukjes Pinda 1000 g",
+      "pack": "1000 g",
+      "url": "https://www.jumbo.com/producten/calve-pindakaas-stukjes-pinda-1000-g-216436STK",
+      "reason": "productkenmerken en verpakking passen",
+      "fingerprint": "da66101cf511c2a0d961afcd"
+    },
+    {
+      "profile": "pindakaas",
+      "priority": 1,
+      "store": "jumbo",
       "product_id": "calve-pindakaas-stukjes-pinda-350-g-216636STK",
       "name": "Calvé Pindakaas Stukjes Pinda 350 g",
       "pack": "350 g",
       "url": "https://www.jumbo.com/producten/calve-pindakaas-stukjes-pinda-350-g-216636STK",
       "reason": "productkenmerken en verpakking passen",
       "fingerprint": "854c7ebedbd7543db7d4e039"
+    },
+    {
+      "profile": "pindakaas",
+      "priority": 1,
+      "store": "jumbo",
+      "product_id": "calve-pindakaas-stukjes-pinda-650-g-216434STK",
+      "name": "Calvé Pindakaas Stukjes Pinda 650 g",
+      "pack": "650 g",
+      "url": "https://www.jumbo.com/producten/calve-pindakaas-stukjes-pinda-650-g-216434STK",
+      "reason": "productkenmerken en verpakking passen",
+      "fingerprint": "e0ff057df0971ad330d92761"
     },
     {
       "profile": "volle_melk",
@@ -3605,34 +3583,12 @@
       "profile": "kwark",
       "priority": 1,
       "store": "jumbo",
-      "product_id": "campina-magere-milde-kwark-met-n-vleugje-aardbei-500-g-347423CUP",
-      "name": "Campina Magere Milde Kwark met 'n Vleugje Aardbei 500 g",
-      "pack": "",
-      "url": "https://www.jumbo.com/producten/campina-magere-milde-kwark-met-n-vleugje-aardbei-500-g-347423CUP",
-      "reason": "niet herkende productbeschrijving: n vleugje aardbei",
-      "fingerprint": "0eaa74c4cd402694cd99bdb3"
-    },
-    {
-      "profile": "kwark",
-      "priority": 1,
-      "store": "jumbo",
       "product_id": "campina-magere-milde-kwark-met-n-vleugje-banaan-500-g-499036CUP",
       "name": "Campina Magere Milde Kwark met 'n Vleugje Banaan 500 g",
       "pack": "",
       "url": "https://www.jumbo.com/producten/campina-magere-milde-kwark-met-n-vleugje-banaan-500-g-499036CUP",
       "reason": "niet herkende productbeschrijving: n vleugje banaan",
       "fingerprint": "05699899ae0db6ed77cecad8"
-    },
-    {
-      "profile": "kwark",
-      "priority": 1,
-      "store": "jumbo",
-      "product_id": "campina-magere-milde-kwark-met-n-vleugje-vanille-voordeelpak-1-kg-567727CUP",
-      "name": "Campina Magere Milde Kwark met 'n Vleugje Vanille Voordeelpak 1 kg",
-      "pack": "",
-      "url": "https://www.jumbo.com/producten/campina-magere-milde-kwark-met-n-vleugje-vanille-voordeelpak-1-kg-567727CUP",
-      "reason": "niet herkende productbeschrijving: n vleugje vanille voordeelpak",
-      "fingerprint": "5305490c66d98d2e5c22750e"
     },
     {
       "profile": "kwark",
@@ -3660,34 +3616,12 @@
       "profile": "dreft",
       "priority": 1,
       "store": "jumbo",
-      "product_id": "dreft-platinum-all-in-one-vaatwastabletten-original-34-capsules-620970ZK",
-      "name": "Dreft Platinum All In One Vaatwastabletten, Original, 34 Capsules",
-      "pack": "",
-      "url": "https://www.jumbo.com/producten/dreft-platinum-all-in-one-vaatwastabletten-original-34-capsules-620970ZK",
-      "reason": "productkenmerken en verpakking passen",
-      "fingerprint": "7ef9aabbb46f9fed2000aede"
-    },
-    {
-      "profile": "dreft",
-      "priority": 1,
-      "store": "jumbo",
       "product_id": "dreft-platinum-all-in-one-vaatwastabletten-original-39-capsules-620977ZK",
       "name": "Dreft Platinum All In One Vaatwastabletten, Original, 39 Capsules",
       "pack": "",
       "url": "https://www.jumbo.com/producten/dreft-platinum-all-in-one-vaatwastabletten-original-39-capsules-620977ZK",
       "reason": "productkenmerken en verpakking passen",
       "fingerprint": "b44c339ce448180afd9b66ea"
-    },
-    {
-      "profile": "dreft",
-      "priority": 1,
-      "store": "jumbo",
-      "product_id": "dreft-platinum-citroen-vaatwascapsules-21-x-738705ZK",
-      "name": "Dreft Platinum Citroen Vaatwascapsules 21 X",
-      "pack": "",
-      "url": "https://www.jumbo.com/producten/dreft-platinum-citroen-vaatwascapsules-21-x-738705ZK",
-      "reason": "productsoort niet voldoende bevestigd",
-      "fingerprint": "ec74b079d6a7231dfd31d799"
     },
     {
       "profile": "dreft",
@@ -3726,17 +3660,6 @@
       "profile": "dreft",
       "priority": 1,
       "store": "jumbo",
-      "product_id": "dreft-platinum-plus-citroen-vaatwascapsules-19-stuks-738188ZK",
-      "name": "Dreft Platinum Plus Citroen Vaatwascapsules 19 Stuks",
-      "pack": "",
-      "url": "https://www.jumbo.com/producten/dreft-platinum-plus-citroen-vaatwascapsules-19-stuks-738188ZK",
-      "reason": "productsoort niet voldoende bevestigd",
-      "fingerprint": "e4f247ffbfaa38ce2df76b5c"
-    },
-    {
-      "profile": "dreft",
-      "priority": 1,
-      "store": "jumbo",
       "product_id": "dreft-platinum-plus-citroen-vaatwascapsules-30-x-738708ZK",
       "name": "Dreft Platinum Plus, Citroen, Vaatwascapsules 30 X",
       "pack": "",
@@ -3754,17 +3677,6 @@
       "url": "https://www.jumbo.com/producten/dreft-platinum-plus-citroen-vaatwascapsules-40-stuks-738233ZK",
       "reason": "productsoort niet voldoende bevestigd",
       "fingerprint": "be32ec0559ec6b9f84c737a7"
-    },
-    {
-      "profile": "dreft",
-      "priority": 1,
-      "store": "jumbo",
-      "product_id": "dreft-platinum-plus-citroen-vaatwascapsules-59-x-739042ZK",
-      "name": "Dreft Platinum Plus, Citroen, Vaatwascapsules 59 X",
-      "pack": "",
-      "url": "https://www.jumbo.com/producten/dreft-platinum-plus-citroen-vaatwascapsules-59-x-739042ZK",
-      "reason": "productsoort niet voldoende bevestigd",
-      "fingerprint": "c607d734e25f7b559ab66cdc"
     },
     {
       "profile": "tofu",
@@ -3787,6 +3699,17 @@
       "url": "https://www.jumbo.com/producten/garden-gourmet-vleesvervanger-crunchy-tofu-160-gram-774148TRA",
       "reason": "niet herkende productbeschrijving: vleesvervanger",
       "fingerprint": "26031c55c388e92bfe76a554"
+    },
+    {
+      "profile": "kwark",
+      "priority": 1,
+      "store": "jumbo",
+      "product_id": "high-protein-crepe-met-vanille-kwark-200-g-754542TRA",
+      "name": "High Protein Crepe met Vanille Kwark 200 g",
+      "pack": "",
+      "url": "https://www.jumbo.com/producten/high-protein-crepe-met-vanille-kwark-200-g-754542TRA",
+      "reason": "niet herkende productbeschrijving: crepe vanille",
+      "fingerprint": "2c1eeeae62f49b80b131fcf7"
     },
     {
       "profile": "pindakaas",
@@ -3847,6 +3770,17 @@
       "profile": "popcorn",
       "priority": 1,
       "store": "jumbo",
+      "product_id": "jimmy-s-popcorn-salted-80-g-486334ZK",
+      "name": "JIMMY's Popcorn Salted 80 g",
+      "pack": "80 g",
+      "url": "https://www.jumbo.com/producten/jimmy-s-popcorn-salted-80-g-486334ZK",
+      "reason": "niet herkende productbeschrijving: salted",
+      "fingerprint": "311829531028f88abe016b71"
+    },
+    {
+      "profile": "popcorn",
+      "priority": 1,
+      "store": "jumbo",
       "product_id": "jimmy-s-popcorn-sweet-100-g-612650ZK",
       "name": "JIMMY's Popcorn Sweet 100 g",
       "pack": "100 g",
@@ -3875,6 +3809,17 @@
       "url": "https://www.jumbo.com/producten/jimmy-s-popcorn-sweet-salt-100g-559730ZK",
       "reason": "niet herkende productbeschrijving: sweet salt",
       "fingerprint": "c430eb67bfe29dbbfd58e8cf"
+    },
+    {
+      "profile": "kwark",
+      "priority": 1,
+      "store": "jumbo",
+      "product_id": "jumbo-biologisch-magere-kwark-500-g-395980BKR",
+      "name": "Jumbo Biologisch Magere Kwark 500 g",
+      "pack": "500 g",
+      "url": "https://www.jumbo.com/producten/jumbo-biologisch-magere-kwark-500-g-395980BKR",
+      "reason": "productkenmerken en verpakking passen",
+      "fingerprint": "fe3c29562172a2d833aba0f7"
     },
     {
       "profile": "volle_melk",
@@ -3913,23 +3858,23 @@
       "profile": "kwark",
       "priority": 1,
       "store": "jumbo",
-      "product_id": "jumbo-franse-kwark-mager-500-g-394225CUP",
-      "name": "Jumbo Franse Kwark Mager 500 g",
-      "pack": "500 g",
-      "url": "https://www.jumbo.com/producten/jumbo-franse-kwark-mager-500-g-394225CUP",
-      "reason": "productkenmerken en verpakking passen",
-      "fingerprint": "127d7eee7346662bdbd98bb2"
-    },
-    {
-      "profile": "kwark",
-      "priority": 1,
-      "store": "jumbo",
       "product_id": "jumbo-high-protein-kwark-framboos-200-g-688481STK",
       "name": "Jumbo High Protein Kwark Framboos 200 g",
       "pack": "200 g",
       "url": "https://www.jumbo.com/producten/jumbo-high-protein-kwark-framboos-200-g-688481STK",
       "reason": "niet herkende productbeschrijving: framboos",
       "fingerprint": "499899fbb3c1c109c27b30b4"
+    },
+    {
+      "profile": "kwark",
+      "priority": 1,
+      "store": "jumbo",
+      "product_id": "jumbo-high-protein-kwark-perzik-passievrucht-200-g-688480STK",
+      "name": "Jumbo High Protein Kwark Perzik Passievrucht 200 g",
+      "pack": "200 g",
+      "url": "https://www.jumbo.com/producten/jumbo-high-protein-kwark-perzik-passievrucht-200-g-688480STK",
+      "reason": "niet herkende productbeschrijving: perzik passievrucht",
+      "fingerprint": "53e787fa311d4d4768e3574c"
     },
     {
       "profile": "volle_melk",
@@ -3941,17 +3886,6 @@
       "url": "https://www.jumbo.com/producten/jumbo-houdbare-volle-melk-1-l-49608STK",
       "reason": "productkenmerken en verpakking passen",
       "fingerprint": "0e9bb384ec17592ae7e6d3b1"
-    },
-    {
-      "profile": "kwark",
-      "priority": 1,
-      "store": "jumbo",
-      "product_id": "jumbo-kwark-bar-high-protein-aardbei-smaak-40-g-784550ZK",
-      "name": "Jumbo Kwark Bar High Protein Aardbei Smaak 40 g",
-      "pack": "40 g",
-      "url": "https://www.jumbo.com/producten/jumbo-kwark-bar-high-protein-aardbei-smaak-40-g-784550ZK",
-      "reason": "niet herkende productbeschrijving: bar aardbei smaak",
-      "fingerprint": "45fa15b2a7c2be6e69826be7"
     },
     {
       "profile": "kwark",
@@ -3974,50 +3908,6 @@
       "url": "https://www.jumbo.com/producten/jumbo-lekker-vrij-van-lactose-magere-kwark-500-g-330936CUP",
       "reason": "niet herkende productbeschrijving: lekker vrij van lactose",
       "fingerprint": "31e19181bac3429ff7f42a18"
-    },
-    {
-      "profile": "kwark",
-      "priority": 1,
-      "store": "jumbo",
-      "product_id": "jumbo-magere-kwark-met-yoghurt-aardbei-framboos-0-vet-500-g-716153POT",
-      "name": "Jumbo Magere Kwark met Yoghurt Aardbei Framboos 0% Vet 500 g",
-      "pack": "500 g",
-      "url": "https://www.jumbo.com/producten/jumbo-magere-kwark-met-yoghurt-aardbei-framboos-0-vet-500-g-716153POT",
-      "reason": "niet herkende productbeschrijving: yoghurt aardbei framboos",
-      "fingerprint": "05b0ebd6b4ebbc309b0bc4c9"
-    },
-    {
-      "profile": "kwark",
-      "priority": 1,
-      "store": "jumbo",
-      "product_id": "jumbo-magere-kwark-met-yoghurt-appel-kaneel-0-vet-500-g-715948POT",
-      "name": "Jumbo Magere Kwark met Yoghurt Appel Kaneel 0% Vet 500 g",
-      "pack": "500 g",
-      "url": "https://www.jumbo.com/producten/jumbo-magere-kwark-met-yoghurt-appel-kaneel-0-vet-500-g-715948POT",
-      "reason": "niet herkende productbeschrijving: yoghurt appel kaneel",
-      "fingerprint": "a91bbd995a13ba26022dc918"
-    },
-    {
-      "profile": "kwark",
-      "priority": 1,
-      "store": "jumbo",
-      "product_id": "jumbo-magere-kwark-met-yoghurt-mango-passievrucht-0-vet-500-g-715945POT",
-      "name": "Jumbo Magere Kwark met Yoghurt Mango Passievrucht 0% Vet 500 g",
-      "pack": "500 g",
-      "url": "https://www.jumbo.com/producten/jumbo-magere-kwark-met-yoghurt-mango-passievrucht-0-vet-500-g-715945POT",
-      "reason": "niet herkende productbeschrijving: yoghurt mango passievrucht",
-      "fingerprint": "41a230f1379ca7ce232110ae"
-    },
-    {
-      "profile": "kwark",
-      "priority": 1,
-      "store": "jumbo",
-      "product_id": "jumbo-magere-kwark-met-yoghurt-vanille-0-vet-500-g-715947POT",
-      "name": "Jumbo Magere Kwark met Yoghurt Vanille 0% Vet 500 g",
-      "pack": "500 g",
-      "url": "https://www.jumbo.com/producten/jumbo-magere-kwark-met-yoghurt-vanille-0-vet-500-g-715947POT",
-      "reason": "niet herkende productbeschrijving: yoghurt vanille",
-      "fingerprint": "173588b20f456f1bdd2802b8"
     },
     {
       "profile": "popcorn",
@@ -4097,6 +3987,28 @@
       "fingerprint": "863f8676fea5d15dc873b257"
     },
     {
+      "profile": "pindakaas",
+      "priority": 1,
+      "store": "jumbo",
+      "product_id": "jumbo-pindakaas-met-stukjes-pinda-600-g-452144POT",
+      "name": "Jumbo Pindakaas met Stukjes Pinda 600 g",
+      "pack": "600 g",
+      "url": "https://www.jumbo.com/producten/jumbo-pindakaas-met-stukjes-pinda-600-g-452144POT",
+      "reason": "productkenmerken en verpakking passen",
+      "fingerprint": "51c408fb7694d67d3475920b"
+    },
+    {
+      "profile": "pindakaas",
+      "priority": 1,
+      "store": "jumbo",
+      "product_id": "jumbo-pindakaas-naturel-600-g-618591POT",
+      "name": "Jumbo Pindakaas Naturel 600 g",
+      "pack": "600 g",
+      "url": "https://www.jumbo.com/producten/jumbo-pindakaas-naturel-600-g-618591POT",
+      "reason": "productkenmerken en verpakking passen",
+      "fingerprint": "ec972191c43f607280ca7751"
+    },
+    {
       "profile": "popcorn",
       "priority": 1,
       "store": "jumbo",
@@ -4117,17 +4029,6 @@
       "url": "https://www.jumbo.com/producten/jumbo-popcorn-confetti-90-g-748224ZK",
       "reason": "niet herkende productbeschrijving: confetti",
       "fingerprint": "5e522a16aa2fe0d17aa657ad"
-    },
-    {
-      "profile": "popcorn",
-      "priority": 1,
-      "store": "jumbo",
-      "product_id": "jumbo-popcorn-karamel-zeezout-150-g-570370ZK",
-      "name": "Jumbo Popcorn Karamel-Zeezout 150 g",
-      "pack": "150 g",
-      "url": "https://www.jumbo.com/producten/jumbo-popcorn-karamel-zeezout-150-g-570370ZK",
-      "reason": "niet herkende productbeschrijving: karamel zeezout",
-      "fingerprint": "c124a29ca7068ccf80cee28f"
     },
     {
       "profile": "popcorn",
@@ -4161,6 +4062,17 @@
       "url": "https://www.jumbo.com/producten/jumbo-popcorn-zout-100-g-570372ZK",
       "reason": "niet herkende productbeschrijving: zout",
       "fingerprint": "59180c6b7183672faa30e523"
+    },
+    {
+      "profile": "pindakaas",
+      "priority": 1,
+      "store": "jumbo",
+      "product_id": "jumbo-s-100-biologische-pindakaas-met-stukjes-pinda-350-g-668876POT",
+      "name": "Jumbo's 100% Biologische Pindakaas met Stukjes Pinda 350 g",
+      "pack": "350 g",
+      "url": "https://www.jumbo.com/producten/jumbo-s-100-biologische-pindakaas-met-stukjes-pinda-350-g-668876POT",
+      "reason": "productkenmerken en verpakking passen",
+      "fingerprint": "dbc081f4705be47f76cd0f9a"
     },
     {
       "profile": "pindakaas",
@@ -4221,6 +4133,17 @@
       "profile": "pindakaas",
       "priority": 1,
       "store": "jumbo",
+      "product_id": "jumbo-s-100-pindakaas-stukjes-pinda-1-kg-668566EM",
+      "name": "Jumbo's 100% Pindakaas Stukjes Pinda 1 kg",
+      "pack": "1 kg",
+      "url": "https://www.jumbo.com/producten/jumbo-s-100-pindakaas-stukjes-pinda-1-kg-668566EM",
+      "reason": "productkenmerken en verpakking passen",
+      "fingerprint": "3c0054543f17bd5491c0139d"
+    },
+    {
+      "profile": "pindakaas",
+      "priority": 1,
+      "store": "jumbo",
       "product_id": "jumbo-s-100-pindakaas-stukjes-pinda-350-g-668553POT",
       "name": "Jumbo's 100% Pindakaas Stukjes Pinda 350 g",
       "pack": "350 g",
@@ -4260,6 +4183,17 @@
       "url": "https://www.jumbo.com/producten/jumbo-s-pindakaas-met-stukjes-600-g-783025POT",
       "reason": "productkenmerken en verpakking passen",
       "fingerprint": "9a735a4ff9a13fe72fbef603"
+    },
+    {
+      "profile": "pindakaas",
+      "priority": 1,
+      "store": "jumbo",
+      "product_id": "jumbo-s-pindakaas-naturel-350-g-783022POT",
+      "name": "Jumbo's Pindakaas Naturel 350 g",
+      "pack": "350 g",
+      "url": "https://www.jumbo.com/producten/jumbo-s-pindakaas-naturel-350-g-783022POT",
+      "reason": "productkenmerken en verpakking passen",
+      "fingerprint": "731f1e69dc67bd0fee9ea556"
     },
     {
       "profile": "pindakaas",
@@ -4309,17 +4243,6 @@
       "profile": "tofu",
       "priority": 1,
       "store": "jumbo",
-      "product_id": "jumbo-tempeh-naturel-395g-680367BAK",
-      "name": "Jumbo Tempeh Naturel 395g",
-      "pack": "",
-      "url": "https://www.jumbo.com/producten/jumbo-tempeh-naturel-395g-680367BAK",
-      "reason": "productkenmerken en verpakking passen",
-      "fingerprint": "d9162f20e6a023e646452e79"
-    },
-    {
-      "profile": "tofu",
-      "priority": 1,
-      "store": "jumbo",
       "product_id": "jumbo-tempeh-reepjes-sweet-chili-180-g-680365BAK",
       "name": "Jumbo Tempeh Reepjes Sweet Chili 180 g",
       "pack": "",
@@ -4337,17 +4260,6 @@
       "url": "https://www.jumbo.com/producten/jumbo-tofu-met-rooksmaak-200g-680369BAK",
       "reason": "niet herkende productbeschrijving: rooksmaak",
       "fingerprint": "0df4700a3afcfcf04be7e350"
-    },
-    {
-      "profile": "tofu",
-      "priority": 1,
-      "store": "jumbo",
-      "product_id": "jumbo-tofu-naturel-375g-680366STK",
-      "name": "Jumbo Tofu Naturel 375g",
-      "pack": "",
-      "url": "https://www.jumbo.com/producten/jumbo-tofu-naturel-375g-680366STK",
-      "reason": "productkenmerken en verpakking passen",
-      "fingerprint": "7f30d0d23667f6a8c215eae2"
     },
     {
       "profile": "tofu",
@@ -4375,6 +4287,17 @@
       "profile": "kwark",
       "priority": 1,
       "store": "jumbo",
+      "product_id": "oing-magere-kwark-500-g-226296CUP",
+      "name": "Öing Magere Kwark 500 g",
+      "pack": "500 g",
+      "url": "https://www.jumbo.com/producten/oing-magere-kwark-500-g-226296CUP",
+      "reason": "productkenmerken en verpakking passen",
+      "fingerprint": "e8637f931f00354c2102d23c"
+    },
+    {
+      "profile": "kwark",
+      "priority": 1,
+      "store": "jumbo",
       "product_id": "optimel-kwark-met-magere-yoghurt-vanille-0-vet-500g-202676STK",
       "name": "Optimel Kwark met Magere Yoghurt Vanille 0% Vet 500g",
       "pack": "",
@@ -4386,45 +4309,12 @@
       "profile": "kwark",
       "priority": 1,
       "store": "jumbo",
-      "product_id": "optimel-magere-kwark-met-magere-yoghurt-aardbei-0-vet-500g-712760PAK",
-      "name": "Optimel Magere Kwark met Magere Yoghurt Aardbei 0% Vet 500g",
-      "pack": "",
-      "url": "https://www.jumbo.com/producten/optimel-magere-kwark-met-magere-yoghurt-aardbei-0-vet-500g-712760PAK",
-      "reason": "niet herkende productbeschrijving: yoghurt aardbei",
-      "fingerprint": "dfd0ec053bb2248228001e75"
-    },
-    {
-      "profile": "kwark",
-      "priority": 1,
-      "store": "jumbo",
-      "product_id": "optimel-magere-kwark-met-magere-yoghurt-sinaasappel-abrikoos-0-vet-500g-498984CUP",
-      "name": "Optimel Magere Kwark met Magere Yoghurt Sinaasappel Abrikoos 0% Vet 500g",
-      "pack": "500 g",
-      "url": "https://www.jumbo.com/producten/optimel-magere-kwark-met-magere-yoghurt-sinaasappel-abrikoos-0-vet-500g-498984CUP",
-      "reason": "niet herkende productbeschrijving: yoghurt sinaasappel abrikoos",
-      "fingerprint": "379f647f4c9a49af0b9f15fb"
-    },
-    {
-      "profile": "kwark",
-      "priority": 1,
-      "store": "jumbo",
       "product_id": "optimel-magere-kwark-met-magere-yoghurt-stracciatella-smaak-0-vet-500g-421722CUP",
       "name": "Optimel Magere Kwark met Magere Yoghurt Stracciatella Smaak 0% Vet 500g",
       "pack": "",
       "url": "https://www.jumbo.com/producten/optimel-magere-kwark-met-magere-yoghurt-stracciatella-smaak-0-vet-500g-421722CUP",
       "reason": "niet herkende productbeschrijving: yoghurt stracciatella smaak",
       "fingerprint": "3c2fbeccf90434f09672e9ef"
-    },
-    {
-      "profile": "kwark",
-      "priority": 1,
-      "store": "jumbo",
-      "product_id": "optimel-magere-kwark-met-yoghurt-bosbes-0-vet-500-g-beker-457844CUP",
-      "name": "Optimel Magere Kwark met yoghurt Bosbes 0% Vet 500 g beker",
-      "pack": "",
-      "url": "https://www.jumbo.com/producten/optimel-magere-kwark-met-yoghurt-bosbes-0-vet-500-g-beker-457844CUP",
-      "reason": "niet herkende productbeschrijving: yoghurt bosbes beker",
-      "fingerprint": "69e6e9d5d5c5f75a6edb8384"
     },
     {
       "profile": "kwark",
@@ -4449,6 +4339,17 @@
       "fingerprint": "b158321fd2e23a7ee801f6ac"
     },
     {
+      "profile": "popcorn",
+      "priority": 1,
+      "store": "jumbo",
+      "product_id": "pathe-popcorn-zout-746280ZK",
+      "name": "Pathé Popcorn Zout",
+      "pack": "90 g",
+      "url": "https://www.jumbo.com/producten/pathe-popcorn-zout-746280ZK",
+      "reason": "niet herkende productbeschrijving: zout",
+      "fingerprint": "7c3960803198e77a3e48a935"
+    },
+    {
       "profile": "pindakaas",
       "priority": 1,
       "store": "jumbo",
@@ -4458,6 +4359,17 @@
       "url": "https://www.jumbo.com/producten/pindakaas-creamy-515345POT",
       "reason": "niet herkende productbeschrijving: creamy",
       "fingerprint": "422ae6be731871bd3d12fc14"
+    },
+    {
+      "profile": "pindakaas",
+      "priority": 1,
+      "store": "jumbo",
+      "product_id": "skippy-super-chunk-pindakaas-met-stukjes-noot-340-g-515346POT",
+      "name": "Skippy Super Chunk Pindakaas met Stukjes Noot 340 g",
+      "pack": "",
+      "url": "https://www.jumbo.com/producten/skippy-super-chunk-pindakaas-met-stukjes-noot-340-g-515346POT",
+      "reason": "niet herkende productbeschrijving: super chunk noot",
+      "fingerprint": "8b8dbe410760fde729cd4c62"
     },
     {
       "profile": "skuumkoppe_00",
@@ -4557,6 +4469,17 @@
       "url": "https://www.jumbo.com/producten/vivera-stevige-tofu-280-g-763544TRA",
       "reason": "productkenmerken en verpakking passen",
       "fingerprint": "e2a184f71f3524713d9e3edd"
+    },
+    {
+      "profile": "tofu",
+      "priority": 1,
+      "store": "jumbo",
+      "product_id": "vivera-zachte-tofu-550-g-763479TRA",
+      "name": "Vivera Zachte Tofu 550 g",
+      "pack": "550 g",
+      "url": "https://www.jumbo.com/producten/vivera-zachte-tofu-550-g-763479TRA",
+      "reason": "productkenmerken en verpakking passen",
+      "fingerprint": "dd13b1377dde2874b96f6908"
     },
     {
       "profile": "pindakaas",
