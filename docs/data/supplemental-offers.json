@@ -1,166 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T04:47:25.082116+01:00",
+  "generated_at": "2026-12-11T23:19:21.006724+01:00",
   "source": "Lidl supplemental third-party product page checks",
   "status": "ok",
   "errors": {},
   "stores": {
     "lidl": {
-      "checked_at": "2026-12-11T04:47:17.392845+01:00",
+      "checked_at": "2026-12-11T23:19:11.685649+01:00",
       "status": "ok",
       "offers": [
-        {
-          "id": "folderz-lidl-72068959",
-          "name": "Floralys Toilet papier XXL",
-          "category": "overig",
-          "price": 5.69,
-          "regular_price": null,
-          "pack_label": "inhoud niet bevestigd",
-          "start_date": "2026-12-07",
-          "end_date": "2026-12-13",
-          "promotion_status": "active",
-          "verified": false,
-          "source_provider": "Folderz",
-          "source": {
-            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/floralys-toilet-papier-xxl-aanbieding-72068959/",
-            "label": "Folderz externe aanbiedingsmelding"
-          },
-          "checked_at": "2026-12-07",
-          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
-        },
-        {
-          "id": "folderz-lidl-72069241",
-          "name": "Floralys Toilet papier XXL",
-          "category": "overig",
-          "price": 5.69,
-          "regular_price": null,
-          "pack_label": "inhoud niet bevestigd",
-          "start_date": "2026-12-07",
-          "end_date": "2026-12-13",
-          "promotion_status": "active",
-          "verified": false,
-          "source_provider": "Folderz",
-          "source": {
-            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/floralys-toilet-papier-xxl-aanbieding-72069241/",
-            "label": "Folderz externe aanbiedingsmelding"
-          },
-          "checked_at": "2026-12-07",
-          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
-        },
-        {
-          "id": "folderz-lidl-72068963",
-          "name": "Deluxe Luxe stol",
-          "category": "overig",
-          "price": 2.99,
-          "regular_price": null,
-          "pack_label": "inhoud niet bevestigd",
-          "start_date": "2026-12-07",
-          "end_date": "2026-12-13",
-          "promotion_status": "active",
-          "verified": false,
-          "source_provider": "Folderz",
-          "source": {
-            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/deluxe-luxe-stol-aanbieding-72068963/",
-            "label": "Folderz externe aanbiedingsmelding"
-          },
-          "checked_at": "2026-12-07",
-          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
-        },
-        {
-          "id": "folderz-lidl-72069242",
-          "name": "Dr. Oetker Big American",
-          "category": "overig",
-          "price": 1.99,
-          "regular_price": null,
-          "pack_label": "inhoud niet bevestigd",
-          "start_date": "2026-12-07",
-          "end_date": "2026-12-13",
-          "promotion_status": "active",
-          "verified": false,
-          "source_provider": "Folderz",
-          "source": {
-            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/dr-oetker-big-american-aanbieding-72069242/",
-            "label": "Folderz externe aanbiedingsmelding"
-          },
-          "checked_at": "2026-12-07",
-          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
-        },
-        {
-          "id": "folderz-lidl-72068961",
-          "name": "Bellarom Koffie-capsules",
-          "category": "dranken",
-          "price": 6.99,
-          "regular_price": null,
-          "pack_label": "inhoud niet bevestigd",
-          "start_date": "2026-12-07",
-          "end_date": "2026-12-13",
-          "promotion_status": "active",
-          "verified": false,
-          "source_provider": "Folderz",
-          "source": {
-            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/bellarom-koffie-capsules-aanbieding-72068961/",
-            "label": "Folderz externe aanbiedingsmelding"
-          },
-          "checked_at": "2026-12-07",
-          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
-        },
-        {
-          "id": "folderz-lidl-72068564",
-          "name": "Silvercrest 3-in-1 stoomreiniger",
-          "category": "overig",
-          "price": 99.99,
-          "regular_price": null,
-          "pack_label": "inhoud niet bevestigd",
-          "start_date": "2026-12-07",
-          "end_date": "2026-12-13",
-          "promotion_status": "active",
-          "verified": false,
-          "source_provider": "Folderz",
-          "source": {
-            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/silvercrest-3-in-1-stoomreiniger-aanbieding-72068564/",
-            "label": "Folderz externe aanbiedingsmelding"
-          },
-          "checked_at": "2026-12-07",
-          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
-        },
-        {
-          "id": "folderz-lidl-72070021",
-          "name": "Dr. Oetker Bakartikelen Kerst",
-          "category": "overig",
-          "price": 1.99,
-          "regular_price": null,
-          "pack_label": "inhoud niet bevestigd",
-          "start_date": "2026-12-07",
-          "end_date": "2026-12-13",
-          "promotion_status": "active",
-          "verified": false,
-          "source_provider": "Folderz",
-          "source": {
-            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/dr-oetker-bakartikelen-kerst-aanbieding-72070021/",
-            "label": "Folderz externe aanbiedingsmelding"
-          },
-          "checked_at": "2026-12-07",
-          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
-        },
-        {
-          "id": "folderz-lidl-72069023",
-          "name": "Maggi Sauzen of ovenschotel",
-          "category": "overig",
-          "price": 0.49,
-          "regular_price": null,
-          "pack_label": "inhoud niet bevestigd",
-          "start_date": "2026-12-07",
-          "end_date": "2026-12-13",
-          "promotion_status": "active",
-          "verified": false,
-          "source_provider": "Folderz",
-          "source": {
-            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/maggi-sauzen-of-ovenschotel-aanbieding-72069023/",
-            "label": "Folderz externe aanbiedingsmelding"
-          },
-          "checked_at": "2026-12-07",
-          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
-        },
         {
           "id": "folderz-lidl-72069021",
           "name": "Chef Select Stamppot-maaltijd",
@@ -198,10 +46,238 @@
           },
           "checked_at": "2026-12-07",
           "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72068959",
+          "name": "Floralys Toilet papier XXL",
+          "category": "overig",
+          "price": 5.69,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-07",
+          "end_date": "2026-12-13",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/floralys-toilet-papier-xxl-aanbieding-72068959/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-11",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72069241",
+          "name": "Floralys Toilet papier XXL",
+          "category": "overig",
+          "price": 5.69,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-07",
+          "end_date": "2026-12-13",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/floralys-toilet-papier-xxl-aanbieding-72069241/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-11",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72068963",
+          "name": "Deluxe Luxe stol",
+          "category": "overig",
+          "price": 2.99,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-07",
+          "end_date": "2026-12-13",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/deluxe-luxe-stol-aanbieding-72068963/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-11",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72068961",
+          "name": "Bellarom Koffie-capsules",
+          "category": "dranken",
+          "price": 6.99,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-07",
+          "end_date": "2026-12-13",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/bellarom-koffie-capsules-aanbieding-72068961/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-11",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72069242",
+          "name": "Dr. Oetker Big American",
+          "category": "overig",
+          "price": 1.99,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-07",
+          "end_date": "2026-12-13",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/dr-oetker-big-american-aanbieding-72069242/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-11",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72070021",
+          "name": "Dr. Oetker Bakartikelen Kerst",
+          "category": "overig",
+          "price": 1.99,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-07",
+          "end_date": "2026-12-13",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/dr-oetker-bakartikelen-kerst-aanbieding-72070021/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-11",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72068564",
+          "name": "Silvercrest 3-in-1 stoomreiniger",
+          "category": "overig",
+          "price": 99.99,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-07",
+          "end_date": "2026-12-13",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/silvercrest-3-in-1-stoomreiniger-aanbieding-72068564/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-11",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72068563",
+          "name": "Tefal pannenkoekenpan",
+          "category": "overig",
+          "price": 9.99,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-07",
+          "end_date": "2026-12-13",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/tefal-pannenkoekenpan-o-25-cm-aanbieding-72068563/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-11",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72069023",
+          "name": "Maggi Sauzen of ovenschotel",
+          "category": "overig",
+          "price": 0.49,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-07",
+          "end_date": "2026-12-13",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/maggi-sauzen-of-ovenschotel-aanbieding-72069023/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-11",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72070016",
+          "name": "Crivit Ski-jas Classic",
+          "category": "overig",
+          "price": 24.99,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-07",
+          "end_date": "2026-12-13",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/crivit-ski-jas-classic-aanbieding-72070016/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-11",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72069244",
+          "name": "Bellarom Koffiecapsules",
+          "category": "overig",
+          "price": 6.99,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-07",
+          "end_date": "2026-12-13",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/bellarom-koffiecapsules-aanbieding-72069244/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-11",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72068993",
+          "name": "Bio gekookte rode bieten",
+          "category": "overig",
+          "price": 0.99,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-07",
+          "end_date": "2026-12-13",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/bio-gekookte-rode-bieten-aanbieding-72068993/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-11",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
         }
       ],
       "official_check": {
-        "checked_at": "2026-12-11T04:47:19.869445+01:00",
+        "checked_at": "2026-12-11T23:19:14.399341+01:00",
         "status": "partial",
         "pages": {},
         "errors": {
@@ -216,14 +292,12 @@
       },
       "official_prices": [],
       "folderz_check": {
-        "checked_at": "2026-12-11T04:47:25.082116+01:00",
-        "status": "partial",
-        "details_checked": 0,
-        "accepted": 0,
-        "retained": 10,
-        "errors": {
-          "https://www.folderz.nl/winkels/lidl/aanbiedingen": "No detail links; returned page: "
-        },
+        "checked_at": "2026-12-11T23:19:21.006724+01:00",
+        "status": "ok",
+        "details_checked": 12,
+        "accepted": 12,
+        "retained": 2,
+        "errors": {},
         "coverage": "bounded_first_listing_page"
       }
     },
