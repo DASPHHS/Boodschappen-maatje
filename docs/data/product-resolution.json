@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T22:26:29.223Z",
-  "checked_date": "2026-12-11",
+  "generated_at": "2026-12-11T23:21:11.897Z",
+  "checked_date": "2026-12-12",
   "summary": {
     "profiles": 20,
     "checked": 60,
@@ -215,20 +215,20 @@
       "pindakaas": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-pindakaas-naturel-600-g-618591POT",
-        "product_name": "Jumbo Pindakaas Naturel 600 g",
-        "price": 1.25,
-        "price_status": "winkelprijswaarneming · 2026-12-10",
-        "checked_date": "2026-12-10"
+        "source": "https://www.jumbo.com/producten/jumbo-s-pindakaas-met-stukjes-350-g-783023POT",
+        "product_name": "Jumbo's Pindakaas met Stukjes 350 g",
+        "price": 1.69,
+        "price_status": "winkelprijswaarneming · 2026-12-11",
+        "checked_date": "2026-12-11"
       },
       "kwark": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/oing-magere-kwark-500-g-226296CUP",
-        "product_name": "Öing Magere Kwark 500 g",
-        "price": 0.99,
-        "price_status": "winkelprijswaarneming · 2026-12-10",
-        "checked_date": "2026-12-10"
+        "source": "https://www.jumbo.com/producten/jumbo-franse-kwark-mager-1000-g-394270CUP",
+        "product_name": "Jumbo Franse Kwark Mager 1000 g",
+        "price": 1.59,
+        "price_status": "winkelprijswaarneming · 2026-12-11",
+        "checked_date": "2026-12-11"
       },
       "dreft": {
         "state": "price_observed",
@@ -242,10 +242,10 @@
       "walnoten": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-ongebrande-walnoten-voordeelverpakking-500-g-561766TAS",
-        "product_name": "Jumbo Ongebrande Walnoten Voordeelverpakking 500 g",
-        "price": 6.19,
-        "price_status": "externe prijswaarneming · 2026-12-11",
+        "source": "https://www.jumbo.com/producten/jumbo-ongebrande-walnoten-140-g-708449CUP",
+        "product_name": "Jumbo Ongebrande Walnoten 140 g",
+        "price": 2.69,
+        "price_status": "winkelprijswaarneming · 2026-12-11",
         "checked_date": "2026-12-11"
       },
       "tofu": {
@@ -254,8 +254,8 @@
         "source": "https://www.jumbo.com/producten/vivera-zachte-tofu-550-g-763479TRA",
         "product_name": "Vivera Zachte Tofu 550 g",
         "price": 1.99,
-        "price_status": "winkelprijswaarneming · 2026-12-10",
-        "checked_date": "2026-12-10"
+        "price_status": "externe prijswaarneming · 2026-12-11",
+        "checked_date": "2026-12-11"
       },
       "gemengdgehakt": {
         "state": "price_observed",
@@ -281,8 +281,8 @@
         "source": "https://www.jumbo.com/producten/queens-alaska-koolvis-filets-375-g-419422ZK",
         "product_name": "Queens Alaska Koolvis Filets 375 g",
         "price": 3.99,
-        "price_status": "winkelprijswaarneming · 2026-12-10",
-        "checked_date": "2026-12-10"
+        "price_status": "winkelprijswaarneming · 2026-12-11",
+        "checked_date": "2026-12-11"
       },
       "pompoen": {
         "state": "price_observed",
@@ -323,11 +323,11 @@
       "volle_melk": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/campina-langlekker-volle-melk-1-l-293405STK",
-        "product_name": "Campina Langlekker Volle Melk 1 L",
-        "price": 1.99,
-        "price_status": "winkelprijswaarneming · 2026-12-10",
-        "checked_date": "2026-12-10"
+        "source": "https://www.jumbo.com/producten/jumbo-houdbare-volle-melk-1-l-49608STK",
+        "product_name": "Jumbo Houdbare Volle Melk 1 L",
+        "price": 0.99,
+        "price_status": "winkelprijswaarneming · 2026-12-11",
+        "checked_date": "2026-12-11"
       },
       "skuumkoppe": {
         "state": "price_observed",
@@ -344,7 +344,7 @@
         "source": "https://www.jumbo.com/producten/texels-skuumkoppe-00-bier-fles-6-x-300ml-603195TRA",
         "product_name": "Texels Skuumkoppe 0.0 Bier Fles 6 x 300ml",
         "price": 9.39,
-        "price_status": "externe prijswaarneming · 2026-12-11",
+        "price_status": "winkelprijswaarneming · 2026-12-11",
         "checked_date": "2026-12-11"
       },
       "soto_boemboe": {
