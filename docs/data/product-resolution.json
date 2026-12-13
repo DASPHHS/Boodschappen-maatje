@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T22:01:36.268Z",
-  "checked_date": "2026-12-12",
+  "generated_at": "2026-12-13T19:54:08.829Z",
+  "checked_date": "2026-12-13",
   "summary": {
     "profiles": 20,
     "checked": 60,
@@ -227,8 +227,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-franse-kwark-mager-1000-g-394270CUP",
         "product_name": "Jumbo Franse Kwark Mager 1000 g",
         "price": 1.59,
-        "price_status": "winkelprijswaarneming · 2026-12-11",
-        "checked_date": "2026-12-11"
+        "price_status": "externe prijswaarneming · 2026-12-12",
+        "checked_date": "2026-12-12"
       },
       "dreft": {
         "state": "price_observed",
@@ -263,8 +263,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-gemengd-gehakt-2-x-500g-649263TRA",
         "product_name": "Jumbo Gemengd Gehakt 2 x 500g",
         "price": 7.99,
-        "price_status": "winkelprijswaarneming · 2026-12-12",
-        "checked_date": "2026-12-12"
+        "price_status": "winkelprijswaarneming · 2026-12-13",
+        "checked_date": "2026-12-13"
       },
       "kipfilet": {
         "state": "price_observed",
@@ -272,8 +272,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-kipfiletblokjes-600-g-515014BAK",
         "product_name": "Jumbo Kipfiletblokjes 600 g",
         "price": 7.91,
-        "price_status": "winkelprijswaarneming · 2026-12-12",
-        "checked_date": "2026-12-12"
+        "price_status": "winkelprijswaarneming · 2026-12-13",
+        "checked_date": "2026-12-13"
       },
       "vis": {
         "state": "price_observed",
@@ -290,8 +290,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-stukjes-pompoen-450-g-457789ZK",
         "product_name": "Jumbo Stukjes Pompoen 450 g",
         "price": 1.99,
-        "price_status": "winkelprijswaarneming · 2026-12-12",
-        "checked_date": "2026-12-12"
+        "price_status": "winkelprijswaarneming · 2026-12-13",
+        "checked_date": "2026-12-13"
       },
       "sperziebonen": {
         "state": "price_observed",
@@ -299,8 +299,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-sperziebonen-gebroken-750-g-785878STK",
         "product_name": "Jumbo Sperziebonen Gebroken 750 g",
         "price": 1.44,
-        "price_status": "winkelprijswaarneming · 2026-12-12",
-        "checked_date": "2026-12-12"
+        "price_status": "winkelprijswaarneming · 2026-12-13",
+        "checked_date": "2026-12-13"
       },
       "bospeen": {
         "state": "needs_source",
@@ -323,11 +323,11 @@
       "volle_melk": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-houdbare-volle-melk-1-l-49608STK",
-        "product_name": "Jumbo Houdbare Volle Melk 1 L",
-        "price": 0.99,
-        "price_status": "winkelprijswaarneming · 2026-12-11",
-        "checked_date": "2026-12-11"
+        "source": "https://www.jumbo.com/producten/campina-langlekker-volle-melk-1-l-293405STK",
+        "product_name": "Campina Langlekker Volle Melk 1 L",
+        "price": 2.11,
+        "price_status": "winkelprijswaarneming · 2026-12-12",
+        "checked_date": "2026-12-12"
       },
       "skuumkoppe": {
         "state": "price_observed",
@@ -344,8 +344,8 @@
         "source": "https://www.jumbo.com/producten/texels-skuumkoppe-00-bier-fles-6-x-300ml-603195TRA",
         "product_name": "Texels Skuumkoppe 0.0 Bier Fles 6 x 300ml",
         "price": 9.39,
-        "price_status": "winkelprijswaarneming · 2026-12-11",
-        "checked_date": "2026-12-11"
+        "price_status": "externe prijswaarneming · 2026-12-12",
+        "checked_date": "2026-12-12"
       },
       "soto_boemboe": {
         "state": "needs_variant_evidence",
@@ -371,8 +371,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-citroengras-100-g-458824STK",
         "product_name": "Jumbo Citroengras 100 g",
         "price": 3.55,
-        "price_status": "winkelprijswaarneming · 2026-12-12",
-        "checked_date": "2026-12-12"
+        "price_status": "winkelprijswaarneming · 2026-12-13",
+        "checked_date": "2026-12-13"
       }
     },
     "ah": {
