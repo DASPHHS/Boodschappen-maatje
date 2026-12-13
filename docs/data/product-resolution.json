@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T20:23:12.373Z",
+  "generated_at": "2026-12-13T21:25:41.624Z",
   "checked_date": "2026-12-13",
   "summary": {
     "profiles": 20,
@@ -215,20 +215,20 @@
       "pindakaas": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-s-100-pindakaas-naturel-1-kg-668565EM",
-        "product_name": "Jumbo's 100% Pindakaas Naturel 1 kg",
-        "price": 4.19,
-        "price_status": "winkelprijswaarneming · 2026-12-12",
-        "checked_date": "2026-12-12"
+        "source": "https://www.jumbo.com/producten/jumbo-pindakaas-naturel-600-g-618591POT",
+        "product_name": "Jumbo Pindakaas Naturel 600 g",
+        "price": 1.25,
+        "price_status": "winkelprijswaarneming · 2026-12-13",
+        "checked_date": "2026-12-13"
       },
       "kwark": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-franse-kwark-mager-1000-g-394270CUP",
-        "product_name": "Jumbo Franse Kwark Mager 1000 g",
-        "price": 1.59,
-        "price_status": "externe prijswaarneming · 2026-12-12",
-        "checked_date": "2026-12-12"
+        "source": "https://www.jumbo.com/producten/oing-magere-kwark-500-g-226296CUP",
+        "product_name": "Öing Magere Kwark 500 g",
+        "price": 0.99,
+        "price_status": "winkelprijswaarneming · 2026-12-13",
+        "checked_date": "2026-12-13"
       },
       "dreft": {
         "state": "price_observed",
@@ -251,11 +251,11 @@
       "tofu": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/vivera-stevige-tofu-280-g-763544TRA",
-        "product_name": "Vivera Stevige Tofu 280 g",
-        "price": 2.19,
-        "price_status": "winkelprijswaarneming · 2026-12-12",
-        "checked_date": "2026-12-12"
+        "source": "https://www.jumbo.com/producten/vivera-zachte-tofu-550-g-763479TRA",
+        "product_name": "Vivera Zachte Tofu 550 g",
+        "price": 1.99,
+        "price_status": "winkelprijswaarneming · 2026-12-13",
+        "checked_date": "2026-12-13"
       },
       "gemengdgehakt": {
         "state": "price_observed",
@@ -281,8 +281,8 @@
         "source": "https://www.jumbo.com/producten/queens-alaska-koolvis-filets-375-g-419422ZK",
         "product_name": "Queens Alaska Koolvis Filets 375 g",
         "price": 3.99,
-        "price_status": "winkelprijswaarneming · 2026-12-12",
-        "checked_date": "2026-12-12"
+        "price_status": "winkelprijswaarneming · 2026-12-13",
+        "checked_date": "2026-12-13"
       },
       "pompoen": {
         "state": "price_observed",
