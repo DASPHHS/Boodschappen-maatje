@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T23:21:59.055Z",
+  "generated_at": "2026-12-15T01:27:34.814Z",
   "checked_date": "2026-12-15",
   "summary": {
     "profiles": 20,
@@ -263,8 +263,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-gemengd-gehakt-2-x-500g-649263TRA",
         "product_name": "Jumbo Gemengd Gehakt 2 x 500g",
         "price": 7.99,
-        "price_status": "winkelprijswaarneming · 2026-12-14",
-        "checked_date": "2026-12-14"
+        "price_status": "winkelprijswaarneming · 2026-12-15",
+        "checked_date": "2026-12-15"
       },
       "kipfilet": {
         "state": "price_observed",
@@ -272,17 +272,17 @@
         "source": "https://www.jumbo.com/producten/jumbo-kipfiletblokjes-600-g-515014BAK",
         "product_name": "Jumbo Kipfiletblokjes 600 g",
         "price": 7.91,
-        "price_status": "winkelprijswaarneming · 2026-12-14",
-        "checked_date": "2026-12-14"
+        "price_status": "winkelprijswaarneming · 2026-12-15",
+        "checked_date": "2026-12-15"
       },
       "vis": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-wilde-zalmfilet-2-x-125-g-76159PAK",
-        "product_name": "Jumbo Wilde Zalmfilet 2 x 125 g",
-        "price": 3.19,
-        "price_status": "winkelprijswaarneming · 2026-12-14",
-        "checked_date": "2026-12-14"
+        "source": "https://www.jumbo.com/producten/queens-alaska-koolvis-filets-375-g-419422ZK",
+        "product_name": "Queens Alaska Koolvis Filets 375 g",
+        "price": 3.99,
+        "price_status": "winkelprijswaarneming · 2026-12-15",
+        "checked_date": "2026-12-15"
       },
       "pompoen": {
         "state": "price_observed",
@@ -371,8 +371,8 @@
         "source": "https://www.jumbo.com/producten/jumbo-citroengras-100-g-458824STK",
         "product_name": "Jumbo Citroengras 100 g",
         "price": 3.55,
-        "price_status": "winkelprijswaarneming · 2026-12-14",
-        "checked_date": "2026-12-14"
+        "price_status": "winkelprijswaarneming · 2026-12-15",
+        "checked_date": "2026-12-15"
       }
     },
     "ah": {
