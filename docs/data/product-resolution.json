@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T02:15:40.986Z",
+  "generated_at": "2026-12-16T15:57:52.777Z",
   "checked_date": "2026-12-16",
   "summary": {
     "profiles": 20,
     "checked": 60,
-    "price_observed": 8,
-    "stale_or_unavailable": 35,
+    "price_observed": 6,
+    "stale_or_unavailable": 37,
     "needs_variant_evidence": 7,
     "needs_source": 10
   },
@@ -213,13 +213,13 @@
         "checked_date": null
       },
       "pindakaas": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/calve-pindakaas-stukjes-pinda-350-g-216636STK",
-        "product_name": "Calvé Pindakaas Stukjes Pinda 350 g",
-        "price": 2.37,
-        "price_status": "winkelactie · t/m 2026-12-20",
-        "checked_date": "2026-12-14"
+        "source": "https://www.jumbo.com/producten/jumbo-s-pindakaas-met-stukjes-600-g-783025POT",
+        "product_name": "Jumbo's Pindakaas met Stukjes 600 g",
+        "price": 2.79,
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
+        "checked_date": "2026-12-16"
       },
       "kwark": {
         "state": "stale_or_unavailable",
@@ -242,20 +242,20 @@
       "walnoten": {
         "state": "stale_or_unavailable",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-ongebrande-walnoten-140-g-708449CUP",
-        "product_name": "Jumbo Ongebrande Walnoten 140 g",
-        "price": 2.69,
+        "source": "https://www.jumbo.com/producten/jumbo-ongebrande-walnoten-voordeelverpakking-500-g-561766TAS",
+        "product_name": "Jumbo Ongebrande Walnoten Voordeelverpakking 500 g",
+        "price": 6.19,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-16"
       },
       "tofu": {
         "state": "stale_or_unavailable",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/vivera-zachte-tofu-550-g-763479TRA",
-        "product_name": "Vivera Zachte Tofu 550 g",
-        "price": 1.99,
+        "source": "https://www.jumbo.com/producten/vivera-stevige-tofu-280-g-763544TRA",
+        "product_name": "Vivera Stevige Tofu 280 g",
+        "price": 2.19,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-12"
+        "checked_date": "2026-12-16"
       },
       "gemengdgehakt": {
         "state": "stale_or_unavailable",
@@ -318,7 +318,7 @@
         "product_name": "Jumbo Popcorn Maïs 500 g",
         "price": 2.29,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-12"
+        "checked_date": "2026-12-16"
       },
       "volle_melk": {
         "state": "stale_or_unavailable",
@@ -330,13 +330,13 @@
         "checked_date": "2026-12-16"
       },
       "skuumkoppe": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.jumbo.com/producten/texels-skuumkoppe-bier-fles-6-x-300-ml-546681DS",
         "product_name": "Texels Skuumkoppe Bier Fles 6 x 300 ml",
         "price": 7.04,
-        "price_status": "externe actiemelding · t/m 2026-12-20",
-        "checked_date": "2026-12-14"
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
+        "checked_date": "2026-12-16"
       },
       "skuumkoppe_00": {
         "state": "stale_or_unavailable",
