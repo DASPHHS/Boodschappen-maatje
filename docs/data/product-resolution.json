@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T01:27:34.814Z",
-  "checked_date": "2026-12-15",
+  "generated_at": "2026-12-16T01:06:35.486Z",
+  "checked_date": "2026-12-16",
   "summary": {
     "profiles": 20,
     "checked": 60,
-    "price_observed": 43,
-    "stale_or_unavailable": 0,
+    "price_observed": 8,
+    "stale_or_unavailable": 35,
     "needs_variant_evidence": 7,
     "needs_source": 10
   },
@@ -33,19 +33,19 @@
       "pindakaas": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://github.com/supermarkt/checkjebon/blob/main/data/supermarkets.json",
-        "product_name": "Pindakaas",
-        "price": 0.39,
-        "price_status": "externe prijswaarneming · 2026-12-12",
-        "checked_date": "2026-12-12"
+        "source": "https://www.lidl.nl/p/calve-pindakaas/p11325126",
+        "product_name": "CALVÉ Pindakaas",
+        "price": 1.99,
+        "price_status": "externe actiemelding · t/m 2026-12-20",
+        "checked_date": "2026-12-14"
       },
       "kwark": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://github.com/supermarkt/checkjebon/blob/main/data/supermarkets.json",
         "product_name": "High protein kwark",
         "price": 0.94,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "dreft": {
@@ -58,57 +58,57 @@
         "checked_date": null
       },
       "walnoten": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://github.com/supermarkt/checkjebon/blob/main/data/supermarkets.json",
         "product_name": "Walnoten ongebrand",
         "price": 1.89,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "tofu": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://github.com/supermarkt/checkjebon/blob/main/data/supermarkets.json",
         "product_name": "Tofu",
         "price": 1.3,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "gemengdgehakt": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://github.com/supermarkt/checkjebon/blob/main/data/supermarkets.json",
         "product_name": "Gemengd gehakt 1kg",
         "price": 5.99,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "kipfilet": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://github.com/supermarkt/checkjebon/blob/main/data/supermarkets.json",
-        "product_name": "Kipfilet",
-        "price": 8.99,
-        "price_status": "externe prijswaarneming · 2026-12-12",
-        "checked_date": "2026-12-12"
+        "source": "https://www.lidl.nl/c/service-contact-folders/s10008124",
+        "product_name": "Kipfiletblokjes",
+        "price": 9.15,
+        "price_status": "externe actiemelding · t/m 2026-12-20",
+        "checked_date": "2026-12-14"
       },
       "vis": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://github.com/supermarkt/checkjebon/blob/main/data/supermarkets.json",
         "product_name": "Alaska koolvis XXL",
         "price": 6.49,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "pompoen": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://github.com/supermarkt/checkjebon/blob/main/data/supermarkets.json",
         "product_name": "Bio flespompoen",
         "price": 1.99,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "sperziebonen": {
@@ -121,39 +121,39 @@
         "checked_date": null
       },
       "bospeen": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://github.com/supermarkt/checkjebon/blob/main/data/supermarkets.json",
         "product_name": "Bospeen",
         "price": 1.39,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "popcorn": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://github.com/supermarkt/checkjebon/blob/main/data/supermarkets.json",
         "product_name": "Popcorn maïs",
         "price": 1.14,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "volle_melk": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://github.com/supermarkt/checkjebon/blob/main/data/supermarkets.json",
         "product_name": "Houdbare volle melk",
         "price": 0.98,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "skuumkoppe": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://github.com/supermarkt/checkjebon/blob/main/data/supermarkets.json",
         "product_name": "Texels Skuumkoppe",
         "price": 1.89,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "skuumkoppe_00": {
@@ -184,12 +184,12 @@
         "checked_date": null
       },
       "sereh": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://github.com/supermarkt/checkjebon/blob/main/data/supermarkets.json",
         "product_name": "Citroengras",
         "price": 0.69,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       }
     },
@@ -215,19 +215,19 @@
       "pindakaas": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-pindakaas-naturel-600-g-618591POT",
-        "product_name": "Jumbo Pindakaas Naturel 600 g",
-        "price": 1.35,
-        "price_status": "externe prijswaarneming · 2026-12-12",
-        "checked_date": "2026-12-12"
+        "source": "https://www.jumbo.com/producten/calve-pindakaas-stukjes-pinda-1000-g-216436STK",
+        "product_name": "Calve Pindakaas Stukjes Pinda 1000 g",
+        "price": 4.86,
+        "price_status": "winkelactie · t/m 2026-12-20",
+        "checked_date": "2026-12-14"
       },
       "kwark": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.jumbo.com/producten/jumbo-franse-kwark-mager-1000-g-394270CUP",
         "product_name": "Jumbo Franse Kwark Mager 1000 g",
         "price": 1.59,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "dreft": {
@@ -240,67 +240,67 @@
         "checked_date": "2026-12-14"
       },
       "walnoten": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.jumbo.com/producten/jumbo-ongebrande-walnoten-voordeelverpakking-500-g-561766TAS",
         "product_name": "Jumbo Ongebrande Walnoten Voordeelverpakking 500 g",
         "price": 6.19,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "tofu": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.jumbo.com/producten/vivera-zachte-tofu-550-g-763479TRA",
         "product_name": "Vivera Zachte Tofu 550 g",
         "price": 1.99,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "gemengdgehakt": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.jumbo.com/producten/jumbo-gemengd-gehakt-2-x-500g-649263TRA",
         "product_name": "Jumbo Gemengd Gehakt 2 x 500g",
         "price": 7.99,
-        "price_status": "winkelprijswaarneming · 2026-12-15",
-        "checked_date": "2026-12-15"
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
+        "checked_date": "2026-12-16"
       },
       "kipfilet": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.jumbo.com/producten/jumbo-kipfiletblokjes-600-g-515014BAK",
         "product_name": "Jumbo Kipfiletblokjes 600 g",
         "price": 7.91,
-        "price_status": "winkelprijswaarneming · 2026-12-15",
-        "checked_date": "2026-12-15"
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
+        "checked_date": "2026-12-16"
       },
       "vis": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.jumbo.com/producten/queens-alaska-koolvis-filets-375-g-419422ZK",
         "product_name": "Queens Alaska Koolvis Filets 375 g",
         "price": 3.99,
-        "price_status": "winkelprijswaarneming · 2026-12-15",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-15"
       },
       "pompoen": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.jumbo.com/producten/jumbo-stukjes-pompoen-450-g-457789ZK",
         "product_name": "Jumbo Stukjes Pompoen 450 g",
         "price": 1.99,
-        "price_status": "winkelprijswaarneming · 2026-12-14",
-        "checked_date": "2026-12-14"
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
+        "checked_date": "2026-12-16"
       },
       "sperziebonen": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.jumbo.com/producten/jumbo-sperziebonen-gebroken-750-g-785878STK",
         "product_name": "Jumbo Sperziebonen Gebroken 750 g",
         "price": 1.44,
-        "price_status": "winkelprijswaarneming · 2026-12-14",
-        "checked_date": "2026-12-14"
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
+        "checked_date": "2026-12-16"
       },
       "bospeen": {
         "state": "needs_variant_evidence",
@@ -312,21 +312,21 @@
         "checked_date": null
       },
       "popcorn": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.jumbo.com/producten/jumbo-popcorn-mais-500-g-711085ZK",
         "product_name": "Jumbo Popcorn Maïs 500 g",
         "price": 2.29,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "volle_melk": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.jumbo.com/producten/jumbo-houdbare-volle-melk-1-l-49608STK",
         "product_name": "Jumbo Houdbare Volle Melk 1 L",
         "price": 0.99,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "skuumkoppe": {
@@ -339,12 +339,12 @@
         "checked_date": "2026-12-14"
       },
       "skuumkoppe_00": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.jumbo.com/producten/texels-skuumkoppe-00-bier-fles-6-x-300ml-603195TRA",
         "product_name": "Texels Skuumkoppe 0.0 Bier Fles 6 x 300ml",
         "price": 9.39,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "soto_boemboe": {
@@ -357,22 +357,22 @@
         "checked_date": null
       },
       "kippenpoten": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.jumbo.com/producten/jumbo-kippenbouten-4-stuks-581968KGR",
         "product_name": "Jumbo Kippenbouten 4 Stuks",
         "price": 7.66,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "sereh": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.jumbo.com/producten/jumbo-citroengras-100-g-458824STK",
         "product_name": "Jumbo Citroengras 100 g",
         "price": 3.55,
-        "price_status": "winkelprijswaarneming · 2026-12-15",
-        "checked_date": "2026-12-15"
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
+        "checked_date": "2026-12-16"
       }
     },
     "ah": {
@@ -395,85 +395,85 @@
         "checked_date": null
       },
       "pindakaas": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.ah.nl/producten/product/wi379003/calve-pindakaas-met-stukjes-pinda",
         "product_name": "Calvé Pindakaas met stukjes pinda",
         "price": 7.29,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "kwark": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.ah.nl/producten/product/wi458995/de-zaanse-hoeve-magere-kwark",
         "product_name": "De Zaanse Hoeve Magere kwark",
         "price": 1.99,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "dreft": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.ah.nl/producten/product/wi587689/dreft-platinum-original-vaatwastabletten",
-        "product_name": "Dreft Platinum original vaatwastabletten",
-        "price": 29.99,
-        "price_status": "externe prijswaarneming · 2026-12-12",
-        "checked_date": "2026-12-12"
+        "source": "https://www.ah.nl/producten/product/wi608067/dreft-platinum-vaatwastabletten-original",
+        "product_name": "Dreft Platinum vaatwastabletten original",
+        "price": 12.99,
+        "price_status": "externe actiemelding · t/m 2026-12-20",
+        "checked_date": "2026-12-14"
       },
       "walnoten": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.ah.nl/producten/product/wi460465/ah-terra-walnoten-ongebrand",
         "product_name": "AH Terra Walnoten ongebrand",
         "price": 7.15,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "tofu": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.ah.nl/producten/product/wi598995/ah-terra-biologische-tofu-grootverpakking",
         "product_name": "AH Terra Biologische tofu grootverpakking",
         "price": 1.99,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "gemengdgehakt": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.ah.nl/producten/product/wi556663/ah-gemengd-gehakt",
         "product_name": "AH Gemengd gehakt",
         "price": 6.49,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "kipfilet": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.ah.nl/producten/product/wi531825/ah-scharrel-kipfilet",
         "product_name": "AH Scharrel kipfilet",
         "price": 9.99,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "vis": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.ah.nl/producten/product/wi178129/ah-wilde-zalmfilet",
         "product_name": "AH Wilde zalmfilet",
         "price": 2.99,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "pompoen": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.ah.nl/producten/product/wi118083/ah-biologisch-pompoen",
-        "product_name": "AH Biologisch Pompoen",
-        "price": 2.78,
-        "price_status": "externe prijswaarneming · 2026-12-12",
-        "checked_date": "2026-12-12"
+        "source": "https://www.ah.nl/producten/product/wi426004/ah-biologisch-flespompoen",
+        "product_name": "AH Biologisch Flespompoen",
+        "price": 2.09,
+        "price_status": "externe actiemelding · t/m 2026-12-20",
+        "checked_date": "2026-12-14"
       },
       "sperziebonen": {
         "state": "needs_source",
@@ -485,30 +485,30 @@
         "checked_date": null
       },
       "bospeen": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.ah.nl/producten/product/wi127590/ah-bospeen",
         "product_name": "AH Bospeen",
         "price": 1.55,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "popcorn": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.ah.nl/producten/product/wi469877/ah-biologisch-popcorn-mais",
         "product_name": "AH Biologisch Popcorn mais",
         "price": 2.29,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "volle_melk": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.ah.nl/producten/product/wi450535/ah-houdbare-volle-melk",
         "product_name": "AH Houdbare volle melk",
         "price": 1.29,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       },
       "skuumkoppe": {
@@ -548,12 +548,12 @@
         "checked_date": "2026-12-14"
       },
       "sereh": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.ah.nl/producten/product/wi410261/ah-citroengras",
         "product_name": "AH Citroengras",
         "price": 1.65,
-        "price_status": "externe prijswaarneming · 2026-12-12",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-12"
       }
     }
