@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T16:23:33.981Z",
+  "generated_at": "2026-12-16T17:06:52.387Z",
   "checked_date": "2026-12-16",
   "summary": {
     "profiles": 20,
@@ -215,9 +215,9 @@
       "pindakaas": {
         "state": "stale_or_unavailable",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-s-pindakaas-met-stukjes-600-g-783025POT",
-        "product_name": "Jumbo's Pindakaas met Stukjes 600 g",
-        "price": 2.79,
+        "source": "https://www.jumbo.com/producten/jumbo-pindakaas-naturel-600-g-618591POT",
+        "product_name": "Jumbo Pindakaas Naturel 600 g",
+        "price": 1.25,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-16"
       },
@@ -251,9 +251,9 @@
       "tofu": {
         "state": "stale_or_unavailable",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/vivera-stevige-tofu-280-g-763544TRA",
-        "product_name": "Vivera Stevige Tofu 280 g",
-        "price": 2.19,
+        "source": "https://www.jumbo.com/producten/vivera-zachte-tofu-550-g-763479TRA",
+        "product_name": "Vivera Zachte Tofu 550 g",
+        "price": 1.99,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-16"
       },
