@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T12:00:16.529Z",
+  "generated_at": "2026-12-17T12:55:36.387Z",
   "checked_date": "2026-12-17",
   "summary": {
     "profiles": 20,
@@ -215,9 +215,9 @@
       "pindakaas": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/calve-pindakaas-stukjes-pinda-1000-g-216436STK",
-        "product_name": "Calve Pindakaas Stukjes Pinda 1000 g",
-        "price": 4.86,
+        "source": "https://www.jumbo.com/producten/calve-pindakaas-stukjes-pinda-350-g-216636STK",
+        "product_name": "Calvé Pindakaas Stukjes Pinda 350 g",
+        "price": 2.37,
         "price_status": "winkelactie · t/m 2026-12-20",
         "checked_date": "2026-12-17"
       },
@@ -228,7 +228,7 @@
         "product_name": "Jumbo Franse Kwark Mager 1000 g",
         "price": 1.59,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-16"
+        "checked_date": "2026-12-17"
       },
       "dreft": {
         "state": "price_observed",
@@ -242,10 +242,10 @@
       "walnoten": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-ongebrande-walnoten-140-g-708449CUP",
-        "product_name": "Jumbo Ongebrande Walnoten 140 g",
+        "source": "https://www.jumbo.com/producten/jumbo-walnoten-ongebrand-140-g-801085CUP",
+        "product_name": "Jumbo Walnoten Ongebrand 140 g",
         "price": 2.5,
-        "price_status": "externe actiemelding · t/m 2027-01-05",
+        "price_status": "winkelactie · t/m 2027-01-05",
         "checked_date": "2026-12-17"
       },
       "tofu": {
@@ -282,7 +282,7 @@
         "product_name": "Queens Alaska Koolvis Filets 375 g",
         "price": 3.99,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-16"
+        "checked_date": "2026-12-17"
       },
       "pompoen": {
         "state": "stale_or_unavailable",
@@ -327,7 +327,7 @@
         "product_name": "Jumbo Houdbare Volle Melk 1 L",
         "price": 0.99,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-16"
+        "checked_date": "2026-12-17"
       },
       "skuumkoppe": {
         "state": "price_observed",
@@ -345,7 +345,7 @@
         "product_name": "Texels Skuumkoppe 0.0 Bier Fles 6 x 300ml",
         "price": 9.39,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-16"
+        "checked_date": "2026-12-17"
       },
       "soto_boemboe": {
         "state": "needs_variant_evidence",
