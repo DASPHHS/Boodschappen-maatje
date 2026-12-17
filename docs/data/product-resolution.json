@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T01:06:41.158Z",
+  "generated_at": "2026-12-17T11:39:22.165Z",
   "checked_date": "2026-12-17",
   "summary": {
     "profiles": 20,
@@ -264,7 +264,7 @@
         "product_name": "Jumbo Gemengd Gehakt 2 x 500g",
         "price": 7.99,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-16"
+        "checked_date": "2026-12-17"
       },
       "kipfilet": {
         "state": "stale_or_unavailable",
@@ -273,7 +273,7 @@
         "product_name": "Jumbo Kipfiletblokjes 600 g",
         "price": 7.91,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-16"
+        "checked_date": "2026-12-17"
       },
       "vis": {
         "state": "stale_or_unavailable",
@@ -291,7 +291,7 @@
         "product_name": "Jumbo Stukjes Pompoen 450 g",
         "price": 1.99,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-16"
+        "checked_date": "2026-12-17"
       },
       "sperziebonen": {
         "state": "stale_or_unavailable",
@@ -300,7 +300,7 @@
         "product_name": "Jumbo Sperziebonen Gebroken 750 g",
         "price": 1.44,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-16"
+        "checked_date": "2026-12-17"
       },
       "bospeen": {
         "state": "needs_variant_evidence",
@@ -372,7 +372,7 @@
         "product_name": "Jumbo Citroengras 100 g",
         "price": 3.55,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-16"
+        "checked_date": "2026-12-17"
       }
     },
     "ah": {
