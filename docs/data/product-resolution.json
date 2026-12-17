@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T12:55:36.387Z",
+  "generated_at": "2026-12-17T17:55:01.618Z",
   "checked_date": "2026-12-17",
   "summary": {
     "profiles": 20,
     "checked": 60,
-    "price_observed": 10,
-    "stale_or_unavailable": 33,
+    "price_observed": 8,
+    "stale_or_unavailable": 35,
     "needs_variant_evidence": 7,
     "needs_source": 10
   },
@@ -213,13 +213,13 @@
         "checked_date": null
       },
       "pindakaas": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/calve-pindakaas-stukjes-pinda-350-g-216636STK",
-        "product_name": "Calvé Pindakaas Stukjes Pinda 350 g",
-        "price": 2.37,
-        "price_status": "winkelactie · t/m 2026-12-20",
-        "checked_date": "2026-12-17"
+        "source": "https://www.jumbo.com/producten/jumbo-pindakaas-naturel-600-g-618591POT",
+        "product_name": "Jumbo Pindakaas Naturel 600 g",
+        "price": 1.25,
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
+        "checked_date": "2026-12-16"
       },
       "kwark": {
         "state": "stale_or_unavailable",
@@ -318,7 +318,7 @@
         "product_name": "Jumbo Popcorn Maïs 500 g",
         "price": 2.29,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-16"
+        "checked_date": "2026-12-17"
       },
       "volle_melk": {
         "state": "stale_or_unavailable",
@@ -330,12 +330,12 @@
         "checked_date": "2026-12-17"
       },
       "skuumkoppe": {
-        "state": "price_observed",
+        "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.jumbo.com/producten/texels-skuumkoppe-bier-fles-6-x-300-ml-546681DS",
         "product_name": "Texels Skuumkoppe Bier Fles 6 x 300 ml",
         "price": 7.04,
-        "price_status": "winkelactie · t/m 2026-12-20",
+        "price_status": "Oude cataloguswaarneming 2026-12-12",
         "checked_date": "2026-12-17"
       },
       "skuumkoppe_00": {
