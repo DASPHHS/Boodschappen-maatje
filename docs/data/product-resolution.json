@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T11:39:22.165Z",
+  "generated_at": "2026-12-17T12:00:16.529Z",
   "checked_date": "2026-12-17",
   "summary": {
     "profiles": 20,
     "checked": 60,
-    "price_observed": 7,
-    "stale_or_unavailable": 36,
+    "price_observed": 10,
+    "stale_or_unavailable": 33,
     "needs_variant_evidence": 7,
     "needs_source": 10
   },
@@ -37,7 +37,7 @@
         "product_name": "CALVÉ Pindakaas",
         "price": 1.99,
         "price_status": "externe actiemelding · t/m 2026-12-20",
-        "checked_date": "2026-12-14"
+        "checked_date": "2026-12-17"
       },
       "kwark": {
         "state": "stale_or_unavailable",
@@ -91,16 +91,16 @@
         "product_name": "Kipfiletblokjes",
         "price": 9.15,
         "price_status": "externe actiemelding · t/m 2026-12-20",
-        "checked_date": "2026-12-14"
+        "checked_date": "2026-12-17"
       },
       "vis": {
-        "state": "stale_or_unavailable",
+        "state": "price_observed",
         "reason": null,
-        "source": "https://github.com/supermarkt/checkjebon/blob/main/data/supermarkets.json",
-        "product_name": "Alaska koolvis XXL",
-        "price": 6.49,
-        "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-12"
+        "source": "https://www.lidl.nl/c/service-contact-folders/s10008124",
+        "product_name": "Noorse zalmfilet",
+        "price": 13.99,
+        "price_status": "externe actiemelding · t/m 2026-12-20",
+        "checked_date": "2026-12-17"
       },
       "pompoen": {
         "state": "stale_or_unavailable",
@@ -213,13 +213,13 @@
         "checked_date": null
       },
       "pindakaas": {
-        "state": "stale_or_unavailable",
+        "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-pindakaas-naturel-600-g-618591POT",
-        "product_name": "Jumbo Pindakaas Naturel 600 g",
-        "price": 1.25,
-        "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-16"
+        "source": "https://www.jumbo.com/producten/calve-pindakaas-stukjes-pinda-1000-g-216436STK",
+        "product_name": "Calve Pindakaas Stukjes Pinda 1000 g",
+        "price": 4.86,
+        "price_status": "winkelactie · t/m 2026-12-20",
+        "checked_date": "2026-12-17"
       },
       "kwark": {
         "state": "stale_or_unavailable",
@@ -237,15 +237,15 @@
         "product_name": "Dreft Platinum All In One Vaatwastabletten, Original, 39 Capsules",
         "price": 8.12,
         "price_status": "externe actiemelding · t/m 2026-12-20",
-        "checked_date": "2026-12-14"
+        "checked_date": "2026-12-17"
       },
       "walnoten": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-walnoten-ongebrand-140-g-801085CUP",
-        "product_name": "Jumbo Walnoten Ongebrand 140 g",
+        "source": "https://www.jumbo.com/producten/jumbo-ongebrande-walnoten-140-g-708449CUP",
+        "product_name": "Jumbo Ongebrande Walnoten 140 g",
         "price": 2.5,
-        "price_status": "winkelactie · t/m 2027-01-05",
+        "price_status": "externe actiemelding · t/m 2027-01-05",
         "checked_date": "2026-12-17"
       },
       "tofu": {
@@ -330,13 +330,13 @@
         "checked_date": "2026-12-16"
       },
       "skuumkoppe": {
-        "state": "stale_or_unavailable",
+        "state": "price_observed",
         "reason": null,
         "source": "https://www.jumbo.com/producten/texels-skuumkoppe-bier-fles-6-x-300-ml-546681DS",
         "product_name": "Texels Skuumkoppe Bier Fles 6 x 300 ml",
         "price": 7.04,
-        "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-16"
+        "price_status": "winkelactie · t/m 2026-12-20",
+        "checked_date": "2026-12-17"
       },
       "skuumkoppe_00": {
         "state": "stale_or_unavailable",
@@ -419,7 +419,7 @@
         "product_name": "Dreft Platinum vaatwastabletten original",
         "price": 12.99,
         "price_status": "externe actiemelding · t/m 2026-12-20",
-        "checked_date": "2026-12-14"
+        "checked_date": "2026-12-17"
       },
       "walnoten": {
         "state": "stale_or_unavailable",
@@ -473,7 +473,7 @@
         "product_name": "AH Biologisch Flespompoen",
         "price": 2.09,
         "price_status": "externe actiemelding · t/m 2026-12-20",
-        "checked_date": "2026-12-14"
+        "checked_date": "2026-12-17"
       },
       "sperziebonen": {
         "state": "needs_source",
@@ -545,7 +545,7 @@
         "product_name": "AH Scharrel kippenpoten 2 stuks",
         "price": 4.22,
         "price_status": "externe actiemelding · t/m 2026-12-20",
-        "checked_date": "2026-12-14"
+        "checked_date": "2026-12-17"
       },
       "sereh": {
         "state": "stale_or_unavailable",
