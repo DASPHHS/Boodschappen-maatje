@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T23:59:13.242Z",
+  "generated_at": "2026-12-17T01:06:41.158Z",
   "checked_date": "2026-12-17",
   "summary": {
     "profiles": 20,
     "checked": 60,
-    "price_observed": 6,
-    "stale_or_unavailable": 37,
+    "price_observed": 7,
+    "stale_or_unavailable": 36,
     "needs_variant_evidence": 7,
     "needs_source": 10
   },
@@ -240,13 +240,13 @@
         "checked_date": "2026-12-14"
       },
       "walnoten": {
-        "state": "stale_or_unavailable",
+        "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-ongebrande-walnoten-voordeelverpakking-500-g-561766TAS",
-        "product_name": "Jumbo Ongebrande Walnoten Voordeelverpakking 500 g",
-        "price": 6.19,
-        "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-16"
+        "source": "https://www.jumbo.com/producten/jumbo-walnoten-ongebrand-140-g-801085CUP",
+        "product_name": "Jumbo Walnoten Ongebrand 140 g",
+        "price": 2.5,
+        "price_status": "winkelactie · t/m 2027-01-05",
+        "checked_date": "2026-12-17"
       },
       "tofu": {
         "state": "stale_or_unavailable",
