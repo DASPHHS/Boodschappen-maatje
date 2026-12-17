@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T17:55:01.618Z",
+  "generated_at": "2026-12-17T19:43:26.479Z",
   "checked_date": "2026-12-17",
   "summary": {
     "profiles": 20,
@@ -219,7 +219,7 @@
         "product_name": "Jumbo Pindakaas Naturel 600 g",
         "price": 1.25,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-16"
+        "checked_date": "2026-12-17"
       },
       "kwark": {
         "state": "stale_or_unavailable",
@@ -255,7 +255,7 @@
         "product_name": "Vivera Zachte Tofu 550 g",
         "price": 1.99,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-16"
+        "checked_date": "2026-12-17"
       },
       "gemengdgehakt": {
         "state": "stale_or_unavailable",
