@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T12:35:43.283Z",
+  "generated_at": "2026-12-18T17:42:27.202Z",
   "checked_date": "2026-12-18",
   "summary": {
     "profiles": 20,
@@ -318,7 +318,7 @@
         "product_name": "Jumbo Popcorn Maïs 500 g",
         "price": 2.29,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-17"
+        "checked_date": "2026-12-18"
       },
       "volle_melk": {
         "state": "stale_or_unavailable",
@@ -336,7 +336,7 @@
         "product_name": "Texels Skuumkoppe Bier Fles 6 x 300 ml",
         "price": 7.04,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-17"
+        "checked_date": "2026-12-18"
       },
       "skuumkoppe_00": {
         "state": "stale_or_unavailable",
