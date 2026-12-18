@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T11:15:21.639Z",
+  "generated_at": "2026-12-18T11:40:21.012Z",
   "checked_date": "2026-12-18",
   "summary": {
     "profiles": 20,
@@ -91,7 +91,7 @@
         "product_name": "Kipfiletblokjes",
         "price": 9.15,
         "price_status": "externe actiemelding · t/m 2026-12-20",
-        "checked_date": "2026-12-17"
+        "checked_date": "2026-12-18"
       },
       "vis": {
         "state": "price_observed",
@@ -100,7 +100,7 @@
         "product_name": "Noorse zalmfilet",
         "price": 13.99,
         "price_status": "externe actiemelding · t/m 2026-12-20",
-        "checked_date": "2026-12-17"
+        "checked_date": "2026-12-18"
       },
       "pompoen": {
         "state": "stale_or_unavailable",
@@ -246,7 +246,7 @@
         "product_name": "Jumbo Walnoten Ongebrand 140 g",
         "price": 2.5,
         "price_status": "winkelactie · t/m 2027-01-05",
-        "checked_date": "2026-12-17"
+        "checked_date": "2026-12-18"
       },
       "tofu": {
         "state": "stale_or_unavailable",

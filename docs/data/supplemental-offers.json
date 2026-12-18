@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T20:55:09.381308+01:00",
+  "generated_at": "2026-12-18T12:34:19.231738+01:00",
   "source": "Lidl supplemental third-party product page checks",
   "status": "ok",
   "errors": {},
   "stores": {
     "lidl": {
-      "checked_at": "2026-12-17T20:55:02.842016+01:00",
+      "checked_at": "2026-12-18T12:34:12.295322+01:00",
       "status": "ok",
       "offers": [
         {
@@ -239,7 +239,7 @@
         }
       ],
       "official_check": {
-        "checked_at": "2026-12-17T20:55:04.571542+01:00",
+        "checked_at": "2026-12-18T12:34:14.413857+01:00",
         "status": "partial",
         "pages": {},
         "errors": {
@@ -254,7 +254,7 @@
       },
       "official_prices": [],
       "folderz_check": {
-        "checked_at": "2026-12-17T20:55:09.381308+01:00",
+        "checked_at": "2026-12-18T12:34:19.231738+01:00",
         "status": "partial",
         "details_checked": 0,
         "accepted": 0,
