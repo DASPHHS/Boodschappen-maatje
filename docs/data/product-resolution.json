@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T19:21:27.763Z",
+  "generated_at": "2026-12-19T21:12:53.610Z",
   "checked_date": "2026-12-19",
   "summary": {
     "profiles": 20,
@@ -336,7 +336,7 @@
         "product_name": "Texels Skuumkoppe Bier Fles 6 x 300 ml",
         "price": 7.04,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-18"
+        "checked_date": "2026-12-19"
       },
       "skuumkoppe_00": {
         "state": "stale_or_unavailable",
