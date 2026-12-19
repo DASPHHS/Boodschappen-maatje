@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T20:05:40.561Z",
-  "checked_date": "2026-12-18",
+  "generated_at": "2026-12-19T10:44:01.994Z",
+  "checked_date": "2026-12-19",
   "summary": {
     "profiles": 20,
     "checked": 60,
@@ -215,11 +215,11 @@
       "pindakaas": {
         "state": "stale_or_unavailable",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-pindakaas-naturel-600-g-618591POT",
-        "product_name": "Jumbo Pindakaas Naturel 600 g",
-        "price": 1.25,
+        "source": "https://www.jumbo.com/producten/jumbo-s-pindakaas-met-stukjes-600-g-783025POT",
+        "product_name": "Jumbo's Pindakaas met Stukjes 600 g",
+        "price": 2.79,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-17"
+        "checked_date": "2026-12-18"
       },
       "kwark": {
         "state": "stale_or_unavailable",
@@ -251,11 +251,11 @@
       "tofu": {
         "state": "stale_or_unavailable",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/vivera-zachte-tofu-550-g-763479TRA",
-        "product_name": "Vivera Zachte Tofu 550 g",
-        "price": 1.99,
+        "source": "https://www.jumbo.com/producten/vivera-stevige-tofu-280-g-763544TRA",
+        "product_name": "Vivera Stevige Tofu 280 g",
+        "price": 2.19,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-17"
+        "checked_date": "2026-12-18"
       },
       "gemengdgehakt": {
         "state": "stale_or_unavailable",
@@ -264,16 +264,16 @@
         "product_name": "Jumbo Gemengd Gehakt 2 x 500g",
         "price": 7.99,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-18"
+        "checked_date": "2026-12-19"
       },
       "kipfilet": {
         "state": "stale_or_unavailable",
         "reason": null,
         "source": "https://www.jumbo.com/producten/jumbo-kipfiletblokjes-600-g-515014BAK",
         "product_name": "Jumbo Kipfiletblokjes 600 g",
-        "price": 7.91,
+        "price": 7.85,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-18"
+        "checked_date": "2026-12-19"
       },
       "vis": {
         "state": "stale_or_unavailable",
@@ -291,7 +291,7 @@
         "product_name": "Jumbo Stukjes Pompoen 450 g",
         "price": 1.99,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-18"
+        "checked_date": "2026-12-19"
       },
       "sperziebonen": {
         "state": "stale_or_unavailable",
@@ -300,7 +300,7 @@
         "product_name": "Jumbo Sperziebonen Gebroken 750 g",
         "price": 1.44,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-18"
+        "checked_date": "2026-12-19"
       },
       "bospeen": {
         "state": "needs_variant_evidence",
@@ -372,7 +372,7 @@
         "product_name": "Jumbo Citroengras 100 g",
         "price": 3.55,
         "price_status": "Oude cataloguswaarneming 2026-12-12",
-        "checked_date": "2026-12-18"
+        "checked_date": "2026-12-19"
       }
     },
     "ah": {
