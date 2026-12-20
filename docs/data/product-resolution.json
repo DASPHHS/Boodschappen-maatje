@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T10:47:12.802Z",
+  "generated_at": "2026-12-20T11:10:37.005Z",
   "checked_date": "2026-12-20",
   "summary": {
     "profiles": 20,
     "checked": 60,
-    "price_observed": 9,
+    "price_observed": 10,
     "stale_or_unavailable": 3,
     "needs_variant_evidence": 16,
-    "needs_source": 32
+    "needs_source": 31
   },
   "stores": {
     "lidl": {
@@ -242,11 +242,11 @@
       "walnoten": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-ongebrande-walnoten-140-g-708449CUP",
-        "product_name": "Jumbo Ongebrande Walnoten 140 g",
+        "source": "https://www.jumbo.com/producten/jumbo-walnoten-ongebrand-140-g-801085CUP",
+        "product_name": "Jumbo Walnoten Ongebrand 140 g",
         "price": 2.5,
         "price_status": "winkelactie · t/m 2027-01-05",
-        "checked_date": "2026-12-17"
+        "checked_date": "2026-12-18"
       },
       "tofu": {
         "state": "needs_variant_evidence",
@@ -330,13 +330,13 @@
         "checked_date": "2026-10-29"
       },
       "skuumkoppe": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
-        "source": null,
-        "product_name": null,
-        "price": null,
-        "price_status": null,
-        "checked_date": null
+        "state": "price_observed",
+        "reason": null,
+        "source": "https://www.jumbo.com/producten/texels-skuumkoppe-bier-fles-6-x-300-ml-546681DS",
+        "product_name": "Texels Skuumkoppe Bier Fles 6 x 300 ml",
+        "price": 7.04,
+        "price_status": "winkelactie · t/m 2026-12-20",
+        "checked_date": "2026-12-17"
       },
       "skuumkoppe_00": {
         "state": "needs_source",

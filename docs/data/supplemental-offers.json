@@ -1,166 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T23:29:13.846512+01:00",
+  "generated_at": "2026-12-20T12:04:47.902177+01:00",
   "source": "Lidl supplemental third-party product page checks",
   "status": "ok",
   "errors": {},
   "stores": {
     "lidl": {
-      "checked_at": "2026-12-19T23:29:07.356626+01:00",
+      "checked_at": "2026-12-20T12:04:41.844440+01:00",
       "status": "ok",
       "offers": [
-        {
-          "id": "folderz-lidl-72484725",
-          "name": "Robijn Wasmiddel kleur",
-          "category": "huishouden",
-          "price": 3.49,
-          "regular_price": null,
-          "pack_label": "inhoud niet bevestigd",
-          "start_date": "2026-12-14",
-          "end_date": "2026-12-20",
-          "promotion_status": "active",
-          "verified": false,
-          "source_provider": "Folderz",
-          "source": {
-            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/robijn-wasmiddel-kleur-aanbieding-72484725/",
-            "label": "Folderz externe aanbiedingsmelding"
-          },
-          "checked_at": "2026-12-17",
-          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
-        },
-        {
-          "id": "folderz-lidl-72484680",
-          "name": "Coca-Cola",
-          "category": "dranken",
-          "price": 1.69,
-          "regular_price": null,
-          "pack_label": "inhoud niet bevestigd",
-          "start_date": "2026-12-14",
-          "end_date": "2026-12-20",
-          "promotion_status": "active",
-          "verified": false,
-          "source_provider": "Folderz",
-          "source": {
-            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/coca-cola-aanbieding-72484680/",
-            "label": "Folderz externe aanbiedingsmelding"
-          },
-          "checked_at": "2026-12-17",
-          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
-        },
-        {
-          "id": "folderz-lidl-72484684",
-          "name": "Hertog IJs",
-          "category": "overig",
-          "price": 1.99,
-          "regular_price": null,
-          "pack_label": "inhoud niet bevestigd",
-          "start_date": "2026-12-14",
-          "end_date": "2026-12-20",
-          "promotion_status": "active",
-          "verified": false,
-          "source_provider": "Folderz",
-          "source": {
-            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/hertog-ijs-aanbieding-72484684/",
-            "label": "Folderz externe aanbiedingsmelding"
-          },
-          "checked_at": "2026-12-17",
-          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
-        },
-        {
-          "id": "folderz-lidl-72484682",
-          "name": "Nautica Gerookte zalm",
-          "category": "overig",
-          "price": 3.89,
-          "regular_price": null,
-          "pack_label": "inhoud niet bevestigd",
-          "start_date": "2026-12-14",
-          "end_date": "2026-12-20",
-          "promotion_status": "active",
-          "verified": false,
-          "source_provider": "Folderz",
-          "source": {
-            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/nautica-gerookte-zalm-aanbieding-72484682/",
-            "label": "Folderz externe aanbiedingsmelding"
-          },
-          "checked_at": "2026-12-17",
-          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
-        },
-        {
-          "id": "folderz-lidl-72484795",
-          "name": "Hero Tova dessertsaus",
-          "category": "overig",
-          "price": 1.49,
-          "regular_price": null,
-          "pack_label": "inhoud niet bevestigd",
-          "start_date": "2026-12-14",
-          "end_date": "2026-12-20",
-          "promotion_status": "active",
-          "verified": false,
-          "source_provider": "Folderz",
-          "source": {
-            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/hero-tova-dessertsaus-aanbieding-72484795/",
-            "label": "Folderz externe aanbiedingsmelding"
-          },
-          "checked_at": "2026-12-17",
-          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
-        },
-        {
-          "id": "folderz-lidl-72485159",
-          "name": "Tronic Knoopcelbatterijen",
-          "category": "overig",
-          "price": 0.69,
-          "regular_price": null,
-          "pack_label": "inhoud niet bevestigd",
-          "start_date": "2026-12-14",
-          "end_date": "2026-12-20",
-          "promotion_status": "active",
-          "verified": false,
-          "source_provider": "Folderz",
-          "source": {
-            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/tronic-knoopcelbatterijen-aanbieding-72485159/",
-            "label": "Folderz externe aanbiedingsmelding"
-          },
-          "checked_at": "2026-12-17",
-          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
-        },
-        {
-          "id": "folderz-lidl-72485408",
-          "name": "Livarno TV-meubel met rolluikdeuren \"Singapur\"",
-          "category": "overig",
-          "price": 99.99,
-          "regular_price": null,
-          "pack_label": "inhoud niet bevestigd",
-          "start_date": "2026-12-14",
-          "end_date": "2026-12-20",
-          "promotion_status": "active",
-          "verified": false,
-          "source_provider": "Folderz",
-          "source": {
-            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/livarno-tv-meubel-met-rolluikdeuren-singapur-aanbieding-72485408/",
-            "label": "Folderz externe aanbiedingsmelding"
-          },
-          "checked_at": "2026-12-17",
-          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
-        },
-        {
-          "id": "folderz-lidl-72484746",
-          "name": "Medjoul dadels",
-          "category": "overig",
-          "price": 6.49,
-          "regular_price": null,
-          "pack_label": "inhoud niet bevestigd",
-          "start_date": "2026-12-14",
-          "end_date": "2026-12-20",
-          "promotion_status": "active",
-          "verified": false,
-          "source_provider": "Folderz",
-          "source": {
-            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/medjoul-dadels-aanbieding-72484746/",
-            "label": "Folderz externe aanbiedingsmelding"
-          },
-          "checked_at": "2026-12-17",
-          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
-        },
         {
           "id": "folderz-lidl-72484724",
           "name": "J.D. Gross Pure chocolade",
@@ -236,10 +84,219 @@
           },
           "checked_at": "2026-12-17",
           "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72484725",
+          "name": "Robijn Wasmiddel kleur",
+          "category": "huishouden",
+          "price": 3.49,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-14",
+          "end_date": "2026-12-20",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/robijn-wasmiddel-kleur-aanbieding-72484725/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-20",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72484680",
+          "name": "Coca-Cola",
+          "category": "dranken",
+          "price": 1.69,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-14",
+          "end_date": "2026-12-20",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/coca-cola-aanbieding-72484680/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-20",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72484684",
+          "name": "Hertog IJs",
+          "category": "overig",
+          "price": 1.99,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-14",
+          "end_date": "2026-12-20",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/hertog-ijs-aanbieding-72484684/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-20",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72484795",
+          "name": "Hero Tova dessertsaus",
+          "category": "overig",
+          "price": 1.49,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-14",
+          "end_date": "2026-12-20",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/hero-tova-dessertsaus-aanbieding-72484795/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-20",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72484682",
+          "name": "Nautica Gerookte zalm",
+          "category": "overig",
+          "price": 3.89,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-14",
+          "end_date": "2026-12-20",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/nautica-gerookte-zalm-aanbieding-72484682/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-20",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72485159",
+          "name": "Tronic Knoopcelbatterijen",
+          "category": "overig",
+          "price": 0.69,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-14",
+          "end_date": "2026-12-20",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/tronic-knoopcelbatterijen-aanbieding-72485159/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-20",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72485408",
+          "name": "Livarno TV-meubel met rolluikdeuren \"Singapur\"",
+          "category": "overig",
+          "price": 99.99,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-14",
+          "end_date": "2026-12-20",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/livarno-tv-meubel-met-rolluikdeuren-singapur-aanbieding-72485408/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-20",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72484746",
+          "name": "Medjoul dadels",
+          "category": "overig",
+          "price": 6.49,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-14",
+          "end_date": "2026-12-20",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/medjoul-dadels-aanbieding-72484746/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-20",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72485424",
+          "name": "Carpaccio",
+          "category": "overig",
+          "price": 3.7,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-14",
+          "end_date": "2026-12-20",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/carpaccio-aanbieding-72485424/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-20",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72484683",
+          "name": "Snoep-tomaten",
+          "category": "snacks",
+          "price": 1.69,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-14",
+          "end_date": "2026-12-20",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/snoep-tomaten-aanbieding-72484683/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-20",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
+        },
+        {
+          "id": "folderz-lidl-72485115",
+          "name": "Optimel Drinkyoghurt",
+          "category": "overig",
+          "price": 1.19,
+          "regular_price": null,
+          "pack_label": "inhoud niet bevestigd",
+          "start_date": "2026-12-14",
+          "end_date": "2026-12-20",
+          "promotion_status": "active",
+          "verified": false,
+          "source_provider": "Folderz",
+          "source": {
+            "url": "https://www.folderz.nl/winkels/lidl/aanbiedingen/optimel-drinkyoghurt-aanbieding-72485115/",
+            "label": "Folderz externe aanbiedingsmelding"
+          },
+          "checked_at": "2026-12-20",
+          "note": "Externe melding; verpakking, Lidl Plus-voorwaarden en kassaprijs bij Lidl controleren."
         }
       ],
       "official_check": {
-        "checked_at": "2026-12-19T23:29:09.160876+01:00",
+        "checked_at": "2026-12-20T12:04:43.404605+01:00",
         "status": "partial",
         "pages": {},
         "errors": {
@@ -254,14 +311,12 @@
       },
       "official_prices": [],
       "folderz_check": {
-        "checked_at": "2026-12-19T23:29:13.846512+01:00",
-        "status": "partial",
-        "details_checked": 0,
-        "accepted": 0,
-        "retained": 12,
-        "errors": {
-          "https://www.folderz.nl/winkels/lidl/aanbiedingen": "No detail links; returned page: "
-        },
+        "checked_at": "2026-12-20T12:04:47.902177+01:00",
+        "status": "ok",
+        "details_checked": 12,
+        "accepted": 11,
+        "retained": 4,
+        "errors": {},
         "coverage": "bounded_first_listing_page"
       }
     },
