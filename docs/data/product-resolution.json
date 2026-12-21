@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T12:55:51.454Z",
+  "generated_at": "2026-12-21T13:35:33.985Z",
   "checked_date": "2026-12-21",
   "summary": {
     "profiles": 20,
     "checked": 60,
-    "price_observed": 1,
+    "price_observed": 7,
     "stale_or_unavailable": 4,
-    "needs_variant_evidence": 8,
-    "needs_source": 47
+    "needs_variant_evidence": 12,
+    "needs_source": 37
   },
   "stores": {
     "lidl": {
@@ -157,13 +157,13 @@
         "checked_date": null
       },
       "skuumkoppe_00": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
-        "source": null,
-        "product_name": null,
-        "price": null,
-        "price_status": null,
-        "checked_date": null
+        "state": "price_observed",
+        "reason": null,
+        "source": "https://www.lidl.nl/c/service-contact-folders/s10008124",
+        "product_name": "TEXELS SKUUMKOPPE 0.0",
+        "price": 10.09,
+        "price_status": "externe actiemelding · t/m 2026-12-27",
+        "checked_date": "2026-12-21"
       },
       "soto_boemboe": {
         "state": "needs_source",
@@ -276,26 +276,26 @@
         "checked_date": null
       },
       "vis": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
-        "source": null,
-        "product_name": null,
-        "price": null,
-        "price_status": null,
-        "checked_date": null
+        "state": "price_observed",
+        "reason": null,
+        "source": "https://www.jumbo.com/producten/jumbo-zalmfilet-met-huid-naturel-360-g-715170STK",
+        "product_name": "Jumbo Zalmfilet met Huid Naturel 360 g",
+        "price": 6.49,
+        "price_status": "winkelactie · t/m 2026-12-27",
+        "checked_date": "2026-12-21"
       },
       "pompoen": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
-        "source": null,
-        "product_name": null,
-        "price": null,
-        "price_status": null,
-        "checked_date": null
+        "state": "price_observed",
+        "reason": null,
+        "source": "https://www.jumbo.com/producten/jumbo-blokjes-pompoen-400-g-591347STK",
+        "product_name": "Jumbo Blokjes Pompoen 400 g",
+        "price": 1.75,
+        "price_status": "externe actiemelding · t/m 2026-12-27",
+        "checked_date": "2026-12-21"
       },
       "sperziebonen": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
+        "state": "needs_variant_evidence",
+        "reason": "product gevonden, productvorm of inhoud onvoldoende bewezen",
         "source": null,
         "product_name": null,
         "price": null,
@@ -330,22 +330,22 @@
         "checked_date": "2026-10-29"
       },
       "skuumkoppe": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
-        "source": null,
-        "product_name": null,
-        "price": null,
-        "price_status": null,
-        "checked_date": null
+        "state": "price_observed",
+        "reason": null,
+        "source": "https://www.jumbo.com/producten/texels-skuumkoppe-bier-fles-6-x-300-ml-546681DS",
+        "product_name": "Texels Skuumkoppe Bier Fles 6 x 300 ml",
+        "price": 7.04,
+        "price_status": "externe actiemelding · t/m 2026-12-27",
+        "checked_date": "2026-12-21"
       },
       "skuumkoppe_00": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
-        "source": null,
-        "product_name": null,
-        "price": null,
-        "price_status": null,
-        "checked_date": null
+        "state": "price_observed",
+        "reason": null,
+        "source": "https://www.jumbo.com/producten/texels-skuumkoppe-00-bier-fles-6-x-300ml-603195TRA",
+        "product_name": "Texels Skuumkoppe 0.0 Bier Fles 6 x 300ml",
+        "price": 7.04,
+        "price_status": "externe actiemelding · t/m 2026-12-27",
+        "checked_date": "2026-12-21"
       },
       "soto_boemboe": {
         "state": "needs_variant_evidence",
@@ -404,8 +404,8 @@
         "checked_date": null
       },
       "kwark": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
+        "state": "needs_variant_evidence",
+        "reason": "product gevonden, productvorm of inhoud onvoldoende bewezen",
         "source": null,
         "product_name": null,
         "price": null,
@@ -431,8 +431,8 @@
         "checked_date": null
       },
       "tofu": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
+        "state": "needs_variant_evidence",
+        "reason": "product gevonden, productvorm of inhoud onvoldoende bewezen",
         "source": null,
         "product_name": null,
         "price": null,
@@ -458,17 +458,17 @@
         "checked_date": null
       },
       "vis": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
-        "source": null,
-        "product_name": null,
-        "price": null,
-        "price_status": null,
-        "checked_date": null
+        "state": "price_observed",
+        "reason": null,
+        "source": "https://www.ah.nl/producten/product/wi121453/ah-zalmfilet",
+        "product_name": "AH Zalmfilet",
+        "price": 4.19,
+        "price_status": "externe actiemelding · t/m 2026-12-27",
+        "checked_date": "2026-12-21"
       },
       "pompoen": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
+        "state": "needs_variant_evidence",
+        "reason": "product gevonden, productvorm of inhoud onvoldoende bewezen",
         "source": null,
         "product_name": null,
         "price": null,
