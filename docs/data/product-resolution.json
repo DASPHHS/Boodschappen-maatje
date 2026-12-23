@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T12:15:46.501Z",
+  "generated_at": "2026-12-23T12:44:06.844Z",
   "checked_date": "2026-12-23",
   "summary": {
     "profiles": 20,
@@ -163,7 +163,7 @@
         "product_name": "TEXELS SKUUMKOPPE 0.0",
         "price": 10.09,
         "price_status": "externe actiemelding · t/m 2026-12-27",
-        "checked_date": "2026-12-22"
+        "checked_date": "2026-12-23"
       },
       "soto_boemboe": {
         "state": "needs_source",
@@ -242,11 +242,11 @@
       "walnoten": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-ongebrande-walnoten-140-g-708449CUP",
-        "product_name": "Jumbo Ongebrande Walnoten 140 g",
+        "source": "https://www.jumbo.com/producten/jumbo-walnoten-ongebrand-140-g-801085CUP",
+        "product_name": "Jumbo Walnoten Ongebrand 140 g",
         "price": 2.5,
         "price_status": "externe actiemelding · t/m 2027-01-05",
-        "checked_date": "2026-12-17"
+        "checked_date": "2026-12-18"
       },
       "tofu": {
         "state": "needs_source",
