@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T21:05:53.651Z",
-  "checked_date": "2026-12-22",
+  "generated_at": "2026-12-23T12:15:46.501Z",
+  "checked_date": "2026-12-23",
   "summary": {
     "profiles": 20,
     "checked": 60,
@@ -242,11 +242,11 @@
       "walnoten": {
         "state": "price_observed",
         "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-walnoten-ongebrand-140-g-801085CUP",
-        "product_name": "Jumbo Walnoten Ongebrand 140 g",
+        "source": "https://www.jumbo.com/producten/jumbo-ongebrande-walnoten-140-g-708449CUP",
+        "product_name": "Jumbo Ongebrande Walnoten 140 g",
         "price": 2.5,
-        "price_status": "winkelactie · t/m 2027-01-05",
-        "checked_date": "2026-12-18"
+        "price_status": "externe actiemelding · t/m 2027-01-05",
+        "checked_date": "2026-12-17"
       },
       "tofu": {
         "state": "needs_source",
