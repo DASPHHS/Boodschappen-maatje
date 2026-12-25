@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T12:09:10.271Z",
+  "generated_at": "2026-12-25T12:37:42.836Z",
   "checked_date": "2026-12-25",
   "summary": {
     "profiles": 20,
     "checked": 60,
-    "price_observed": 5,
+    "price_observed": 7,
     "stale_or_unavailable": 4,
     "needs_variant_evidence": 13,
-    "needs_source": 38
+    "needs_source": 36
   },
   "stores": {
     "lidl": {
@@ -281,17 +281,17 @@
         "source": "https://www.jumbo.com/producten/jumbo-zalmfilet-met-huid-naturel-360-g-715170STK",
         "product_name": "Jumbo Zalmfilet met Huid Naturel 360 g",
         "price": 6.49,
-        "price_status": "externe actiemelding · t/m 2026-12-27",
+        "price_status": "winkelactie · t/m 2026-12-27",
         "checked_date": "2026-12-21"
       },
       "pompoen": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
-        "source": null,
-        "product_name": null,
-        "price": null,
-        "price_status": null,
-        "checked_date": null
+        "state": "price_observed",
+        "reason": null,
+        "source": "https://www.jumbo.com/producten/jumbo-blokjes-pompoen-400-g-591347STK",
+        "product_name": "Jumbo Blokjes Pompoen 400 g",
+        "price": 1.75,
+        "price_status": "externe actiemelding · t/m 2026-12-27",
+        "checked_date": "2026-12-21"
       },
       "sperziebonen": {
         "state": "needs_variant_evidence",
@@ -339,13 +339,13 @@
         "checked_date": "2026-12-21"
       },
       "skuumkoppe_00": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
-        "source": null,
-        "product_name": null,
-        "price": null,
-        "price_status": null,
-        "checked_date": null
+        "state": "price_observed",
+        "reason": null,
+        "source": "https://www.jumbo.com/producten/texels-skuumkoppe-00-bier-fles-6-x-300ml-603195TRA",
+        "product_name": "Texels Skuumkoppe 0.0 Bier Fles 6 x 300ml",
+        "price": 7.04,
+        "price_status": "externe actiemelding · t/m 2026-12-27",
+        "checked_date": "2026-12-21"
       },
       "soto_boemboe": {
         "state": "needs_variant_evidence",
