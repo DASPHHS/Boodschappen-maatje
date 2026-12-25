@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T20:55:40.139Z",
-  "checked_date": "2026-12-24",
+  "generated_at": "2026-12-25T12:09:10.271Z",
+  "checked_date": "2026-12-25",
   "summary": {
     "profiles": 20,
     "checked": 60,
-    "price_observed": 7,
+    "price_observed": 5,
     "stale_or_unavailable": 4,
     "needs_variant_evidence": 13,
-    "needs_source": 36
+    "needs_source": 38
   },
   "stores": {
     "lidl": {
@@ -285,13 +285,13 @@
         "checked_date": "2026-12-21"
       },
       "pompoen": {
-        "state": "price_observed",
-        "reason": null,
-        "source": "https://www.jumbo.com/producten/jumbo-blokjes-pompoen-400-g-591347STK",
-        "product_name": "Jumbo Blokjes Pompoen 400 g",
-        "price": 1.75,
-        "price_status": "winkelactie · t/m 2026-12-27",
-        "checked_date": "2026-12-21"
+        "state": "needs_source",
+        "reason": "geen passende productprijs uit aangesloten bronnen",
+        "source": null,
+        "product_name": null,
+        "price": null,
+        "price_status": null,
+        "checked_date": null
       },
       "sperziebonen": {
         "state": "needs_variant_evidence",
@@ -339,13 +339,13 @@
         "checked_date": "2026-12-21"
       },
       "skuumkoppe_00": {
-        "state": "price_observed",
-        "reason": null,
-        "source": "https://www.jumbo.com/producten/texels-skuumkoppe-00-bier-fles-6-x-300ml-603195TRA",
-        "product_name": "Texels Skuumkoppe 0.0 Bier Fles 6 x 300ml",
-        "price": 7.04,
-        "price_status": "winkelactie · t/m 2026-12-27",
-        "checked_date": "2026-12-21"
+        "state": "needs_source",
+        "reason": "geen passende productprijs uit aangesloten bronnen",
+        "source": null,
+        "product_name": null,
+        "price": null,
+        "price_status": null,
+        "checked_date": null
       },
       "soto_boemboe": {
         "state": "needs_variant_evidence",
