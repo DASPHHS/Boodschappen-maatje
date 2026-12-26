@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T20:54:55.857Z",
-  "checked_date": "2026-12-25",
+  "generated_at": "2026-12-26T11:39:34.206Z",
+  "checked_date": "2026-12-26",
   "summary": {
     "profiles": 20,
     "checked": 60,
-    "price_observed": 7,
+    "price_observed": 6,
     "stale_or_unavailable": 4,
-    "needs_variant_evidence": 13,
-    "needs_source": 36
+    "needs_variant_evidence": 12,
+    "needs_source": 38
   },
   "stores": {
     "lidl": {
@@ -222,8 +222,8 @@
         "checked_date": "2026-10-28"
       },
       "kwark": {
-        "state": "needs_variant_evidence",
-        "reason": "product gevonden, productvorm of inhoud onvoldoende bewezen",
+        "state": "needs_source",
+        "reason": "geen passende productprijs uit aangesloten bronnen",
         "source": null,
         "product_name": null,
         "price": null,
@@ -330,13 +330,13 @@
         "checked_date": "2026-10-29"
       },
       "skuumkoppe": {
-        "state": "price_observed",
-        "reason": null,
-        "source": "https://www.jumbo.com/producten/texels-skuumkoppe-bier-fles-6-x-300-ml-546681DS",
-        "product_name": "Texels Skuumkoppe Bier Fles 6 x 300 ml",
-        "price": 7.04,
-        "price_status": "winkelactie · t/m 2026-12-27",
-        "checked_date": "2026-12-21"
+        "state": "needs_source",
+        "reason": "geen passende productprijs uit aangesloten bronnen",
+        "source": null,
+        "product_name": null,
+        "price": null,
+        "price_status": null,
+        "checked_date": null
       },
       "skuumkoppe_00": {
         "state": "price_observed",
