@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T14:10:30.986Z",
+  "generated_at": "2026-12-28T14:53:25.539Z",
   "checked_date": "2026-12-28",
   "summary": {
     "profiles": 20,
     "checked": 60,
-    "price_observed": 1,
+    "price_observed": 6,
     "stale_or_unavailable": 4,
-    "needs_variant_evidence": 8,
-    "needs_source": 47
+    "needs_variant_evidence": 15,
+    "needs_source": 35
   },
   "stores": {
     "lidl": {
@@ -31,8 +31,8 @@
         "checked_date": null
       },
       "pindakaas": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
+        "state": "needs_variant_evidence",
+        "reason": "product gevonden, productvorm of inhoud onvoldoende bewezen",
         "source": null,
         "product_name": null,
         "price": null,
@@ -294,8 +294,8 @@
         "checked_date": null
       },
       "sperziebonen": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
+        "state": "needs_variant_evidence",
+        "reason": "product gevonden, productvorm of inhoud onvoldoende bewezen",
         "source": null,
         "product_name": null,
         "price": null,
@@ -339,13 +339,13 @@
         "checked_date": null
       },
       "skuumkoppe_00": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
-        "source": null,
-        "product_name": null,
-        "price": null,
-        "price_status": null,
-        "checked_date": null
+        "state": "price_observed",
+        "reason": null,
+        "source": "https://www.jumbo.com/producten/texels-skuumkoppe-00-bier-fles-6-x-300ml-603195TRA",
+        "product_name": "Texels Skuumkoppe 0.0 Bier Fles 6 x 300ml",
+        "price": 4.7,
+        "price_status": "externe actiemelding · t/m 2027-01-03",
+        "checked_date": "2026-12-28"
       },
       "soto_boemboe": {
         "state": "needs_variant_evidence",
@@ -413,13 +413,13 @@
         "checked_date": null
       },
       "dreft": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
-        "source": null,
-        "product_name": null,
-        "price": null,
-        "price_status": null,
-        "checked_date": null
+        "state": "price_observed",
+        "reason": null,
+        "source": "https://www.ah.nl/producten/product/wi608067/dreft-platinum-vaatwastabletten-original",
+        "product_name": "Dreft Platinum vaatwastabletten original",
+        "price": 12.99,
+        "price_status": "externe actiemelding · t/m 2027-01-03",
+        "checked_date": "2026-12-28"
       },
       "walnoten": {
         "state": "needs_source",
@@ -431,8 +431,8 @@
         "checked_date": null
       },
       "tofu": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
+        "state": "needs_variant_evidence",
+        "reason": "product gevonden, productvorm of inhoud onvoldoende bewezen",
         "source": null,
         "product_name": null,
         "price": null,
@@ -440,22 +440,22 @@
         "checked_date": null
       },
       "gemengdgehakt": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
-        "source": null,
-        "product_name": null,
-        "price": null,
-        "price_status": null,
-        "checked_date": null
+        "state": "price_observed",
+        "reason": null,
+        "source": "https://www.ah.nl/producten/product/wi561333/ah-gemengd-gehakt",
+        "product_name": "AH Gemengd gehakt",
+        "price": 2.99,
+        "price_status": "externe actiemelding · t/m 2027-01-03",
+        "checked_date": "2026-12-28"
       },
       "kipfilet": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
-        "source": null,
-        "product_name": null,
-        "price": null,
-        "price_status": null,
-        "checked_date": null
+        "state": "price_observed",
+        "reason": null,
+        "source": "https://www.ah.nl/producten/product/wi137939/ah-scharrel-kipfilet",
+        "product_name": "AH Scharrel kipfilet",
+        "price": 2.99,
+        "price_status": "externe actiemelding · t/m 2027-01-03",
+        "checked_date": "2026-12-28"
       },
       "vis": {
         "state": "needs_source",
@@ -467,8 +467,8 @@
         "checked_date": null
       },
       "pompoen": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
+        "state": "needs_variant_evidence",
+        "reason": "product gevonden, productvorm of inhoud onvoldoende bewezen",
         "source": null,
         "product_name": null,
         "price": null,
@@ -476,8 +476,8 @@
         "checked_date": null
       },
       "sperziebonen": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
+        "state": "needs_variant_evidence",
+        "reason": "product gevonden, productvorm of inhoud onvoldoende bewezen",
         "source": null,
         "product_name": null,
         "price": null,
@@ -494,8 +494,8 @@
         "checked_date": null
       },
       "popcorn": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
+        "state": "needs_variant_evidence",
+        "reason": "product gevonden, productvorm of inhoud onvoldoende bewezen",
         "source": null,
         "product_name": null,
         "price": null,
@@ -512,17 +512,17 @@
         "checked_date": "2026-10-29"
       },
       "skuumkoppe": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
-        "source": null,
-        "product_name": null,
-        "price": null,
-        "price_status": null,
-        "checked_date": null
+        "state": "price_observed",
+        "reason": null,
+        "source": "https://www.ah.nl/producten/product/wi606448/texels-skuumkoppe",
+        "product_name": "Texels Skuumkoppe",
+        "price": 1.87,
+        "price_status": "externe actiemelding · t/m 2027-01-03",
+        "checked_date": "2026-12-28"
       },
       "skuumkoppe_00": {
-        "state": "needs_source",
-        "reason": "geen passende productprijs uit aangesloten bronnen",
+        "state": "needs_variant_evidence",
+        "reason": "product gevonden, productvorm of inhoud onvoldoende bewezen",
         "source": null,
         "product_name": null,
         "price": null,
