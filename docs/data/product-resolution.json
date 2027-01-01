@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T21:35:33.997Z",
-  "checked_date": "2026-12-31",
+  "generated_at": "2027-01-01T13:37:14.578Z",
+  "checked_date": "2027-01-01",
   "summary": {
     "profiles": 20,
     "checked": 60,
     "price_observed": 6,
     "stale_or_unavailable": 4,
-    "needs_variant_evidence": 15,
-    "needs_source": 35
+    "needs_variant_evidence": 14,
+    "needs_source": 36
   },
   "stores": {
     "lidl": {
@@ -294,8 +294,8 @@
         "checked_date": null
       },
       "sperziebonen": {
-        "state": "needs_variant_evidence",
-        "reason": "product gevonden, productvorm of inhoud onvoldoende bewezen",
+        "state": "needs_source",
+        "reason": "geen passende productprijs uit aangesloten bronnen",
         "source": null,
         "product_name": null,
         "price": null,
